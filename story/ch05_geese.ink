@@ -1,7 +1,7 @@
 === geese ===
-{~A cloud of white feathers burst out of the dark with an enormous honk, and the sleigh's bells shivered.|Out of the night came a great V of white shapes, flapping hard, and every one of them was honking.} # page # img:geese-appear
+{~A cloud of white feathers burst out of the dark with an enormous honk, and the sleigh's bells shivered.|Out of the night came a great V of white shapes, flapping hard, and every one of them was honking.} # page # chapter:conundrum # img:geese-appear
 Every goose wore a tiny scarf and an extremely serious scowl, and they smelled strongly of {ad_smell}. Their sign read NO SLEYS, and the biggest goose had already banned {ad_number} sleighs and looked very proud of the spelling.
-"HONK. This is our sky lane. You need a permit, and also a {ad_food}." # voice:goose
+"HONK. This is our sky lane. You need a permit, and also some {ad_food}." # voice:goose
 Everybody, flap your arms and shout "{ad_sound}!" # act
 -> who_setup ->
 * [{hero_name}]

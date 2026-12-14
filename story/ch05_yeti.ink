@@ -1,5 +1,5 @@
 === yeti ===
-{~Out of the gray cloud blew a blizzard so thick the sleigh bells froze mid-jingle.|The clouds closed in, and the whole sky turned into a snow globe somebody was shaking.} # page # img:yeti-appear
+{~Out of the gray cloud blew a blizzard so thick the sleigh bells froze mid-jingle.|The clouds closed in, and the whole sky turned into a snow globe somebody was shaking.} # page # chapter:conundrum # img:yeti-appear
 A yeti loomed in the swirl, big as a barn and shaggy as a haystack, with a nose like a cherry. Two bare toes poked out of the fur, blue as ice and grumpier than any {ad_animal}.
 "AAAH... AAAH... CHOOOOO!" # voice:yeti
 The sneeze spun the sleigh like a top, and the snow tasted faintly of {ad_food}. Santa's hat popped off with a loud "{ad_sound}!" # sfx:whoosh
@@ -85,8 +85,8 @@ In the end, the yeti was no monster, just a big, soft, shivering fellow with a s
 {conundrum_passed:
     {~The blizzard drifted off, and the stars came out to see what the fuss was.|The wind sighed, the snow settled, and a patch of clear sky opened like a window.}
 - else:
-    {~It was messy, and loud, and somebody was missing a mitten, but a laughing yeti makes a very poor blizzard.|The storm fizzled out, because the yeti was too embarrassed to keep sneezing.}
+    {~It was messy, and loud, and somebody was missing a mitten, but the storm fizzled out all the same.|The storm fizzled out, because the yeti was too embarrassed to keep sneezing.}
 }
 "Come back soon! Or never! Whichever you like! I will sneeze you a tailwind." # voice:yeti
-{~The sleigh lifted off, and the yeti waved until they were a speck, with one fancy toe wiggling.|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
+{~{solved_by == "sock": The sleigh lifted off, and the yeti waved until they were a speck, with one fancy toe wiggling.|The sleigh lifted off, and the yeti waved until they were a speck.}|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
 -> delivery

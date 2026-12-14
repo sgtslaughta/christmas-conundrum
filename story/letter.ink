@@ -10,7 +10,7 @@ The letter said:
     {~Flying through the northern lights with you was the most beautiful route I have ever done. # voice:santa|The aurora was glowing the whole way, and so were you. # voice:santa|The ribbons of green and pink across the sky were only the second-prettiest thing that night. # voice:santa}
 }
 {route == "grandmas":
-    {~The detour for Grandma's pie was exactly right, and I'm still full. # voice:santa|That stop at Grandma's was the best decision of the night. I would do it again. # voice:santa|I am told the pie crumbs are still on the sleigh seat, and I am not cleaning them. # voice:santa}
+    {~The detour for Granny Frost's pie was exactly right, and I'm still full. # voice:santa|That stop at Granny Frost's was the best decision of the night. I would do it again. # voice:santa|I am told the pie crumbs are still on the sleigh seat, and I am not cleaning them. # voice:santa}
 }
 {delivered_by == "key":
     I'll be using {item_name(Items.magic_key)} on the front door from now on. # voice:santa

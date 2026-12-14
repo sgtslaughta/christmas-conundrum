@@ -4,7 +4,6 @@ VAR conundrum_passed = false
 VAR obstacle_stat = 1
 
 === conundrum ===
-# chapter:conundrum
 ~ temp k = RANDOM(1, 3)
 ~ obstacle_stat = RANDOM(1, 3)
 {k == 1:

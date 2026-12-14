@@ -260,10 +260,10 @@ Alt: The patched sleigh pops off a snowy roof with everyone holding on, three gl
 ### takeoff-aurora
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh with reindeer flying through shimmering green and violet northern lights curtains with silvery sleet falling sideways, small bundled figures huddled under a tiny paper umbrella, stars everywhere. Portrait 3:4 aspect ratio.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh with reindeer flying through shimmering green and violet northern lights curtains with silvery sleet falling sideways, small bundled figures huddled together under a blanket, stars everywhere. Portrait 3:4 aspect ratio.
 ```
 
-Alt: The sleigh glides through glowing northern lights while sleet falls and a tiny umbrella shelters the crew.
+Alt: The sleigh glides through glowing northern lights while sleet falls and the crew huddles under a blanket.
 
 ### yeti-appear
 
@@ -276,7 +276,7 @@ Alt: A giant fluffy yeti sneezes a blizzard at the sleigh.
 ### yeti-after
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a gentle giant yeti with a fancy sock on one big foot waving goodbye on a cloud, a clearing starry sky, a red sleigh with reindeer flying away, a tiny snowman at his feet. Portrait 3:4 aspect ratio.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a gentle giant yeti waving goodbye on a cloud, a clearing starry sky, a red sleigh with reindeer flying away, a tiny snowman at his feet. Portrait 3:4 aspect ratio.
 ```
 
 Alt: The friendly yeti waves as the sleigh sails off under a clear starry sky.
@@ -447,7 +447,7 @@ Alt: The sleigh swoops over a sparkling city while a dark shape looms far ahead.
 golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh parked in a snowy yard before a cosy cottage with a glowing porch light and smoking chimney, a kind old woman in slippers handing out cookies, reindeer nuzzling her, a dark shape looming in the clouds far above. Portrait 3:4 aspect ratio.
 ```
 
-Alt: A kind grandmother hands cookies to the sleigh crew outside her cosy cottage.
+Alt: A kind old woman hands cookies to the sleigh crew outside her cosy cottage.
 
 ### accountant-after
 
@@ -455,7 +455,7 @@ Alt: A kind grandmother hands cookies to the sleigh crew outside her cosy cottag
 golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tall snowman in tiny spectacles stamping a glowing red checkmark-shaped mark on a blank sheet, no readable text, papers fluttering like paper doves, a red sleigh with reindeer and Santa Claus flying off past a filing-cabinet shaped cloud. Portrait 3:4 aspect ratio.
 ```
 
-Alt: The snowman accountant stamps APPROVED as the sleigh flies on.
+Alt: The snowman accountant waves a mitten as the sleigh flies on.
 
 ### delivery-inside
 

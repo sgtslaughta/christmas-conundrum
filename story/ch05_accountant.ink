@@ -1,6 +1,6 @@
 === accountant ===
-{~Ahead, the clouds froze into a wall of ice, and in the middle sat a tall frosty snowman at a tiny desk, floating in the air.|A chill crept over the sleigh, and out of the mist rode a snowman in tiny spectacles, on a cloud shaped like a filing cabinet.} # page # img:accountant-appear
-He wore an ice-blue tie and held an abacus in one mitten and a clipboard in the other, and he was not joking about either. Paperwork blew into the sleigh: forms, forms about forms, and one form with a very small drawing of the {ad_animal}.
+{~Ahead, the clouds froze into a wall of ice, and in the middle sat a tall frosty snowman at a tiny desk, floating in the air.|A chill crept over the sleigh, and out of the mist rode a snowman in tiny spectacles, on a cloud shaped like a filing cabinet, with a tiny desk floating beside him.} # page # chapter:conundrum # img:accountant-appear
+He wore an ice-blue tie and held an abacus in one mitten and a clipboard in the other, and he was not joking. Paperwork blew in: forms, forms about forms, and one with a drawing of the {ad_animal}.
 "Halt. I am the Abominable Snow Accountant. This is an audit. Cookies, claimed: {ad_number} billion plates. Receipts: none. Please explain the {ad_food}." # voice:accountant
 Everyone, gasp and shout "{ad_exclamation}" # act
 -> who_setup ->
@@ -19,14 +19,14 @@ Everyone, gasp and shout "{ad_exclamation}" # act
 * {satchel ? Items.mystery_box} [🎒 File {item_name(Items.mystery_box)} as an expense]
     ~ solved_by = "mystery_box"
     ~ conundrum_passed = true
-    {~{grownup_name} slid the rattling box across the desk. "Item forty-two," said {grownup_they}. The accountant opened it, and a tiny marching band burst out and played "{ad_sillyWord}" as loud as it could.|The box popped open on its own, and out poured confetti, balloons, and three hundred little rubber stamps that all said APPROVED.} # sfx:sparkle
+    {~{grownup_name} held out the rattling box. "Item forty-two," said {grownup_they}. The accountant opened it, and a tiny marching band burst out and played "{ad_sillyWord}" as loud as it could.|The box popped open on its own, and out poured confetti, balloons, and three hundred little rubber stamps that all said APPROVED.} # sfx:sparkle
     "Unitemized, unlabeled, and untaxable. How wonderful!" # voice:accountant
     -> accountant_after
 * {satchel ? Items.whoopee_cushion} [🎒 Slip {item_name(Items.whoopee_cushion)} on his chair]
     ~ nice -= 1
     ~ solved_by = "whoopee_cushion"
     ~ conundrum_passed = true
-    {~{grownup_name} crept up and slipped the cushion onto the accountant's tiny stool, then crept right back. The accountant sat down. PBBBBBBT!|{hero_name} tucked the whoopee cushion under the snowman's chair. He sat down with great dignity. PBBBBBBT!} # sfx:raspberry
+    {~{grownup_name} crept up and slipped the cushion under the accountant, then crept right back. The accountant sat down. PBBBBBBT!|{hero_name} tucked the whoopee cushion under the snowman. He sat down with great dignity. PBBBBBBT!} # sfx:raspberry
     The snowman went pink, which is rare in a snowman. Then he laughed, a big, fluttery, snowy laugh, and his papers flew everywhere.
     "I declare this audit... a draw. Pardon me, I must lie down." # voice:accountant
     -> accountant_after
@@ -34,7 +34,7 @@ Everyone, gasp and shout "{ad_exclamation}" # act
     ~ nice -= 1
     ~ solved_by = ""
     ~ conundrum_passed = false
-    {~{hero_name} scribbled a "receipt" in crayon. It said COOKIES: A LOT and was signed with a smiley face.|{grownup_name} wrote "RECEIPT" on a sticky note, stuck it to a candy cane, and passed it over with a straight face.}
+    {~{hero_name} scribbled a "receipt" in crayon. It said COOKIES: A LOT and was signed with a smiley face.|{grownup_name} wrote "RECEIPT" on a napkin and passed it over with a straight face.}
     The accountant inspected it through a magnifying glass, and wrote a bill for fourteen candy canes for "fraudulent crayon work."
     "Crayon is not legal tender. That is a fine, and so is this." # voice:accountant
     -> accountant_after

@@ -7,14 +7,14 @@ The reindeer leaped, and the whole sleigh popped off the roof like a cork, with 
 "Hold on to your hats!" # voice:santa
 "Hats are on! I checked {ad_number} times! Go!" # voice:elf
 Everyone, lean back and shout "{ad_exclamation}" # act
-"Three ways to go! Over the city, through the Northern Lights, or a quick stop at Grandma's for {ad_food}!" # voice:elf
+"Three ways to go! Over the city, through the Northern Lights, or a quick stop at Granny Frost's for {ad_food}!" # voice:elf
 * [Over the city lights]
     ~ route = "city"
     -> city
 * [Through the Northern Lights]
     ~ route = "aurora"
     -> aurora
-* [A detour to Grandma's house]
+* [A detour to Granny Frost's house]
     ~ route = "grandmas"
     -> grandmas
 
@@ -32,14 +32,15 @@ The air smelled of {ad_smell}, which nobody could explain. Then the pretty light
 
 = grandmas
 {~A little house with a bright porch light sat at the edge of town, and a warm smile of smoke curled from its chimney.|The sleigh landed in a snowy yard in front of a little house that smelled of cinnamon and warm bread.} # img:takeoff-grandmas
-Grandma was already at the door in her slippers, holding a plate of warm cookies.
+Old Granny Frost was already at the door in her slippers.
 "Goodness, you are late! Come in, come in, you are letting in the cold." # voice:narrator
-She stuffed cookies and {ad_food} into every pocket, gave each reindeer a kiss on the nose, and hugged Santa right off the ground.
-{satchel ? Items.upside_down_map: {hero_name} unrolled {item_name(Items.upside_down_map)} and turned it upside down, and suddenly it showed a hidden shortcut through the clouds.}
+She stuffed cookies and {ad_food} into every pocket and hugged Santa right off the ground.
+{satchel ? Items.upside_down_map: {hero_name} turned {item_name(Items.upside_down_map)} upside down, and it showed a shortcut through the clouds.}
+The reindeer kissed her nose goodbye, and the sleigh swooped back into the sky.
 -> rejoin
 
 = rejoin
-{~Up above the clouds, somewhere over {ad_place}, the moon was big, the stars were crisp, and the air was thin and cold.|The sleigh burst out of the clouds into the moonlight, somewhere over {ad_place}, as if somebody had turned the lights on.}
+{~Up above the clouds, somewhere over {ad_place}, the moon was big and the air was thin and cold.|The sleigh burst into the moonlight, somewhere over {ad_place}, as if somebody had turned the lights on.}
 But far ahead, a dark shape rose out of the clouds, and a cold wind blew down from it. Blitzen's ears went flat.
 "Uh-oh. That is not a cloud. Clouds do not have eyes." # voice:reindeer
 -> conundrum

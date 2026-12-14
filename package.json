@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "ink": "echo skip",
+    "ink": "node scripts/compile-ink.mjs",
     "predev": "npm run ink",
     "prebuild": "npm run ink",
     "pretest": "npm run ink",

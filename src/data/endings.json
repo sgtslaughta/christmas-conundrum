@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "honorary-elf",
+    "title": "Honorary Elf, First Class"
+  },
+  {
+    "id": "new-reindeer",
+    "title": "The New Reindeer"
+  },
+  {
+    "id": "pet-sleigh-team",
+    "title": "Paws, Hooves and Feathers on the Sleigh Team"
+  },
+  {
+    "id": "smells-like-adlib",
+    "title": "Smells Like Ad-Lib"
+  },
+  {
+    "id": "yeti-party",
+    "title": "The Great Yeti Dance Party"
+  },
+  {
+    "id": "audit-passed",
+    "title": "Audit Passed!"
+  },
+  {
+    "id": "grandmas-feast",
+    "title": "Grandma's Feast"
+  },
+  {
+    "id": "santa-retires",
+    "title": "Santa Takes a Nap"
+  },
+  {
+    "id": "golden-sock",
+    "title": "The Golden Sock"
+  }
+]

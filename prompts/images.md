@@ -337,6 +337,126 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: The geese part into two lines as the sleigh glides through.
 
+### delivery-montage
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh pulled by reindeer racing across a vast night sky above tiny glowing rooftops and chimneys all over a world map, pink dawn line on the horizon, a trail of sparkling presents falling behind. Portrait 3:4 aspect ratio.
+```
+
+Alt: The sleigh races the coming sunrise above rooftops all over the world.
+
+### delivery-home
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh hovering over a small snowy house with a crooked chimney and a glowing tree in the window, Santa Claus pointing down, a tiny elf peeking over the side, quiet street below. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa points down at the last house of all, which is the family's own home.
+
+### delivery-dawn
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy rooftop at sunrise with a red sleigh and two reindeer ready to leave, Santa Claus brushing soot from his coat, pink and gold sky, a small bundled figure and an elf waving. Portrait 3:4 aspect ratio.
+```
+
+Alt: At sunrise Santa is ready to leave from the family's snowy roof.
+
+### delivery-secret
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh lifting off a snowy rooftop into a glowing pink and gold dawn, Santa Claus waving his hat, reindeer leaping, small bundled figures waving from the chimney. Portrait 3:4 aspect ratio.
+```
+
+Alt: The sleigh rises into the golden dawn as small figures wave goodbye.
+
+### ending-honorary-elf
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, the workshop elves in a cheering circle around three small figures from behind wearing new pointy elf hats, Chief Elf with a long scroll, glowing garlands, warm lantern light. Portrait 3:4 aspect ratio.
+```
+
+Alt: Elves cheer around three small figures who have just received pointy elf hats.
+
+### ending-new-reindeer
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a reindeer team in harness on a snowy rooftop at dawn, one extra figure from behind wearing felt antlers and a tiny red nose, Santa Claus smiling approvingly. Portrait 3:4 aspect ratio.
+```
+
+Alt: A figure in felt antlers joins the reindeer team on the snowy roof.
+
+### ending-pet-sleigh-team
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small animal wearing a tiny harness and a blue ribbon sitting proudly in front of the reindeer on a sleigh, Santa Claus holding the reins, starry sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: A small animal in a tiny harness rides proudly at the front of the sleigh team.
+
+### ending-smells-like-adlib
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, Santa Claus sniffing the air with scrunched nose in a sleigh, wavy green wisps floating by, elves pointing at each other, reindeer looking innocent, dawn sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa sniffs a mysterious wavy smell while everyone points at someone else.
+
+### ending-yeti-party
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy mountain top with many furry white yetis dancing, ice drums and icicle xylophone, a red sleigh landed nearby, Santa Claus and elves joining the conga line, glowing northern lights. Portrait 3:4 aspect ratio.
+```
+
+Alt: Yetis, elves and Santa dance on a snowy mountaintop.
+
+### ending-audit-passed
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a giant glowing snowflake-shaped stamp hovering over a red sleigh in the dawn sky, a tiny neat snowman holding a ledger, Santa Claus and elves cheering. Portrait 3:4 aspect ratio.
+```
+
+Alt: A giant snowflake stamp reading approval floats over the cheering sleigh crew.
+
+### ending-grandmas-feast
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a warm cottage dining table crowded with pies, roast dishes and cookies, Santa Claus, elves and reindeer squeezed around it, a kindly old woman serving from behind, glowing windows. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa, elves and reindeer feast at a crowded table in a warm cottage.
+
+### ending-santa-retires
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, Santa Claus relaxing in a hammock between two snowy pine trees with his hat over his eyes, a small figure from behind holding the sleigh reins, reindeer smiling, sunrise. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa naps in a hammock while a small figure holds the sleigh reins.
+
+### ending-golden-sock
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a single glowing golden sock floating above an open satchel, showering gold stars over a red sleigh, Santa Claus and elves kneeling in awe, dawn sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: A glowing golden sock showers gold stars over the awestruck sleigh crew.
+
+### santa-verdict
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, Santa Claus standing in the snow reading from a huge glowing book with a long scroll, spectacles on his nose, small bundled figures seen from behind watching, elves and reindeer nearby, dawn light. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa reads the verdict from his enormous book as the family listens.
+
+### santa-letter
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a kitchen table by a frosty window with a gold-lettered letter, a wax seal shaped like a reindeer, a mug of cocoa and a sprig of pine, morning light, a tiny jingle bell resting on the envelope. Portrait 3:4 aspect ratio.
+```
+
+Alt: A golden letter from Santa waits on the breakfast table beside a mug of cocoa.
+
 ### crash-ladder
 
 ```
@@ -488,3 +608,11 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: A small figure stands up in the sleigh to face the goose gang.
+
+### delivery-inside
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dim cozy living room with a glowing tree, a stone fireplace with a row of stockings on the mantel, soot-dusted hearth, Santa Claus and a tiny elf tiptoeing among wrapped presents, one small bundled figure helping. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa and a tiny elf quietly stack presents under the tree in a sleeping house.

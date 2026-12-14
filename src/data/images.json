@@ -453,5 +453,82 @@
     "core": true,
     "prompt": "a red sleigh lifting off a snowy rooftop into a glowing pink and gold dawn, Santa Claus waving his hat, reindeer leaping, small bundled figures waving from the chimney",
     "alt": "The sleigh rises into the golden dawn as small figures wave goodbye."
+  },
+  {
+    "id": "ending-honorary-elf",
+    "kind": "scene",
+    "core": true,
+    "prompt": "the workshop elves in a cheering circle around three small figures from behind wearing new pointy elf hats, Chief Elf with a long scroll, glowing garlands, warm lantern light",
+    "alt": "Elves cheer around three small figures who have just received pointy elf hats."
+  },
+  {
+    "id": "ending-new-reindeer",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a reindeer team in harness on a snowy rooftop at dawn, one extra figure from behind wearing felt antlers and a tiny red nose, Santa Claus smiling approvingly",
+    "alt": "A figure in felt antlers joins the reindeer team on the snowy roof."
+  },
+  {
+    "id": "ending-pet-sleigh-team",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a small animal wearing a tiny harness and a blue ribbon sitting proudly in front of the reindeer on a sleigh, Santa Claus holding the reins, starry sky",
+    "alt": "A small animal in a tiny harness rides proudly at the front of the sleigh team."
+  },
+  {
+    "id": "ending-smells-like-adlib",
+    "kind": "scene",
+    "core": true,
+    "prompt": "Santa Claus sniffing the air with scrunched nose in a sleigh, wavy green wisps floating by, elves pointing at each other, reindeer looking innocent, dawn sky",
+    "alt": "Santa sniffs a mysterious wavy smell while everyone points at someone else."
+  },
+  {
+    "id": "ending-yeti-party",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a snowy mountain top with many furry white yetis dancing, ice drums and icicle xylophone, a red sleigh landed nearby, Santa Claus and elves joining the conga line, glowing northern lights",
+    "alt": "Yetis, elves and Santa dance on a snowy mountaintop."
+  },
+  {
+    "id": "ending-audit-passed",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a giant glowing snowflake-shaped stamp hovering over a red sleigh in the dawn sky, a tiny neat snowman holding a ledger, Santa Claus and elves cheering",
+    "alt": "A giant snowflake stamp reading approval floats over the cheering sleigh crew."
+  },
+  {
+    "id": "ending-grandmas-feast",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a warm cottage dining table crowded with pies, roast dishes and cookies, Santa Claus, elves and reindeer squeezed around it, a kindly old woman serving from behind, glowing windows",
+    "alt": "Santa, elves and reindeer feast at a crowded table in a warm cottage."
+  },
+  {
+    "id": "ending-santa-retires",
+    "kind": "scene",
+    "core": true,
+    "prompt": "Santa Claus relaxing in a hammock between two snowy pine trees with his hat over his eyes, a small figure from behind holding the sleigh reins, reindeer smiling, sunrise",
+    "alt": "Santa naps in a hammock while a small figure holds the sleigh reins."
+  },
+  {
+    "id": "ending-golden-sock",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a single glowing golden sock floating above an open satchel, showering gold stars over a red sleigh, Santa Claus and elves kneeling in awe, dawn sky",
+    "alt": "A glowing golden sock showers gold stars over the awestruck sleigh crew."
+  },
+  {
+    "id": "santa-verdict",
+    "kind": "scene",
+    "core": true,
+    "prompt": "Santa Claus standing in the snow reading from a huge glowing book with a long scroll, spectacles on his nose, small bundled figures seen from behind watching, elves and reindeer nearby, dawn light",
+    "alt": "Santa reads the verdict from his enormous book as the family listens."
+  },
+  {
+    "id": "santa-letter",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a kitchen table by a frosty window with a gold-lettered letter, a wax seal shaped like a reindeer, a mug of cocoa and a sprig of pine, morning light, a tiny jingle bell resting on the envelope",
+    "alt": "A golden letter from Santa waits on the breakfast table beside a mug of cocoa."
   }
 ]

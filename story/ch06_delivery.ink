@@ -131,7 +131,3 @@ Santa lowered his voice.
     {~Up went the sleigh, a little faster than planned, with Santa laughing all the way into the clouds.|Santa gave a big wave and a bigger wink, and the sleigh sped off before anyone could ask for a selfie.} # sfx:sleigh-bells
     {~It was going to be the loudest, longest, silliest breakfast of all time.|By breakfast, somebody would have to explain the soot.}
     -> endings
-
-=== endings ===
-// stub — replaced in Task 9
--> END

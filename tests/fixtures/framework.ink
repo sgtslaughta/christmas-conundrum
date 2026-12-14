@@ -1,0 +1,17 @@
+INCLUDE vars.ink
+INCLUDE cast.ink
+INCLUDE items.ink
+INCLUDE checks.ink
+INCLUDE gags.ink
+
+~ SEED_RANDOM(seed)
+Start {desc("hero")} {who("hero")}. # page
+-> check("t", "hero", "bravery", 6) ->
+Check done. # page
+-> take(Items.carrot) ->
+-> take(Items.kazoo) ->
+-> take(Items.sock) ->
+-> take(Items.snow_globe) ->
+Taken. # page
+-> gag("hero") ->
+-> END

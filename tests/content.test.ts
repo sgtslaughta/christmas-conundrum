@@ -1,0 +1,95 @@
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { ADLIB_POOLS } from '../src/cast/pools'
+import endings from '../src/data/endings.json'
+import images from '../src/data/images.json'
+import items from '../src/data/items.json'
+import sfx from '../src/data/sfx.json'
+import type { AdlibKey, Adlibs, Person, Setup, Snapshot, StoryPage } from '../src/types'
+import { walk } from './walk'
+
+const STORY_READY = endings.length > 0
+const SEEDS = Array.from({ length: 150 }, (_, i) => i + 1)
+const VOICES = ['narrator', 'santa', 'elf', 'reindeer', 'yeti', 'accountant', 'goose']
+const idOf = (e: unknown): string => (typeof e === 'string' ? e : (e as { id: string }).id)
+const imgIds = new Set(images.map((i) => i.id))
+const sfxIds = new Set(sfx.map((s) => s.cue))
+const itemIds = new Set(items.map((i) => i.id))
+
+const adlibs = Object.fromEntries(
+  (Object.keys(ADLIB_POOLS) as AdlibKey[]).map((k) => [k, ADLIB_POOLS[k][0]]),
+) as Adlibs
+const person = (name: string, age: Person['age'], pronoun: Person['pronoun'], startItem: number): Person => ({ name, age, pronoun, startItem })
+const mk = (hero: Person, sidekick: Setup['cast']['sidekick'], grownup: Setup['cast']['grownup']): Setup => ({
+  cast: { hero, sidekick, grownup },
+  adlibs,
+  dedication: { owner: '', teller: '' },
+  seed: 1,
+})
+const kid = (n: string, a: Person['age'], p: Person['pronoun'], i: number) => ({ ...person(n, a, p, i), kind: 'person' as const, petType: 'dog' as const })
+const CASTS: Record<string, Setup> = {
+  'all-kids': mk(person('Pip', 'little-kid', 'she', 1), kid('Fig', 'big-kid', 'he', 3), { ...person('Wren', 'teen', 'they', 22), label: 'Mom' }),
+  'all-adults': mk(person('Olive', 'grandparent', 'she', 2), kid('Rowan', 'adult', 'he', 5), { ...person('Hazel', 'adult', 'she', 7), label: 'Auntie' }),
+  mixed: mk(person('Poppy', 'big-kid', 'she', 4), kid('Nutmeg', 'teen', 'they', 10), { ...person('Biscuit', 'grandparent', 'he', 22), label: 'Grandpa' }),
+  'pet-sidekick': mk(person('Tansy', 'little-kid', 'they', 6), { ...person('Clementine', 'little-kid', 'they', 8), kind: 'pet', petType: 'goat' }, { ...person('Juniper', 'adult', 'they', 3), label: 'Papa' }),
+}
+
+type Result = { pages: StoryPage[]; snapshot: Snapshot }
+const results: Record<string, Result[]> = {}
+const t0 = Date.now()
+
+const inkFiles = (dir: string): string[] =>
+  readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? inkFiles(join(dir, e.name)) : e.name.endsWith('.ink') ? [join(dir, e.name)] : [],
+  )
+
+for (const [name, setup] of Object.entries(CASTS)) {
+  describe(`content: ${name}`, () => {
+    beforeAll(() => {
+      results[name] = SEEDS.map((s) => walk(setup, s))
+    }, 30_000)
+
+    it('text is clean', () => {
+      for (const { pages } of results[name])
+        for (const s of pages.flatMap((p) => p.segments))
+          expect(s.text, s.text).not.toMatch(/[{}]|undefined|NaN|  /)
+    })
+
+    it('tags are known', () => {
+      for (const { pages } of results[name])
+        for (const p of pages) {
+          if (p.img) expect(imgIds.has(p.img), `img ${p.img}`).toBe(true)
+          if (p.found) expect(itemIds.has(p.found), `found ${p.found}`).toBe(true)
+          for (const s of p.segments) {
+            if (s.voice) expect(VOICES, `voice ${s.voice}`).toContain(s.voice)
+            for (const x of s.sfx) expect(sfxIds.has(x), `sfx ${x}`).toBe(true)
+          }
+        }
+    })
+
+    it.skipIf(!STORY_READY)('every walk ends with an ending', () => {
+      for (const { pages } of results[name]) expect(pages.some((p) => p.ending)).toBe(true)
+    })
+  })
+}
+
+describe.skipIf(!STORY_READY)('content: aggregate', () => {
+  const all = () => Object.values(results).flat()
+  it('reaches every ending', () => {
+    const seen = new Set(all().flatMap((r) => r.pages.map((p) => p.ending).filter(Boolean)))
+    for (const e of endings) expect(seen.has(idOf(e)), `ending ${idOf(e)}`).toBe(true)
+  })
+  it('every roll id passes and fails', () => {
+    const outcomes = new Map<string, Set<boolean>>()
+    for (const r of all().flatMap((x) => x.pages.map((p) => p.roll).filter(Boolean)))
+      outcomes.set(r!.id, (outcomes.get(r!.id) ?? new Set()).add(r!.success))
+    for (const [id, set] of outcomes) expect(set.size, `roll ${id}`).toBe(2)
+  })
+  it('every item has a use site', () => {
+    const src = inkFiles('story').map((f) => readFileSync(f, 'utf8')).join('\n')
+    for (const id of itemIds)
+      expect(new RegExp(`satchel\\s*\\?\\s*Items\\.${id}\\b|satchel\\s+has\\s+Items\\.${id}\\b`).test(src), `item ${id}`).toBe(true)
+  })
+  it('finishes under 30s', () => expect(Date.now() - t0).toBeLessThan(30_000))
+})

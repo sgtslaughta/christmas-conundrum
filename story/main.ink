@@ -8,6 +8,7 @@ INCLUDE ch02_santa.ink
 INCLUDE ch03a_roundup.ink
 INCLUDE ch03b_garage.ink
 INCLUDE ch03c_meltdown.ink
+INCLUDE ch04_takeoff.ink
 
 ~ SEED_RANDOM(seed)
 {hero_start > 0:

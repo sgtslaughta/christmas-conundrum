@@ -273,6 +273,30 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: A calmer elf stands tall as Santa sweeps up the sprinkly kitchen.
 
+### takeoff-liftoff
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a patched red sleigh lifting off a snowy rooftop with eight reindeer, Santa Claus holding the reins, a tiny elf on the dashboard, small bundled figures holding on tight, a trail of golden sparkles. Portrait 3:4 aspect ratio.
+```
+
+Alt: The patched sleigh lifts off a snowy roof with everyone holding on.
+
+### takeoff-aurora
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh with reindeer flying through shimmering green and violet northern lights curtains, stars everywhere, small bundled figures gazing up in wonder. Portrait 3:4 aspect ratio.
+```
+
+Alt: The sleigh glides through glowing green and violet northern lights.
+
+### takeoff-clouds
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh with reindeer gliding above silver moonlit clouds, presents jostling in the back, a huge ominous dark shape looming on the horizon, stars overhead. Portrait 3:4 aspect ratio.
+```
+
+Alt: Above the moonlit clouds, a dark shape looms ahead of the sleigh.
+
 ### crash-ladder
 
 ```
@@ -336,3 +360,35 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: A kneeling figure hugs a trembling little elf amid drifting sprinkles.
+
+### takeoff-route
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a sleigh hovering in a night sky at a fork of three glowing paths, one toward a city of lights, one toward green shimmering aurora, one toward a small cosy house with a lit porch. Portrait 3:4 aspect ratio.
+```
+
+Alt: A sleigh hovers where three glowing paths lead to a city, the aurora, and a cosy house.
+
+### takeoff-city
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh with reindeer swooping over a glittering city at night, tall buildings wearing strings of lights, tiny windows glowing gold. Portrait 3:4 aspect ratio.
+```
+
+Alt: The sleigh swoops over a city sparkling with lights.
+
+### takeoff-sleet
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a sleigh in a glowing aurora sky pelted by silvery sleet, small bundled figures huddled under a tiny paper umbrella, Santa Claus with an icicle beard. Portrait 3:4 aspect ratio.
+```
+
+Alt: Figures huddle under a tiny umbrella as sleet pelts the sleigh.
+
+### takeoff-grandmas
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh parked in a snowy yard before a cosy cottage with a glowing porch light and smoking chimney, a kind old woman in slippers handing out cookies, reindeer nuzzling her. Portrait 3:4 aspect ratio.
+```
+
+Alt: A kind grandmother hands cookies to the sleigh crew outside her cosy cottage.

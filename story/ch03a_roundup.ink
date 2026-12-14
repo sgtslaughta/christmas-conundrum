@@ -82,7 +82,3 @@ Dasher was found, but the herd was still out there somewhere.
 {~Blitzen counted noses, hooves, and antlers. Everyone was there. One of them still had a gnome. Nobody asked.|Blitzen counted the herd twice and came up with a different number each time. He decided that was close enough.|Comet counted the herd on her hooves and got to lots. That was good enough for everyone.}
 -> take(Items.snow_globe) ->
 -> takeoff
-
-// stub — replaced in 8d
-=== takeoff ===
--> END

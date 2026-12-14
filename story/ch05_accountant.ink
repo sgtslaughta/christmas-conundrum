@@ -13,7 +13,7 @@ Santa went pale, which is a hard thing for Santa to do.
 
 === accountant_approach
 {~Santa was shaking, his beard was damp, and the reindeer were all looking at the clouds as if trying to look innocent.|The paperwork blew up into the sleigh. There were forms, and forms about forms, and one form with a very small drawing of a {ad_animal}.|The accountant would not let them pass without a stamp. A stamp needs a signature. A signature needs a form. This could go on all night.} # page # img:accountant-approach
-{~"Were the {ad_food} listed as deductions? And if so, in which column?" # voice:accountant|"Please sign here, here, here, and also here. Initial here. Smile here." # voice:accountant}
+{~"Let us discuss the {ad_food}. Deduction, or not? And in which column?" # voice:accountant|"Please sign here, here, here, and also here. Initial here. Smile here." # voice:accountant}
 * [Be brave and stand up to the audit]
     -> who_step("bravery")
 * [Be cheerful and give him a big holiday hug]

@@ -50,15 +50,3 @@ Santa smiled a very small smile.
     ~ nice += 1
     {~"Santa first," said {hero_name}. "He looks like he could use a hug." Santa sniffled and said, "I could."|"Santa needs a minute," said {hero_name}. Santa sat on the sleigh and wept into his beard.|"First, Santa," said {hero_name}, and handed him a tissue. Santa blew his nose like a trumpet.}
     -> meltdown
-
-// stub — replaced in 8c
-=== roundup ===
--> END
-
-// stub — replaced in 8c
-=== garage ===
--> END
-
-// stub — replaced in 8c
-=== meltdown ===
--> END

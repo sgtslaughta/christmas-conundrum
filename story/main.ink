@@ -5,6 +5,9 @@ INCLUDE checks.ink
 INCLUDE gags.ink
 INCLUDE ch01_crash.ink
 INCLUDE ch02_santa.ink
+INCLUDE ch03a_roundup.ink
+INCLUDE ch03b_garage.ink
+INCLUDE ch03c_meltdown.ink
 
 ~ SEED_RANDOM(seed)
 {hero_start > 0:

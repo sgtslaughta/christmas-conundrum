@@ -225,6 +225,54 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: Two tangled reindeer pop out of a snowbank as the sky starts to turn purple with dawn.
 
+### roundup-street
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy suburban street at dawn-blue twilight with hoofprints and glittering trails in the snow, tiny generic figures in winter coats seen from behind following them, a tidy hedge and a smiling inflatable snowman ahead. Portrait 3:4 aspect ratio.
+```
+
+Alt: Small bundled figures follow glittering hoofprints down a snowy street.
+
+### roundup-rooftop
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, several reindeer sliding down a snowy rooftop in a happy tumble of antlers and hooves, a lawn gnome stuck on one antler, golden sparkles trailing, a purple dawn sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: A herd of reindeer tumbles down a snowy roof in a shower of sparkles.
+
+### garage-sleigh
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dusty family garage with a bent red sleigh parked between bikes and paint cans, a tiny elf with a wrench standing on the dashboard, a spring flying out, warm lamplight. Portrait 3:4 aspect ratio.
+```
+
+Alt: A tiny elf stands on a bent sleigh in a cluttered garage.
+
+### garage-fixed
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a repaired red sleigh glowing gold in a garage, sparkles streaming from its runners, a tiny elf dancing on the dashboard, Santa Claus climbing happily onto the seat. Portrait 3:4 aspect ratio.
+```
+
+Alt: The mended sleigh glows gold as Santa climbs aboard.
+
+### meltdown-kitchen
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a messy kitchen covered in rainbow sprinkles and spilled cocoa, a tiny wailing elf with a green hat sitting in a puddle, sprinkles on the ceiling and fridge, warm kitchen light. Portrait 3:4 aspect ratio.
+```
+
+Alt: A tiny elf wails in a kitchen covered in sprinkles and cocoa.
+
+### meltdown-calm
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a calm tiny elf with a clipboard standing tall in a sprinkle-covered kitchen, a big Santa Claus sweeping with a broom, golden light, sprinkles on the ceiling. Portrait 3:4 aspect ratio.
+```
+
+Alt: A calmer elf stands tall as Santa sweeps up the sprinkly kitchen.
+
 ### crash-ladder
 
 ```
@@ -248,3 +296,43 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: A tiny elf with a giant clipboard hangs upside down from a drainpipe beside the wrecked sleigh.
+
+### roundup-park
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a large sulking reindeer sitting on a tiny playground swing in a snowy park, antlers drooping, small generic figures in winter gear approaching from behind, soft blue twilight. Portrait 3:4 aspect ratio.
+```
+
+Alt: A big reindeer sulks on a tiny swing in a snowy park.
+
+### roundup-cheer
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a reindeer laughing so hard it is rolling in the snow beside a playground, a small bundled figure dancing and flailing in front of it, snow flying everywhere. Portrait 3:4 aspect ratio.
+```
+
+Alt: A reindeer rolls with laughter while a bundled figure dances in the snow.
+
+### garage-bench
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a cluttered workbench piled with household junk, whisks, toasters, hoses, tape and coat hangers, a jolly Santa Claus peering over the heap, a bent sleigh behind him. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa peers over a workbench heaped with household junk.
+
+### garage-gadget
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small figure in winter gear seen from behind holding a whisk, a toaster and a garden hose above a glowing sleigh, sparks and golden magic swirling in the garage. Portrait 3:4 aspect ratio.
+```
+
+Alt: A small figure builds a gadget from junk beside a glowing sleigh.
+
+### meltdown-hug
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small figure in winter gear kneeling in sprinkles hugging a tiny trembling elf with a green hat, a large Santa Claus looking on kindly, sprinkles drifting like confetti. Portrait 3:4 aspect ratio.
+```
+
+Alt: A kneeling figure hugs a trembling little elf amid drifting sprinkles.

@@ -1,6 +1,6 @@
 === santa_letter ===
 # chapter:letter
-{~By the time the family woke up, the sleigh was a tiny dot, and on the kitchen table sat a very {ad_adjective} letter in curly gold handwriting.|At breakfast, there was a very {ad_adjective} envelope on the table that smelled of pine and peppermint, addressed to {hero_name}.} # page # img:santa-letter
+{~Later, when the house was quiet and the sleigh was a tiny dot, a letter appeared on the kitchen table. It was a very {ad_adjective} letter in curly gold handwriting.|Later, on the kitchen table, there was a very {ad_adjective} envelope that smelled of pine and peppermint, addressed to {hero_name}.} # page # img:santa-letter
 The letter said:
 {~Dear {hero_name}, # voice:santa|My dear {hero_name}, # voice:santa}
 {route == "city":
@@ -25,7 +25,7 @@ The letter said:
     {passed:
         Sneaking those presents down the chimney was fine work, {who(delivered_by)}. # voice:santa
     - else:
-        Getting stuck in my chimney was the funniest thing I saw all night, {who(delivered_by)}. # voice:santa
+        Your trip down my chimney was the funniest thing I saw all night, {who(delivered_by)}. # voice:santa
     }
 }
 {secret_kept:
@@ -34,10 +34,10 @@ The letter said:
     Tell everyone at breakfast if you like. I will be giggling. # voice:santa
 }
 {nice <= -1:
-    You are cheeky as a jingle bell, you are on my Nice List, and I would not change you for the world. # voice:santa
+    You are a bundle of giggles, you are on my Nice List, and I would not change you for the world. # voice:santa
 }
 {nice > -1 && nice <= 1:
-    You are on my Nice List, with a sprinkle of mischief, and I like it that way. # voice:santa
+    You are on my Nice List, and I like it just that way. # voice:santa
 }
 {nice > 1 && nice <= 3:
     You were kind all night long, even to the soot, and you are on my Nice List. # voice:santa

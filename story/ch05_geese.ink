@@ -20,7 +20,7 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
     ~ nice += 1
     ~ solved_by = "sock"
     ~ conundrum_passed = true
-    {~{hero_name} slipped the sock over one hand, gave it a big googly eye, and made it say, "HONK. Settle down, children." The geese snapped to attention.|The fancy sock became a very fancy goose puppet, and when it honked in a deep, stern voice, every goose stood up straight.} # sfx:raspberry
+    {~{hero_name} slipped the sock over one hand, gave it a big googly eye, and made it say, "HONK. Settle down, children." The geese snapped to attention.|The fancy sock became a very fancy goose puppet, and when it honked in a deep, serious voice, every goose stood up straight.} # sfx:raspberry
     "Sorry, Mother! We were only guarding the lane!" # voice:goose
     -> geese_after
 * {satchel ? Items.mystery_box} [🎒 Roll {item_name(Items.mystery_box)} into the flock]
@@ -54,7 +54,7 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
 }
 {stat == "cheer":
     {passed:
-        {age_of(role) == "little-kid": {who(role)} sang "{ad_sillyWord}, {ad_sillyWord}, honk, honk, honk!" at the top of {their(role)} lungs. The geese had never heard such a lovely song, and they cried. -> geese_after}
+        {age_of(role) == "little-kid": {who(role)} sang "{ad_sillyWord}, {ad_sillyWord}, honk, honk, honk!" at the top of {their(role)} lungs. The geese had never heard such a lovely song, and they honked happy tears. -> geese_after}
         {age_of(role) == "grandparent": {who(role)} pulled out a handful of crumbs and sang "Bread, glorious bread." The whole flock settled on the rail, cooing like pigeons. -> geese_after}
         {~{who(role)} began to do {ad_dance}, and the geese tilted their heads. One by one, they began to dance along, flapping and honking in time.|{who(role)} struck up a carol, and the geese joined in, honking the tune in four-part harmony. It was dreadful, and wonderful.|{who(role)} led everyone in a big, silly sing-along, and the geese forgot they were meant to be scary.}
         {~"HONK. That is the best toll we have ever been paid." # voice:goose|"HONK. Again! Do the silly part again!" # voice:goose}
@@ -68,7 +68,7 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
 {passed:
     {age_of(role) == "grandparent": {who(role)} looked at the flock and said, "You are in a V, but it is lopsided. Let me fix it." The geese shuffled in, humbled. A perfect V formed, and the sleigh slid right through the middle. -> geese_after}
     {age_of(role) == "pet": {who(role)} noticed the geese all looked at one goose before they flapped. Follow the leader. {They(role)} stared at the leader, and the whole flock lost its beat. -> geese_after}
-    {~{who(role)} said, "A great gang like yours needs a great leader. May I suggest a race? The winner leads the V." The geese all took off, and the sleigh slipped through the gap.|{who(role)} pointed at a pretend flock of geese in the distance and cried, "Look! Bigger geese! And they have bread!" The Goose Gang went tearing off.|{who(role)} whispered something to the biggest goose about a secret pond full of {ad_food}. The goose whispered it to the next, and the next, and the whole flock flew away to find it.}
+    {~{who(role)} said, "A great gang like yours needs a great leader. May I suggest a race? The winner leads the V." The geese all took off, and the sleigh slipped through the gap.|{who(role)} pointed at a pretend flock of geese in the distance and called, "Look! Bigger geese! And they have bread!" The Goose Gang went tearing off.|{who(role)} whispered something to the biggest goose about a secret pond full of {ad_food}. The goose whispered it to the next, and the next, and the whole flock flew away to find it.}
     {~"HONK. A pond! Of snacks! We must go! HONK!" # voice:goose|"HONK. Smart one. HONK. We are late for dinner." # voice:goose}
     -> geese_after
 }

@@ -110,20 +110,20 @@ Santa read it twice, because nobody had ever passed that audit. Figgins fainted 
 === grandmas_feast
 {~The sleigh landed on a roof that smelled of cinnamon and butter, and every window glowed warm.|Down the chimney of a little house drifted the smell of pie, and the reindeer turned toward it without being asked.} # page # img:ending-grandmas-feast # ending:grandmas-feast
 {~"You're late! Sit! I made too much, as usual!" # voice:narrator|"Come in, come in, all of you! There's a plate for everyone, and two for Santa!" # voice:narrator}
-Granny Frost's table groaned under pies, gravy, and a mountain of {ad_food}. Santa had three helpings, and {grownup_name} said "just a small piece" six times. Everyone did {ad_dance} with their mouths full.
+Granny Frost's table groaned under pies, gravy, and a mountain of {ad_food}. Santa had three helpings, and {grownup_name} asked for "just a small piece" six times. Everyone did {ad_dance} with their mouths full.
 -> verdict
 
 === santa_retires
 {~Santa leaned back in the seat, took off his hat, and let out a very long, very contented sigh.|The sleigh slowed, and the stars seemed to slow down with it, as Santa gazed at the sunrise.} # page # img:ending-santa-retires # ending:santa-retires
-{~"I have been doing this for a very long time. Tonight I met a crew that did it better than me. Maybe it is time to retire." # voice:santa|"My knees are old, my beard is itchy, and my sleigh just got fixed by a {grownup_label}. I think it is time to hang up my hat." # voice:santa}
-Everyone froze. Figgins dropped his clipboard, and a reindeer choked on a candy cane.
+{~"I have been doing this for a very long time. Tonight I met a crew that did it better than me. Maybe it is time to retire." # voice:santa|"My knees are old, my beard is itchy, and my sleigh just got fixed by {grownup_name}. I think it is time to hang up my hat." # voice:santa}
+Everyone froze. Figgins dropped his clipboard, and a reindeer snorted candy cane crumbs.
 "Retire? Just kidding! Mostly. But hold the reins for a minute, {hero_name}." # voice:santa
 {hero_name} held them, and every reindeer perked up.
 "{ad_exclamation} Hold on to your hat!" # voice:reindeer
 -> verdict
 
 === golden_sock
-{~Something began to glow, like a night-light made of sunshine.|The sock glowed brighter, and brighter, until the whole sleigh was covered in warm golden light.} # page # img:ending-golden-sock # ending:golden-sock
+{~Something began to glow, like a night-light made of sunshine.|The sock glowed brighter, and brighter, until the whole roof was covered in warm golden light.} # page # img:ending-golden-sock # ending:golden-sock
 {~"The Golden Sock. Legend says it appears only once in a thousand years, to the nicest person on the sleigh." # voice:santa|"I have been told about this sock for centuries. I never believed it. And here it is, right in front of {hero_name}." # voice:santa}
 Figgins sparkled with happy tears, and the reindeer bowed.
 "{ad_exclamation} It is real!" # voice:elf
@@ -133,8 +133,8 @@ Santa keeps it forever in a velvet box, next to his best slippers and a plate of
 === verdict
 {~Last of all, Santa opened his great big book, and everything went quiet.|Santa flipped to a special page in his Big Book and looked at the crew over his glasses.} # page # img:santa-verdict
 {nice <= -1:
-    {~"I see a little mischief on this page. Cheeky as a jingle bell, and right at the top of the Nice List!" # voice:santa|"Cheeky, sparkly, and loud. I am delighted, and you are on the Nice List in gold ink!" # voice:santa}
-    {~"You saved Christmas, so here is a very large cookie, and I am saving you a second one." # voice:santa|"A little mischief is the best seasoning. Nice List, first row, with a bow on top!" # voice:santa}
+    {~"A little cheeky, a little silly, and still on the Nice List. That is a fine page!" # voice:santa|"Cheeky as a jingle bell, and every bit as welcome on the Nice List!" # voice:santa}
+    {~"You saved Christmas, so here is a very large cookie, and I am saving you a second one." # voice:santa|"A little mischief is the best seasoning. Nice List it is!" # voice:santa}
 }
 {nice > -1 && nice <= 1:
     {~"Let's see... cheerful, helpful, with a pinch of mischief. Nice List, and the cookie-shaped footnote is my favorite part." # voice:santa|"Mostly nice and a little bit silly, which is exactly the right amount. On the Nice List!" # voice:santa}

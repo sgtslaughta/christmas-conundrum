@@ -161,8 +161,9 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     expect(med(choices), 'median choice points').toBeLessThanOrEqual(6)
   })
   it('endings, verdict and letter stay kind', () => {
-    const src = ['endings.ink', 'letter.ink'].map((f) => readFileSync(join('story', f), 'utf8')).join('\n')
-    expect(src).not.toMatch(/naughty|\bcoal\b|menace|disappoint|forgiven|in pencil|\bcr(y|ies|ied)\b|\bsob/i)
+    const files = ['endings.ink', 'letter.ink', 'ch06_delivery.ink', ...readdirSync('story').filter((f) => f.startsWith('ch05_'))]
+    const src = files.map((f) => readFileSync(join('story', f), 'utf8')).join('\n')
+    expect(src).not.toMatch(/naughty|\bcoal\b|menace|disappoint|forgiven|in pencil|\bcr(y|ies|ied|ying)\b|\bsob(s|bed|bing)?\b|\bwe(e)?pt?\b|\bsad\b|\bstern\b|in trouble|punish|scold|choked/i)
   })
   it('page cap holds with the longest adlib values and names', () => {
     const wc = (t: string) => t.split(/\s+/).filter(Boolean).length

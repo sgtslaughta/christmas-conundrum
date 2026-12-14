@@ -48,7 +48,7 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 = sneak(role)
 ~ delivered_by = role
 {age_of(role) == "pet":
-    {who(role)} trotted up beside the chimney with a bundle of presents tied on, and peered down.
+    {who(role)} wriggled up beside the chimney with a sack of presents tied on, and peered down.
 - else:
     {who(role)} took a sack of presents and crept up to the chimney's edge.
 }
@@ -61,7 +61,7 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 = win(role)
 {age_of(role):
 - "pet":
-    {~{who(role)} slipped down the chimney like a sneaky shadow and dragged the sack all the way to the tree.|{who(role)} wriggled down without a sound and came out in a puff of soot, with every present after.}
+    {~{who(role)} slipped down the chimney like a sneaky shadow and towed the sack all the way to the tree.|{who(role)} wriggled down without a sound and came out in a puff of soot, with every present after.}
 - "little-kid":
     {~{who(role)} slid down in a giggling whoosh, landed on a cushion, and tiptoed as if the floor were eggs.|{who(role)} went down headfirst, came up the right way, and not one present went "crunch."}
 - "teen":

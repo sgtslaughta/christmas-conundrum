@@ -57,7 +57,7 @@ Everyone, gasp and shout "{ad_exclamation}" # act
     {passed:
         {age_of(role) == "little-kid": {who(role)} hugged the accountant's frosty knee so hard, and so long, that the snowman had to put down his pencil. Nobody had ever done that before. -> accountant_after}
         {age_of(role) == "grandparent": {who(role)} pulled a plate of {ad_food} from {their(role)} bag and said, "You look thin. Sit. Eat." The accountant sat. The audit melted away. -> accountant_after}
-        {~{who(role)} did {ad_dance} on top of the paperwork, and the accountant's cold coal eyes began to twinkle.|{who(role)} led everyone in a holiday song, a little off-key, and the snowman tapped his pencil along on the abacus. Click, click, click.|{who(role)} threw a handful of confetti into the air, and the paperwork floated down like snow. The accountant had never seen paperwork look so happy.}
+        {~{who(role)} did {ad_dance} on top of the paperwork, and the accountant's cold button eyes began to twinkle.|{who(role)} led everyone in a holiday song, a little off-key, and the snowman tapped his pencil along on the abacus. Click, click, click.|{who(role)} threw a handful of confetti into the air, and the paperwork floated down like snow. The accountant had never seen paperwork look so happy.}
         {~"I... I think I am smiling. Is it supposed to feel like this?" # voice:accountant|"Oh dear. Joy. It is on line forty-seven. It is not deductible." # voice:accountant}
         -> accountant_after
     }
@@ -69,7 +69,7 @@ Everyone, gasp and shout "{ad_exclamation}" # act
 {passed:
     {age_of(role) == "grandparent": {who(role)} peered over the clipboard, found one tiny mistake in the accountant's own math, and said, "Young man, you carried the one wrong." The snowman went stiff, and then red. -> accountant_after}
     {age_of(role) == "pet": {who(role)} knocked the abacus off the desk. Beads rolled everywhere. The accountant dived after them, and in the confusion the sleigh slid right on past. -> accountant_after}
-    {~{who(role)} flipped through the clipboard and found a tiny clause: "No audits on Christmas Eve, per the Snowman Code, page {ad_number}." The accountant read it twice and slumped.|{who(role)} pointed out that the sleigh was not a business, but a family. Families do not get audited. The accountant checked his rule book. He was sad to find it was true.|{who(role)} said, "If you audit Santa, you must audit the cookies. All {ad_number} billion of them." The accountant looked at the pile, and chose to let the whole thing go.}
+    {~{who(role)} flipped through the clipboard and found a tiny clause: "No audits on Christmas Eve, per the Snowman Code, page {ad_number}." The accountant read it twice and blinked in surprise.|{who(role)} pointed out that the sleigh was not a business, but a family. Families do not get audited. The accountant checked his rule book. He was delighted to find it was true.|{who(role)} said, "If you audit Santa, you must audit the cookies. All {ad_number} billion of them." The accountant looked at the pile, and chose to let the whole thing go.}
     {~"A loophole. A real loophole. I have to sit down." # voice:accountant|"Per the rules, this is perfectly legal. I hate it. I respect it." # voice:accountant}
     -> accountant_after
 }
@@ -85,6 +85,6 @@ Everyone, gasp and shout "{ad_exclamation}" # act
 - else:
     {~The stamp stuck to his mitten, and the mitten stuck to the clipboard, and the clipboard stuck to his nose. He gave up and waved the sleigh through.|The stamp slipped, the ink smeared, and the whole thing said "ABOUT RIGHT." Close enough.} # img:accountant-after
 }
-"I was only doing my job. Nobody ever invites me to the party." # voice:accountant
-{~Santa tucked a candy cane into the snowman's pocket, and the accountant gave the stiffest, politest little wave anyone had ever seen.|Santa shook the snowman's mitten, and the accountant looked suspiciously like he might be about to smile.} # sfx:sleigh-bells
+"I was only doing my job. But a Christmas party sounds lovely!" # voice:accountant
+{~Santa plopped a party hat on the snowman and tucked a candy cane in his pocket, and the accountant gave the happiest little wave anyone had ever seen.|Santa shook the snowman's mitten, and the accountant beamed from ear to ear.} # sfx:sleigh-bells
 -> delivery

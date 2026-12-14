@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { ADLIB_POOLS } from '../src/cast/pools'
+import { ADLIB_POOLS, NAME_POOL } from '../src/cast/pools'
 import endings from '../src/data/endings.json'
 import images from '../src/data/images.json'
 import items from '../src/data/items.json'
@@ -160,5 +160,30 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     expect(med(choices), 'median choice points').toBeGreaterThanOrEqual(5)
     expect(med(choices), 'median choice points').toBeLessThanOrEqual(6)
   })
+  it('endings, verdict and letter stay kind', () => {
+    const src = ['endings.ink', 'letter.ink'].map((f) => readFileSync(join('story', f), 'utf8')).join('\n')
+    expect(src).not.toMatch(/naughty|\bcoal\b|menace|disappoint|forgiven|in pencil|\bcr(y|ies|ied)\b|\bsob/i)
+  })
+  it('page cap holds with the longest adlib values and names', () => {
+    const wc = (t: string) => t.split(/\s+/).filter(Boolean).length
+    const longest = (xs: string[]) => [...xs].sort((a, b) => wc(b) - wc(a) || b.length - a.length)[0]
+    const long = Object.fromEntries((Object.keys(ADLIB_POOLS) as AdlibKey[]).map((k) => [k, longest(ADLIB_POOLS[k])])) as Adlibs
+    const name = longest(NAME_POOL)
+    let n = 0
+    const over = new Set<string>()
+    for (const [cn, setup] of Object.entries(CASTS)) {
+      const { hero, sidekick, grownup } = setup.cast
+      const lsetup: Setup = { ...setup, adlibs: long, cast: { hero: { ...hero, name }, sidekick: { ...sidekick, name }, grownup: { ...grownup, name } } }
+      for (const seed of SEEDS) {
+        n++
+        for (const [j, p] of walk(lsetup, seed).pages.entries()) {
+          const w = p.segments.reduce((a, x) => a + wc(x.text), 0) + p.choices.reduce((a, c) => a + wc(c.text), 0)
+          if (w > MAX_PAGE_WORDS) over.add(`${w}w (${cn} seed ${seed}, page ${j}): ${p.segments[0]?.text.slice(0, 40)}`)
+        }
+      }
+    }
+    expect(n, 'no long-adlib readings walked').toBeGreaterThan(0)
+    expect([...over], 'pages over the cap with longest adlibs').toEqual([])
+  }, 30_000)
   it('finishes under 30s', () => expect(Date.now() - t0).toBeLessThan(30_000))
 })

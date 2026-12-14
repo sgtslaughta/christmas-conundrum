@@ -14,7 +14,7 @@ The elves checked the list so fast their pencils smoked. # sfx:sleigh-bells
 {obstacle == "geese":
     Behind them, the geese sent a rude, friendly goodbye.
 }
-Everybody, shout HO HO HO so the reindeer fly faster! # act
+Everybody, shout HO HO HO! # act
 -> gag("grownup") ->
 The sleigh dipped toward a crooked chimney. It was your own house!
 {~"Last stop, your house. I am too round for that chimney. Somebody small and sneaky, please!" # voice:santa|"The last one is yours! I am far too round for that chimney. Somebody small and sneaky, please!" # voice:santa}
@@ -30,6 +30,7 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 * {satchel ? Items.magic_key} [🎒 Use {item_name(Items.magic_key)}]
     ~ delivered_by = "key"
     ~ nice += 1
+    {hero_name} held up {item_name(Items.magic_key)}, glowing like a tiny lighthouse, and asked a question.
     {~"Why not use the front door?" # voice:narrator|"Santa, have you ever tried the front door?" # voice:narrator}
     Santa blinked.
     {~"The front door! In all these years, I never thought of that." # voice:santa|"The door! I have been going down chimneys since the dawn of time!" # voice:santa}
@@ -46,7 +47,11 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 
 = sneak(role)
 ~ delivered_by = role
-{who(role)} took a sack of presents and crept up to the chimney's edge.
+{age_of(role) == "pet":
+    {who(role)} trotted up beside the chimney with a bundle of presents tied on, and peered down.
+- else:
+    {who(role)} took a sack of presents and crept up to the chimney's edge.
+}
 -> check("delivery-cleverness", role, "cleverness", 7) ->
 {passed:
     -> win(role)
@@ -89,15 +94,19 @@ The presents landed under the tree a little squashed, but with a bow on every on
 - "grandparent":
     {~{who(role)} got stuck in the middle with both elbows out and said it was just resting. It took Santa, Figgins, and butter to get {them(role)} out.|{who(role)} wedged tight and began to tell a story. A good one, but not the time.}
 - else:
-    {~{who(role)} got stuck halfway with both feet kicking. Santa grabbed one boot, Figgins the other, and out {they(role)} came with a loud POP.|{who(role)} got turned around and ended up in the fireplace with a lot of soot and a small wail.}
+    {~{who(role)} got stuck halfway with both feet kicking. Santa grabbed one boot, Figgins the other, and out {they(role)} came with a loud POP.|{who(role)} got turned around and ended up in the fireplace with a lot of soot and a very surprised face.}
 }
-{~The presents landed under the tree anyway, with only a little soot on the star.|Nobody woke up, even though a stocking fell off the mantel and went "boing."} # sfx:crash
+{~The presents landed under the tree anyway, with only a little soot on the star.|Nobody woke up, even when a stocking went "boing."} # sfx:crash
 {~"Tidy enough! We will call the soot a special effect!" # voice:elf|"Ho ho... that will do. Nobody ever checks the soot." # voice:santa}
 -> dawn
 
 = dawn
 ~ secret_kept = nice >= 1
 The sun peeked up, a very early bird went "{ad_sound}!" and the world smelled of {ad_smell} and morning. # img:delivery-dawn
-{~"Time to go! You were the best crew a Santa ever had. Tell everyone at breakfast. Nobody will believe you!" # voice:santa|"Keep this our secret, or spill it at breakfast, and I will deny everything. Merry Christmas!" # voice:santa}
-Santa climbed into the sleigh, and up it rose into the pink and gold until the last bell sounded just like the wind. # sfx:sleigh-bells
+{secret_kept:
+    {~"You were the best crew a Santa ever had. Keep this our little secret, and I will be very proud." # voice:santa|"Not a word to anybody, now. A good crew keeps a good secret." # voice:santa}
+- else:
+    {~"You were the best crew a Santa ever had. Tell everyone at breakfast. Nobody will believe you!" # voice:santa|"Spill it all at breakfast if you must. I will deny everything!" # voice:santa}
+}
+Santa winked, the reindeer stamped, and the whole sky turned pink and gold. # sfx:sleigh-bells
 -> endings

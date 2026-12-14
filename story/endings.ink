@@ -16,7 +16,7 @@ VAR pool = ()
 
 // Selector: golden-sock overrides; otherwise a seeded uniform pick among eligible endings (honorary-elf joins when fewer than 2 others are eligible).
 === endings ===
-{(satchel ? Items.sock || delivered_by == "sock") && nice >= 3:
+{delivered_by == "sock" && nice >= 3:
     -> golden_sock
 }
 ~ pool = ()
@@ -69,21 +69,22 @@ VAR pool = ()
 -> honorary_elf
 
 === honorary_elf
-{~Figgins marched up with a tiny scroll and a tinier hat, and cleared his throat for a very long time.|Figgins Twinkletoes climbed onto a snowbank, waved his clipboard, and called for silence.} # page # img:ending-honorary-elf # ending:honorary-elf
-{~"By the power of the North Pole, I name {hero_name}, {sidekick_name}, and {grownup_name} Honorary Elves, First Class!" # voice:elf|"Let it be written in glitter: {hero_name}, {sidekick_name}, and {grownup_name} are officially elves, with full snack rights!" # voice:elf}
-Three little pointy hats appeared, and every one fit, the first sign of real magic. The elves taught everybody {ad_dance}, and somebody shouted "{ad_exclamation}" and threw {ad_food} into the air.
+{~Figgins marched up with a tiny scroll and a tinier hat, and cleared his throat.|Figgins Twinkletoes climbed onto a snowbank, waved his clipboard, and called for silence.} # page # img:ending-honorary-elf # ending:honorary-elf
+{~"By the power of the North Pole, I name {hero_name}, {sidekick_name}, and {grownup_name} Honorary Elves, First Class!" # voice:elf|"Let it be written in glitter: {hero_name}, {sidekick_name}, and {grownup_name} are elves, with full snack rights!" # voice:elf}
+Three little pointy hats appeared, and every one fit, the first sign of real magic. The elves taught everybody {ad_dance}, and {ad_food} flew through the air.
 -> verdict
 
 === new_reindeer
 {~The reindeer huddled in a circle and whispered, which is hard to do with antlers.|Blitzen and Comet stamped in the snow and looked at {grownup_name} for a very long moment.} # page # img:ending-new-reindeer # ending:new-reindeer
 {~"After that chimney, the team needs a new reindeer, with a big heart and no fear of roofs. {grownup_name}, you have shown great hoof-work tonight." # voice:santa|"The team is short one set of antlers. {grownup_name}, would you do the honors?" # voice:santa}
-Figgins fastened felt antlers and a harness on {grownup_name}, who took one gallop around the roof, snorted "{ad_sound}!" and lifted off the shingles by exactly one inch. "{ad_exclamation}" cheered the elves. Honorary Reindeer, Part-Time, was printed on the harness.
+Figgins fastened felt antlers and a harness on {grownup_name}, who took one gallop around the roof and lifted off the shingles by exactly one inch. Honorary Reindeer, Part-Time, was printed on the harness.
+"{ad_exclamation} Best antler job I have ever done!" # voice:elf
 -> verdict
 
 === pet_sleigh_team
 {~The reindeer looked at {sidekick_name}. {sidekick_name} looked back. A very serious silence followed.|Comet leaned down and sniffed {sidekick_name} all over, then gave one slow nod.} # page # img:ending-pet-sleigh-team # ending:pet-sleigh-team
-{~"Reindeer, meet your newest teammate. Mind the antlers, and mind the snacks." # voice:santa|"I have never had a {sidekick_pet} on the sleigh team. I can't think why not." # voice:santa}
-A tiny harness and a blue ribbon went around {sidekick_name}, who sat up front, in charge of the bell. Now whenever the sleigh arrives with ten, one of them goes "{ad_sound}!" and works for {ad_food}.
+{~"Reindeer, meet your newest teammate. Mind the antlers, and mind the snacks." # voice:santa|"Nine reindeer, and now a {sidekick_pet}! Ten on the team. Somebody tell the sleigh to make room." # voice:santa}
+A tiny harness and a blue ribbon went around {sidekick_name}, who sat up front, in charge of the bell. That is why a sleigh with nine reindeer sometimes arrives with ten, and why one of them goes "{ad_sound}!" and works for {ad_food}.
 -> verdict
 
 === smells_like_adlib
@@ -96,7 +97,8 @@ A tiny harness and a blue ribbon went around {sidekick_name}, who sat up front, 
 {~Far below the sleigh, the whole mountain started to glow, and a drum began to pound.|On the snowy peak, a hundred furry yetis were stomping a beat that made the clouds wobble.} # page # img:ending-yeti-party # ending:yeti-party
 {~"Party! Party! Party at the mountain! The little ones must come!" # voice:yeti|"Dance! Dance! We have {ad_food} and it is very cold!" # voice:yeti}
 {~"Ten minutes, and not a second more!" # voice:santa|"Just one dance. Maybe two." # voice:santa}
-The yetis taught everyone the Glacier Shuffle, with {ad_food} for all. {satchel ? Items.cocoa_thermos:Nobody froze, because {item_name(Items.cocoa_thermos)} poured cocoa all night.|The band had an ice-drum and {ad_number} icicles for a xylophone.} At dawn, the biggest yeti hugged Santa so tightly his hat popped off, and everyone cheered, "{ad_exclamation}"
+The yetis taught everyone the Glacier Shuffle, with {ad_food} for all. {satchel ? Items.cocoa_thermos:Nobody froze, because {item_name(Items.cocoa_thermos)} poured cocoa all night.|The band had an ice-drum and {ad_number} icicles for a xylophone.} At dawn, the biggest yeti hugged Santa so tightly his hat popped off.
+"{ad_exclamation} Come back next year!" # voice:yeti
 -> verdict
 
 === audit_passed
@@ -116,24 +118,27 @@ Granny Frost's table groaned under pies, gravy, and a mountain of {ad_food}. San
 {~"I have been doing this for a very long time. Tonight I met a crew that did it better than me. Maybe it is time to retire." # voice:santa|"My knees are old, my beard is itchy, and my sleigh just got fixed by a {grownup_label}. I think it is time to hang up my hat." # voice:santa}
 Everyone froze. Figgins dropped his clipboard, and a reindeer choked on a candy cane.
 "Retire? Just kidding! Mostly. But hold the reins for a minute, {hero_name}." # voice:santa
-{hero_name} held them, and the whole sky cheered, "{ad_exclamation}"
+{hero_name} held them, and every reindeer perked up.
+"{ad_exclamation} Hold on to your hat!" # voice:reindeer
 -> verdict
 
 === golden_sock
-{~Out of nowhere, something began to glow, like a night-light made of sunshine.|The sock glowed brighter, and brighter, until the whole sleigh was covered in warm golden light.} # page # img:ending-golden-sock # ending:golden-sock
+{~Something began to glow, like a night-light made of sunshine.|The sock glowed brighter, and brighter, until the whole sleigh was covered in warm golden light.} # page # img:ending-golden-sock # ending:golden-sock
 {~"The Golden Sock. Legend says it appears only once in a thousand years, to the nicest person on the sleigh." # voice:santa|"I have been told about this sock for centuries. I never believed it. And here it is, right in front of {hero_name}." # voice:santa}
-Figgins wept glitter, the reindeer bowed, and tiny voices sang, "{ad_exclamation}" Santa keeps it forever in a velvet box, next to his best slippers and a plate of {ad_food}.
+Figgins sparkled with happy tears, and the reindeer bowed.
+"{ad_exclamation} It is real!" # voice:elf
+Santa keeps it forever in a velvet box, next to his best slippers and a plate of {ad_food}.
 -> verdict
 
 === verdict
-{~Last of all, Santa opened his great big book, and everything went quiet.|Before leaving, Santa flipped to a special page in his Big Book and looked at the crew over his glasses.} # page # img:santa-verdict
+{~Last of all, Santa opened his great big book, and everything went quiet.|Santa flipped to a special page in his Big Book and looked at the crew over his glasses.} # page # img:santa-verdict
 {nice <= -1:
-    {~"I see here that you have been... gloriously naughty." # voice:santa|"Gloriously, spectacularly, loudly naughty. I'm almost impressed." # voice:santa}
-    {~"But you saved Christmas, so there is no coal for you. Just a very stern look and a very large cookie." # voice:santa|"You are a menace and a hero, and that is the best kind of person." # voice:santa}
+    {~"I see a little mischief on this page. Cheeky as a jingle bell, and right at the top of the Nice List!" # voice:santa|"Cheeky, sparkly, and loud. I am delighted, and you are on the Nice List in gold ink!" # voice:santa}
+    {~"You saved Christmas, so here is a very large cookie, and I am saving you a second one." # voice:santa|"A little mischief is the best seasoning. Nice List, first row, with a bow on top!" # voice:santa}
 }
 {nice > -1 && nice <= 1:
-    {~"Let's see... nice-ish, with a cookie-shaped exception." # voice:santa|"Mostly nice, a little bit naughty, and exactly the right amount of interesting." # voice:santa}
-    {~"I'd say you are on the Nice List, in pencil." # voice:santa|"That small thing is forgiven. Probably." # voice:santa}
+    {~"Let's see... cheerful, helpful, with a pinch of mischief. Nice List, and the cookie-shaped footnote is my favorite part." # voice:santa|"Mostly nice and a little bit silly, which is exactly the right amount. On the Nice List!" # voice:santa}
+    {~"You are on the Nice List, and I would not swap a single page." # voice:santa|"Nice List, double-checked, triple-checked, and sparkly." # voice:santa}
 }
 {nice > 1 && nice <= 3:
     {~"Nice! Properly, reliably, wonderfully nice!" # voice:santa|"I looked twice. Properly nice, no mistake." # voice:santa}

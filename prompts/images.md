@@ -316,10 +316,10 @@ Alt: Santa points down at the last house of all, which is the family's own home.
 ### delivery-dawn
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh lifting off a snowy rooftop into a glowing pink and gold dawn, Santa Claus waving his hat, reindeer leaping, small bundled figures waving from beside the chimney. Portrait 3:4 aspect ratio.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy rooftop at sunrise with a red sleigh and two reindeer, Santa Claus winking and waving his hat, a tiny elf beside him, small bundled figures by the chimney, glowing pink and gold sky. Portrait 3:4 aspect ratio.
 ```
 
-Alt: At sunrise the sleigh rises from the family's snowy roof as small figures wave goodbye.
+Alt: At sunrise Santa winks beside the sleigh on the family's snowy roof.
 
 ### ending-honorary-elf
 

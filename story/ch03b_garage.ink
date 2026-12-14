@@ -1,9 +1,9 @@
 === garage ===
 # chapter:garage
-{~The garage was cold, dusty, and full of things nobody had touched since last summer.|The garage door rattled up, and there sat one bent sleigh among the bikes, the paint cans, and a lonely lawn flamingo.} # img:garage-bench
+{~The garage was cold, dusty, and full of things nobody had touched since last summer.|The garage door rattled up, and there sat one bent sleigh among the bikes and a lonely lawn flamingo.} # img:garage-bench
 One runner was bent like a pretzel, and the magic dial said "Maybe." The sleigh went "{ad_sound}" every time anybody leaned on it.
-Figgins scrambled out from under the sleigh and wrung his tiny hands.
-"Oh dear. We have no sleigh parts, only garage parts. I need {ad_number} screws and one {ad_adjective} gizmo!" # voice:elf
+Figgins scrambled out from under the sleigh.
+"Oh dear! I need {ad_number} screws and one {ad_adjective} gizmo!" # voice:elf
 -> gag("grownup") ->
 {~Everyone, make your best sleigh-engine noise!|Everybody, go "{ad_sound}" like a sleigh that wants to fly!} # act
 * [Hammer it flat and hope for the best]

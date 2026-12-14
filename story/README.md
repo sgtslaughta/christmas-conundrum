@@ -39,11 +39,12 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 - **Plural-safe ad-libs.** Any noun phrase can come back ("cookies", "a very large goat"). Never write "the {ad_food} is". Don't assume the value's nature ("it was an odd snack").
 - **Pet-safe wording.** Six pet types (dog, cat, hamster, goat, parrot, guinea-pig): no legs, paws or purring unless gated by `{sidekick_is_pet: ... | ...}`. A person sidekick is not a pet.
 - **Gender-neutral grandparents.** A grandparent cast member may be Grandma or Grandpa. Use `{R_name}` / `{grownup_label}`, never hardcode "Grandma" or he/she (use the pronoun helpers).
+- **Happy endings.** Every ending, verdict and letter is warm: Christmas is saved and Santa is grateful. The lowest verdict band is cheeky-but-on-the-Nice-List, never shaming. No "naughty", "coal", "menace" or "disappoint" there (a test enforces it).
 - **Cheeky option.** Most choice sets offer a kind choice (`~ nice += 1`) and a cheeky one (`~ nice -= 1`). Failures are funnier than successes, never dead ends.
 - **At least 4 different `ad_*` per chapter**, at least 1 `-> gag(...) ->`, and at least 1 item use.
 - **Item uses.** Items are used with `* {satchel ? Items.<id>} [Use {item_name(Items.<id>)}]`.
 - **Short book.** One choice set per chapter, 1-2 pages per chapter, 80-120 words per page (hard cap 150 with the longest adlib values and bonus item lines). Outcome and next beat share a page. Item uses whose choice set was cut become free bonus lines `{satchel ? Items.x: ...}`.
-- **One "who does it?" beat** per chapter: a choice per cast member, then `check`, with outcomes that vary by `*_age`.
+- **One-step "who does it?"** inside the chapter's single choice set: the 3 cast names, a kind option, a cheeky (-1) option and any 🎒 items together, each name going to a `check` with outcomes that vary by `*_age`.
 - No brands or trademarked characters (no "Rudolph"; Blitzen and Comet are fine). Family-friendly for ages 4-9, with the odd adult wink.
 - Keep each `.ink` file under 500 lines.
 
@@ -58,8 +59,18 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 {~Everyone, throw an invisible snowball and shout {ad_exclamation}!|Everybody shout {ad_exclamation} as loud as you can!} # act
 -> gag("sidekick") ->
 "Who throws first?" # voice:elf
-* [{hero_name}] -> throw("hero")
-* [{sidekick_name}] -> throw("sidekick")
+* [Wait for the snow to settle]
+    ~ nice += 1
+    -> end_snowball
+* [{hero_name}]
+    -> throw("hero")
+* [{sidekick_name}]
+    -> throw("sidekick")
+* [{grownup_name}]
+    -> throw("grownup")
+* [Throw one at Santa]
+    ~ nice -= 1
+    -> end_snowball
 * {satchel ? Items.tiny_umbrella} [🎒 Use {item_name(Items.tiny_umbrella)}]
     ~ nice += 1
     The umbrella popped open and the snowballs bounced away. # img:snowball-umbrella
@@ -131,7 +142,7 @@ Gags need no images or JSON, but a new `# sfx:` cue must exist in `src/data/sfx.
 
 4. Add an icon to `src/data/images.json`: `{ "id": "item-snow_hat", "kind": "icon", "core": true, "prompt": "a floppy knitted hat dusted with snow", "alt": "A floppy knitted hat dusted with snow." }`.
 5. Offer it somewhere: `-> take(Items.snow_hat) ->` (the tunnel handles a full satchel).
-6. Use it somewhere (required): `* {satchel ? Items.snow_hat} [🎒 Use {item_name(Items.snow_hat)}]`.
+6. Use it somewhere (required): as a choice `* {satchel ? Items.snow_hat} [🎒 Use {item_name(Items.snow_hat)}]` in the chapter's single choice set, or, where a chapter has no room, as a free bonus line `{satchel ? Items.snow_hat: {hero_name} put on {item_name(Items.snow_hat)}, and the snow slid right off.}`.
 7. If it should be droppable when the satchel is full, add a `* {satchel ? Items.snow_hat} [Drop ...]` choice in `take`, like its neighbours.
 
 ## Add an ending

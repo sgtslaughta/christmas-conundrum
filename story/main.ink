@@ -9,6 +9,10 @@ INCLUDE ch03a_roundup.ink
 INCLUDE ch03b_garage.ink
 INCLUDE ch03c_meltdown.ink
 INCLUDE ch04_takeoff.ink
+INCLUDE ch05_conundrum.ink
+INCLUDE ch05_yeti.ink
+INCLUDE ch05_accountant.ink
+INCLUDE ch05_geese.ink
 
 ~ SEED_RANDOM(seed)
 {hero_start > 0:

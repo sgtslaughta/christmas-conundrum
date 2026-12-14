@@ -334,5 +334,89 @@
     "core": true,
     "prompt": "a red sleigh with reindeer gliding above silver moonlit clouds, presents jostling in the back, a huge ominous dark shape looming on the horizon, stars overhead",
     "alt": "Above the moonlit clouds, a dark shape looms ahead of the sleigh."
+  },
+  {
+    "id": "yeti-appear",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a red sleigh with reindeer tossed by a howling blizzard in the night sky, a gigantic shaggy white yeti with big blue eyes and a red nose looming in the swirling snow, mid-sneeze, Santa Claus clutching his hat",
+    "alt": "A giant fluffy yeti sneezes a blizzard at the sleigh."
+  },
+  {
+    "id": "yeti-approach",
+    "kind": "scene",
+    "core": false,
+    "prompt": "a red sleigh hovering before a huge shivering furry yeti with bare blue toes in a swirling snowstorm, reindeer wobbling, small bundled figures peering over the sleigh rail",
+    "alt": "The sleigh hovers in the snow in front of the big grumpy yeti."
+  },
+  {
+    "id": "yeti-who",
+    "kind": "scene",
+    "core": false,
+    "prompt": "small bundled figures standing up in a red sleigh facing a huge white furry yeti across a swirl of snow, Santa and a tiny elf watching nervously",
+    "alt": "A small figure steps forward in the sleigh to face the yeti."
+  },
+  {
+    "id": "yeti-after",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a gentle giant yeti with a fancy sock on one big foot waving goodbye on a cloud, a clearing starry sky, a red sleigh with reindeer flying away, a tiny snowman at his feet",
+    "alt": "The friendly yeti waves as the sleigh sails off under a clear starry sky."
+  },
+  {
+    "id": "accountant-appear",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a very tall frosty snowman in tiny round spectacles and a scarf floating on a cloud shaped like a filing cabinet, holding an abacus and a clipboard, papers fluttering, a red sleigh with startled reindeer and Santa Claus in front",
+    "alt": "A tall snowman in tiny spectacles floats before the sleigh with an abacus and clipboard."
+  },
+  {
+    "id": "accountant-approach",
+    "kind": "scene",
+    "core": false,
+    "prompt": "a stern tall snowman accountant at a floating tiny desk piled with forms and stamps, abacus and clipboard in his mittens, Santa Claus looking sweaty, paperwork swirling around a red sleigh in the night sky",
+    "alt": "Paperwork swirls around the sleigh as the snowman accountant checks his forms."
+  },
+  {
+    "id": "accountant-who",
+    "kind": "scene",
+    "core": false,
+    "prompt": "small bundled figures standing up in a red sleigh before a very tall snowman in tiny spectacles at a floating desk, Santa and a tiny elf watching with worried faces, papers drifting through the night sky",
+    "alt": "A small figure steps up in the sleigh to face the snowman accountant."
+  },
+  {
+    "id": "accountant-after",
+    "kind": "scene",
+    "core": false,
+    "prompt": "a tall snowman in tiny spectacles stamping a glowing red approved mark on a sheet, papers fluttering like paper doves, a red sleigh with reindeer and Santa Claus flying off past a filing-cabinet shaped cloud",
+    "alt": "The snowman accountant stamps APPROVED as the sleigh flies on."
+  },
+  {
+    "id": "geese-appear",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a huge gang of white geese in tiny scarves blocking a night sky lane in a wall of flapping wings, a tiny hand-lettered sign, a red sleigh with startled reindeer and Santa Claus, moon behind the flock",
+    "alt": "A wall of scarf-wearing geese blocks the sleigh in the moonlit sky."
+  },
+  {
+    "id": "geese-approach",
+    "kind": "scene",
+    "core": false,
+    "prompt": "a bossy big goose in a tiny scarf at the front of a flock hovering in a wall before a red sleigh, reindeer shuffling sideways, Santa Claus scratching his head, moonlit clouds",
+    "alt": "The goose gang glares at the sleigh and will not move over."
+  },
+  {
+    "id": "geese-who",
+    "kind": "scene",
+    "core": false,
+    "prompt": "small bundled figures standing up in a red sleigh facing a flock of scarf-wearing geese in a moonlit sky, Santa and a tiny elf watching nervously",
+    "alt": "A small figure stands up in the sleigh to face the goose gang."
+  },
+  {
+    "id": "geese-after",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a flock of white geese in tiny scarves parting into two lines like a guard of honor under the moon, a red sleigh with reindeer gliding down the middle, Santa Claus waving his hat",
+    "alt": "The geese part into two lines as the sleigh glides through."
   }
 ]

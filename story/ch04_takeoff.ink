@@ -108,7 +108,3 @@ Santa gave a happy sigh.
 {~Blitzen's ears went flat.|Comet gulped.}
 {~"Uh-oh. I do not like the look of that."|"That is not a cloud. Clouds do not have eyes."} # voice:reindeer
 -> conundrum
-
-=== conundrum ===
-// stub — replaced in 8e
--> END

@@ -209,6 +209,22 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: A red sleigh crashes onto a snowy roof in a shower of sparkles while reindeer tumble through the air.
 
+### santa-dazed
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dazed jolly Santa Claus in a red suit sitting in the snow on a rooftop with a pine needle on his nose, beard full of sparkles, hat on sideways, a wrecked sleigh and loose presents behind him, small generic figures in winter coats seen from behind waving. Portrait 3:4 aspect ratio.
+```
+
+Alt: A dazed Santa sits in the snow on the roof with a sideways hat and a sparkly beard.
+
+### santa-reindeer
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, two shaggy reindeer, one upside down, popping out of a snowbank with antlers tangled and glitter in the air, Santa and a tiny elf looking on, a purple dawn creeping into the sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: Two tangled reindeer pop out of a snowbank as the sky starts to turn purple with dawn.
+
 ### crash-ladder
 
 ```
@@ -224,3 +240,11 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: Bundled figures scramble onto the snowy roof beside a smoking sleigh.
+
+### santa-elf
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny Chief Elf with a big green jingling hat and a huge clipboard hanging upside down by one boot from a drainpipe, soot on his face, a smoking sleigh behind him on a snowy roof. Portrait 3:4 aspect ratio.
+```
+
+Alt: A tiny elf with a giant clipboard hangs upside down from a drainpipe beside the wrecked sleigh.

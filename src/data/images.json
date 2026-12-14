@@ -187,5 +187,26 @@
     "core": false,
     "prompt": "small generic figures in bundled winter gear climbing onto a snowy rooftop beside a chimney, soot and snow flying, golden sparkles drifting up, a smoking red sleigh ahead of them",
     "alt": "Bundled figures scramble onto the snowy roof beside a smoking sleigh."
+  },
+  {
+    "id": "santa-dazed",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a dazed jolly Santa Claus in a red suit sitting in the snow on a rooftop with a pine needle on his nose, beard full of sparkles, hat on sideways, a wrecked sleigh and loose presents behind him, small generic figures in winter coats seen from behind waving",
+    "alt": "A dazed Santa sits in the snow on the roof with a sideways hat and a sparkly beard."
+  },
+  {
+    "id": "santa-elf",
+    "kind": "scene",
+    "core": false,
+    "prompt": "a tiny Chief Elf with a big green jingling hat and a huge clipboard hanging upside down by one boot from a drainpipe, soot on his face, a smoking sleigh behind him on a snowy roof",
+    "alt": "A tiny elf with a giant clipboard hangs upside down from a drainpipe beside the wrecked sleigh."
+  },
+  {
+    "id": "santa-reindeer",
+    "kind": "scene",
+    "core": true,
+    "prompt": "two shaggy reindeer, one upside down, popping out of a snowbank with antlers tangled and glitter in the air, Santa and a tiny elf looking on, a purple dawn creeping into the sky",
+    "alt": "Two tangled reindeer pop out of a snowbank as the sky starts to turn purple with dawn."
   }
 ]

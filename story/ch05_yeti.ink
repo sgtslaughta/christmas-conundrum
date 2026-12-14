@@ -88,5 +88,5 @@ In the end, the yeti was no monster, just a big, soft, shivering fellow with a s
     {~It was messy, and loud, and somebody was missing a mitten, but the storm fizzled out all the same.|The storm fizzled out, because the yeti was too embarrassed to keep sneezing.}
 }
 "Come back soon! Or never! Whichever you like! I will sneeze you a tailwind." # voice:yeti
-{~{solved_by == "sock": The sleigh lifted off, and the yeti waved until they were a speck, with one fancy toe wiggling.|The sleigh lifted off, and the yeti waved until they were a speck.}|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
+{~{solved_by == "sock": The sleigh lifted off, and the yeti waved until the sleigh was a speck, with one fancy toe wiggling.|The sleigh lifted off, and the yeti waved until the sleigh was a speck.}|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
 -> delivery

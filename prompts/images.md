@@ -455,7 +455,7 @@ Alt: A kind old woman hands cookies to the sleigh crew outside her cosy cottage.
 golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tall snowman in tiny spectacles stamping a glowing red checkmark-shaped mark on a blank sheet, no readable text, papers fluttering like paper doves, a red sleigh with reindeer and Santa Claus flying off past a filing-cabinet shaped cloud. Portrait 3:4 aspect ratio.
 ```
 
-Alt: The snowman accountant waves a mitten as the sleigh flies on.
+Alt: A tall snowman in tiny spectacles stamps a mark on a sheet of paper as the sleigh flies past his filing-cabinet cloud.
 
 ### delivery-inside
 

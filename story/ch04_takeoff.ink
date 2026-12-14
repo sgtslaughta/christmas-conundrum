@@ -32,15 +32,15 @@ The air smelled of {ad_smell}, which nobody could explain. Then the pretty light
 
 = grandmas
 {~A little house with a bright porch light sat at the edge of town, and a warm smile of smoke curled from its chimney.|The sleigh landed in a snowy yard in front of a little house that smelled of cinnamon and warm bread.} # img:takeoff-grandmas
-Old Granny Frost was already at the door in her slippers.
+Granny Frost was already at the door in her slippers.
 "Goodness, you are late! Come in, come in, you are letting in the cold." # voice:narrator
 She stuffed cookies and {ad_food} into every pocket and hugged Santa right off the ground.
 {satchel ? Items.upside_down_map: {hero_name} turned {item_name(Items.upside_down_map)} upside down, and it showed a shortcut through the clouds.}
-The reindeer kissed her nose goodbye, and the sleigh swooped back into the sky.
+The reindeer kissed her nose, and the sleigh swooped off.
 -> rejoin
 
 = rejoin
-{~Up above the clouds, somewhere over {ad_place}, the moon was big and the air was thin and cold.|The sleigh burst into the moonlight, somewhere over {ad_place}, as if somebody had turned the lights on.}
-But far ahead, a dark shape rose out of the clouds, and a cold wind blew down from it. Blitzen's ears went flat.
+{~Above the clouds, somewhere over {ad_place}, the moon was big and the air was cold.|The sleigh burst into moonlight over {ad_place}, as if somebody had flipped a switch.}
+But far ahead, a dark shape rose from the clouds, and a cold wind blew down. Blitzen's ears went flat.
 "Uh-oh. That is not a cloud. Clouds do not have eyes." # voice:reindeer
 -> conundrum

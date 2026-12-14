@@ -22,7 +22,7 @@ Everyone, gasp and shout "{ad_exclamation}" # act
     {~{grownup_name} held out the rattling box. "Item forty-two," said {grownup_they}. The accountant opened it, and a tiny marching band burst out and played "{ad_sillyWord}" as loud as it could.|The box popped open on its own, and out poured confetti, balloons, and three hundred little rubber stamps that all said APPROVED.} # sfx:sparkle
     "Unitemized, unlabeled, and untaxable. How wonderful!" # voice:accountant
     -> accountant_after
-* {satchel ? Items.whoopee_cushion} [🎒 Slip {item_name(Items.whoopee_cushion)} on his chair]
+* {satchel ? Items.whoopee_cushion} [🎒 Slip {item_name(Items.whoopee_cushion)} under him]
     ~ nice -= 1
     ~ solved_by = "whoopee_cushion"
     ~ conundrum_passed = true
@@ -34,7 +34,7 @@ Everyone, gasp and shout "{ad_exclamation}" # act
     ~ nice -= 1
     ~ solved_by = ""
     ~ conundrum_passed = false
-    {~{hero_name} scribbled a "receipt" in crayon. It said COOKIES: A LOT and was signed with a smiley face.|{grownup_name} wrote "RECEIPT" on a napkin and passed it over with a straight face.}
+    {~{hero_name} scribbled a "receipt" in crayon. It said COOKIES: A LOT and was signed with a smiley face.|{grownup_name} wrote "RECEIPT" in crayon on a napkin and passed it over with a straight face.}
     The accountant inspected it through a magnifying glass, and wrote a bill for fourteen candy canes for "fraudulent crayon work."
     "Crayon is not legal tender. That is a fine, and so is this." # voice:accountant
     -> accountant_after

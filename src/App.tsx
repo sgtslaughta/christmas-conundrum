@@ -5,6 +5,8 @@ import CastForm from './components/CastForm'
 import Book from './components/Book'
 import Satchel from './components/Satchel'
 import Controls from './components/Controls'
+import EndSpread from './components/EndSpread'
+import PrintView from './components/PrintView'
 import Snow from './components/Snow'
 import { decodeSetup, encodeSetup, isValidSetup } from './cast/hash'
 import { createNarrator } from './audio/narrator'
@@ -23,6 +25,8 @@ function saved(): Setup | null {
     return null
   }
 }
+
+const newSeed = () => (crypto.getRandomValues(new Uint32Array(1))[0] & 0x7fffffff) || 1
 
 const fromHash = (): Setup | null => decodeSetup(location.hash.slice(1))
 
@@ -79,9 +83,31 @@ export default function App() {
       />
     )
   }
-  if (screen === 'end') return <main className="p-8 text-center text-parchment">The End</main>
+  const print = <PrintView pages={pages} setup={setup} />
+  if (screen === 'end') {
+    return (
+      <>
+        <EndSpread
+          snap={snap}
+          onAgain={() => {
+            const s = { ...setup, seed: newSeed() }
+            location.hash = encodeSetup(s)
+            setSetup(s)
+            story.start(s)
+            setScreen('book')
+          }}
+          onNewCast={() => {
+            history.replaceState(null, '', location.pathname)
+            setScreen('form')
+          }}
+        />
+        {print}
+      </>
+    )
+  }
 
   return (
+    <>
     <main className="relative min-h-screen px-2 pb-16 sm:px-6">
       <Snow />
       <Controls
@@ -107,5 +133,7 @@ export default function App() {
       )}
       <Satchel snap={snap} setup={setup} />
     </main>
+    {print}
+    </>
   )
 }

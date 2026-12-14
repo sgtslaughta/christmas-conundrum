@@ -38,7 +38,8 @@ Who would sneak the presents down the chimney?
     ~ nice += 1
     {~{hero_name} held up {item_name(Items.magic_key)}, and it glowed like a tiny lighthouse.|{grownup_name} spotted the old key in the satchel and cleared {grownup_their} throat.} # img:delivery-inside
     {~"Why not use the front door?" # voice:narrator|"Santa, have you ever tried the front door?" # voice:narrator}
-    {~"The front... door." Santa blinked. "Well, bless my boots. In all these years, I never thought of that." # voice:santa|"The door! Of course! I have been going down chimneys since the dawn of time!" # voice:santa}
+    Santa blinked.
+    {~"The front... door. Well, bless my boots. In all these years, I never thought of that." # voice:santa|"The door! Of course! I have been going down chimneys since the dawn of time!" # voice:santa}
     {~Click! The key turned like it had been waiting for this its whole life, and the door swung open without a creak.|The magic key slid into the lock, and the door sighed open on the quietest hinges in the world.} # sfx:sparkle
     {~On tiptoe, the family and Santa's little helpers carried every present in through the hallway, around the sleeping {ad_animal}-shaped slippers, and under the tree.|One by one the presents went under the tree, and not a single floorboard so much as squeaked.}
     Figgins brushed off his boots.
@@ -116,7 +117,8 @@ Santa lowered his voice.
     ~ nice += 1
     ~ secret_kept = true
     {~{hero_name} pressed a finger to {hero_their} lips, and Santa winked. The whole crew grinned and nodded.|Everyone made a pinky promise on the spot, even the reindeer, who had to use a hoof.} # img:delivery-secret
-    {~"Good as gold." Santa tipped his hat. "Merry Christmas, and good night." # voice:santa|"You are the best crew a Santa ever had. Ho ho ho!" # voice:santa}
+    Santa tipped his hat.
+    {~"Good as gold. Merry Christmas, and good night." # voice:santa|"You are the best crew a Santa ever had. Ho ho ho!" # voice:santa}
     {~Up went the sleigh, over the roof and into the pink and gold, and the bells faded until they sounded just like the wind.|The sleigh rose into the dawn, and the last bell was swallowed by a cloud.} # sfx:sleigh-bells
     {~Down in the quiet house, a single bell tinkled once more, and then there was only snow.|Everybody tiptoed to bed, with a smile and a secret as warm as cocoa.}
     -> endings

@@ -68,6 +68,13 @@ for (const [name, setup] of Object.entries(CASTS)) {
         }
     })
 
+    it.skipIf(!STORY_READY)('every page has an img (except take-swap pages)', () => {
+      const swap = /^(Out goes |Ah well\.|Some treasures are meant|Maybe next time, little|The satchel is a very strict)/
+      for (const { pages } of results[name])
+        for (const p of pages)
+          if (!p.img) expect(swap.test(p.segments[0]?.text ?? ''), `no img: ${p.segments[0]?.text}`).toBe(true)
+    })
+
     it.skipIf(!STORY_READY)('every walk ends with an ending', () => {
       for (const { pages } of results[name]) expect(pages.some((p) => p.ending)).toBe(true)
     })
@@ -91,6 +98,25 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     const src = inkFiles('story').map((f) => readFileSync(f, 'utf8')).join('\n')
     for (const id of itemIds)
       expect(new RegExp(`satchel\\s*\\?\\s*Items\\.${id}\\b|satchel\\s+has\\s+Items\\.${id}\\b`).test(src), `item ${id}`).toBe(true)
+  })
+  it('every scene image is displayed somewhere', () => {
+    const shown = new Set(all().flatMap((r) => r.pages.map((p) => p.img)))
+    // cover is shown by the title screen, not a story page
+    const unseen = images.filter((i) => i.kind === 'scene' && i.id !== 'cover' && !shown.has(i.id)).map((i) => i.id)
+    expect(unseen, 'scene images never displayed').toEqual([])
+  })
+  it('voice lines hold only quoted speech', () => {
+    const bad: string[] = []
+    // letter.ink is Santa's letter read aloud: every line is his speech, so it is exempt
+    for (const f of inkFiles('story').filter((f) => !f.endsWith('letter.ink')))
+      for (const line of readFileSync(f, 'utf8').split('\n')) {
+        const m = line.match(/^(.*?)#\s*voice:/)
+        if (!m) continue
+        // drop quoted speech and shuffle/logic syntax, then require no words left
+        const rest = m[1].replace(/"[^"]*"/g, '').replace(/[{}|~<>-]|[a-z_]+\s*:|\bnot\b|\bor\b|\band\b|[A-Za-z_.]+\s*[=!]=\s*\w+|\w+\([^)]*\)/g, '').replace(/[\s,.!?—…]/g, '')
+        if (rest) bad.push(`${f}: ${line.trim()}`)
+      }
+    expect(bad).toEqual([])
   })
   it('finishes under 30s', () => expect(Date.now() - t0).toBeLessThan(30_000))
 })

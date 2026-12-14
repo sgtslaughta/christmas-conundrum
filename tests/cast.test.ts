@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { decodeSetup, encodeSetup } from '../src/cast/hash'
+import { dedicationLine } from '../src/cast/dedication'
 import { inkVars } from '../src/cast/inkVars'
 import { ADLIB_POOLS, normalizeSetup, randomSetup } from '../src/cast/pools'
 import { baseStats, statsFor } from '../src/cast/stats'
@@ -98,4 +99,11 @@ test('normalizeSetup fills empty adlib from decoded hash', () => {
   s.adlibs.food = '  '
   const d = decodeSetup(encodeSetup(s))!
   expect(normalizeSetup(d).adlibs.food.trim()).not.toBe('')
+})
+
+test('dedicationLine omits empty parts', () => {
+  expect(dedicationLine({ owner: 'Pip', teller: 'Nana' })).toBe('This book belongs to Pip, told by Nana')
+  expect(dedicationLine({ owner: 'Pip', teller: ' ' })).toBe('This book belongs to Pip')
+  expect(dedicationLine({ owner: '', teller: 'Nana' })).toBe('Told by Nana')
+  expect(dedicationLine({ owner: '', teller: '' })).toBeNull()
 })

@@ -9,6 +9,7 @@ import EndSpread from './components/EndSpread'
 import PrintView from './components/PrintView'
 import Snow from './components/Snow'
 import { decodeSetup, encodeSetup, isValidSetup } from './cast/hash'
+import { dedicationLine } from './cast/dedication'
 import { normalizeSetup } from './cast/pools'
 import { createNarrator } from './audio/narrator'
 import { loadJSON } from './hooks/useLocalStorage'
@@ -126,6 +127,9 @@ export default function App() {
           setScreen('form')
         }}
       />
+      {current === 0 && dedicationLine(setup.dedication) && (
+        <p className="mb-2 text-center font-display text-lg text-berry italic">{dedicationLine(setup.dedication)}</p>
+      )}
       <Book pages={pages} current={current} spread={spread} reduced={reduced} onChoose={story.choose} onFlip={flip} />
       {story.done && current === pages.length - 1 && (
         <div className="mt-6 text-center">

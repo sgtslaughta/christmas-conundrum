@@ -14,7 +14,7 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
           </h1>
           <div className="gilt-border w-full max-w-sm overflow-hidden bg-holly/10">
             {broken ? (
-              <div className="flex aspect-[3/4] flex-col items-center justify-center gap-3 bg-holly/15 p-6">
+              <div className="flex h-[45dvh] flex-col items-center justify-center gap-3 bg-holly/15 p-6">
                 <span className="text-7xl" aria-hidden="true">❄️</span>
                 <span className="font-display text-xl text-holly">The Christmas Conundrum</span>
               </div>
@@ -22,7 +22,7 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
               <img
                 src={import.meta.env.BASE_URL + 'art/cover.webp'}
                 alt="Storybook cover: a snowy Christmas scene"
-                className="block w-full"
+                className="mx-auto block max-h-[45dvh] w-auto object-contain"
                 onError={() => setBroken(true)}
               />
             )}

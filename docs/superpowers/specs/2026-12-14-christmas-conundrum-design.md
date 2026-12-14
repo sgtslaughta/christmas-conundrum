@@ -72,7 +72,7 @@ Feel: classic golden-age fairy-tale / animated-classic storybook. Warm, magical,
 - **Dedication** fields: "This book belongs to ___", "Told by ___"; year auto-filled.
 
 ### 7.3 Story structure & entropy
-- One reading ≈ 10–14 pages, 5–10 min aloud.
+- One reading ≈ 10–14 pages, 5–10 min aloud (enforced by length guards in `tests/content.test.ts`: ≤ 16 pages, ≤ 1,500 words, ≤ 150 words/page).
 - 5–6 choice points, 2–3 options each; branch-and-rejoin (diamond) structure.
 - 8–10 endings.
 - 3–5 text variants per beat (Ink shuffle).

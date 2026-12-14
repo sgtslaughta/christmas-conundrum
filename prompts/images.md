@@ -20,7 +20,7 @@ Alt: A family in winter coats watches a sleigh crash onto their snowy roof in a 
 ### item-fruitcake
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dense, dark, brick-like fruitcake with candied cherries, tied with a faded ribbon. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dense, dark, brick-like fruitcake with candied cherries, tied with a faded ribbon. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A dense, dark, brick-like fruitcake with candied cherries, tied with a faded ribbon.
@@ -28,7 +28,7 @@ Alt: A dense, dark, brick-like fruitcake with candied cherries, tied with a fade
 ### item-kazoo
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a shiny brass-colored kazoo with a red ribbon. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a shiny brass-colored kazoo with a red ribbon. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A shiny brass-colored kazoo with a red ribbon.
@@ -36,7 +36,7 @@ Alt: A shiny brass-colored kazoo with a red ribbon.
 ### item-sock
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, one extremely fancy striped sock with a gold tassel and a tiny bow. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, one extremely fancy striped sock with a gold tassel and a tiny bow. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: One extremely fancy striped sock with a gold tassel and a tiny bow.
@@ -44,7 +44,7 @@ Alt: One extremely fancy striped sock with a gold tassel and a tiny bow.
 ### item-hoof_polish
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small glass bottle of glittering silver hoof polish with a tiny brush. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small glass bottle of glittering silver hoof polish with a tiny brush. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A small glass bottle of glittering silver hoof polish with a tiny brush.
@@ -52,7 +52,7 @@ Alt: A small glass bottle of glittering silver hoof polish with a tiny brush.
 ### item-duct_tape
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a rumpled roll of silver duct tape with a torn end. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a rumpled roll of silver duct tape with a torn end. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A rumpled roll of silver duct tape with a torn end.
@@ -60,7 +60,7 @@ Alt: A rumpled roll of silver duct tape with a torn end.
 ### item-jingle_bell
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a single large golden jingle bell with a red ribbon. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a single large golden jingle bell with a red ribbon. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A single large golden jingle bell with a red ribbon.
@@ -68,7 +68,7 @@ Alt: A single large golden jingle bell with a red ribbon.
 ### item-reading_glasses
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a pair of round wire-rimmed reading glasses on a beaded chain. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a pair of round wire-rimmed reading glasses on a beaded chain. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A pair of round wire-rimmed reading glasses on a beaded chain.
@@ -76,7 +76,7 @@ Alt: A pair of round wire-rimmed reading glasses on a beaded chain.
 ### item-magic_key
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, an ornate old brass skeleton key with a swirly bow and a faint golden glow. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, an ornate old brass skeleton key with a swirly bow and a faint golden glow. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: An ornate old brass skeleton key with a swirly bow and a faint golden glow.
@@ -84,7 +84,7 @@ Alt: An ornate old brass skeleton key with a swirly bow and a faint golden glow.
 ### item-candy_cane_hook
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a giant red-and-white candy cane tied to a coil of rope, like a grappling hook. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a giant red-and-white candy cane tied to a coil of rope, like a grappling hook. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A giant red-and-white candy cane tied to a coil of rope, like a grappling hook.
@@ -92,7 +92,7 @@ Alt: A giant red-and-white candy cane tied to a coil of rope, like a grappling h
 ### item-snow_globe
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a round snow globe with a tiny cottage and a swirling little blizzard inside. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a round snow globe with a tiny cottage and a swirling little blizzard inside. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A round snow globe with a tiny cottage and a swirling little blizzard inside.
@@ -100,7 +100,7 @@ Alt: A round snow globe with a tiny cottage and a swirling little blizzard insid
 ### item-rubber_chicken
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a floppy yellow rubber chicken with a silly expression and a tiny crown. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a floppy yellow rubber chicken with a silly expression and a tiny crown. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A floppy yellow rubber chicken with a silly expression and a tiny crown.
@@ -108,7 +108,7 @@ Alt: A floppy yellow rubber chicken with a silly expression and a tiny crown.
 ### item-cocoa_thermos
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dented red thermos with steam and a marshmallow floating out of the top. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a dented red thermos with steam and a marshmallow floating out of the top. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A dented red thermos with steam and a marshmallow floating out of the top.
@@ -116,7 +116,7 @@ Alt: A dented red thermos with steam and a marshmallow floating out of the top.
 ### item-upside_down_map
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a rolled-open parchment map of the North Pole drawn upside down, with a gilded compass rose. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a rolled-open parchment map of the North Pole drawn upside down, with a gilded compass rose. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A rolled-open parchment map of the North Pole drawn upside down, with a gilded compass rose.
@@ -124,7 +124,7 @@ Alt: A rolled-open parchment map of the North Pole drawn upside down, with a gil
 ### item-light_tangle
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a hopelessly tangled ball of glowing multicolored string lights. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a hopelessly tangled ball of glowing multicolored string lights. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A hopelessly tangled ball of glowing multicolored string lights.
@@ -132,7 +132,7 @@ Alt: A hopelessly tangled ball of glowing multicolored string lights.
 ### item-pinecone_of_wisdom
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a wise-looking pinecone with a dusting of snow and a faint golden glow. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a wise-looking pinecone with a dusting of snow and a faint golden glow. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A wise-looking pinecone with a dusting of snow and a faint golden glow.
@@ -140,7 +140,7 @@ Alt: A wise-looking pinecone with a dusting of snow and a faint golden glow.
 ### item-carrot
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, one large bright orange carrot with leafy green top and a tiny gold star tag. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, one large bright orange carrot with leafy green top and a tiny gold star tag. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: One large bright orange carrot with leafy green top and a tiny gold star tag.
@@ -148,7 +148,7 @@ Alt: One large bright orange carrot with leafy green top and a tiny gold star ta
 ### item-ugly_sweater
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a gloriously ugly knitted holiday sweater with a lumpy reindeer and pom-poms. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a gloriously ugly knitted holiday sweater with a lumpy reindeer and pom-poms. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A gloriously ugly knitted holiday sweater with a lumpy reindeer and pom-poms.
@@ -156,7 +156,7 @@ Alt: A gloriously ugly knitted holiday sweater with a lumpy reindeer and pom-pom
 ### item-whoopee_cushion
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a fat whoopee cushion decorated with holly leaves, slightly deflated. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a fat whoopee cushion decorated with holly leaves, slightly deflated. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A fat whoopee cushion decorated with holly leaves, slightly deflated.
@@ -164,7 +164,7 @@ Alt: A fat whoopee cushion decorated with holly leaves, slightly deflated.
 ### item-tiny_umbrella
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny paper umbrella in red and green, held open. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny paper umbrella in red and green, held open. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A tiny paper umbrella in red and green, held open.
@@ -172,7 +172,7 @@ Alt: A tiny paper umbrella in red and green, held open.
 ### item-half_cookie
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, half a frosted sugar cookie with a bite taken out and a few crumbs. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, half a frosted sugar cookie with a bite taken out and a few crumbs. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: Half a frosted sugar cookie with a bite taken out and a few crumbs.
@@ -180,7 +180,7 @@ Alt: Half a frosted sugar cookie with a bite taken out and a few crumbs.
 ### item-elf_hat
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a floppy green elf hat with a bell on the tip and a striped brim. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a floppy green elf hat with a bell on the tip and a striped brim. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A floppy green elf hat with a bell on the tip and a striped brim.
@@ -188,7 +188,7 @@ Alt: A floppy green elf hat with a bell on the tip and a striped brim.
 ### item-mystery_box
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small gift box wrapped in mismatched paper and string, with a question mark tag, seeming to wobble. Square, single object, transparent background, no border, no frame.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small gift box wrapped in mismatched paper and string, with a question mark tag, seeming to wobble. Square, single object centered on a plain warm parchment background, no border, no frame.
 ```
 
 Alt: A small gift box wrapped in mismatched paper and string, with a question mark tag, seeming to wobble.

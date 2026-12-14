@@ -27,7 +27,7 @@ const mk = (hero: Person, sidekick: Setup['cast']['sidekick'], grownup: Setup['c
   dedication: { owner: '', teller: '' },
   seed: 1,
 })
-const kid = (n: string, a: Person['age'], p: Person['pronoun'], i: number) => ({ ...person(n, a, p, i), kind: 'person' as const, petType: 'dog' as const })
+const sidekickPerson = (n: string, a: Person['age'], p: Person['pronoun'], i: number) => ({ ...person(n, a, p, i), kind: 'person' as const, petType: 'dog' as const })
 const CASTS: Record<string, Setup> = {
   'all-kids': mk(person('Pip', 'little-kid', 'she', 1), sidekickPerson('Fig', 'big-kid', 'he', 3), { ...person('Wren', 'teen', 'they', 22), label: 'Mom' }),
   'all-adults': mk(person('Olive', 'grandparent', 'she', 2), sidekickPerson('Rowan', 'adult', 'he', 5), { ...person('Hazel', 'adult', 'she', 7), label: 'Auntie' }),

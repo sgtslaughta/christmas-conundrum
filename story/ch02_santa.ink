@@ -46,7 +46,7 @@ Santa smiled a very small smile.
 * [Fix the sleigh in the garage]
     {~"Sleigh first," said {hero_name}. "We can't go anywhere without it." Santa tapped his nose, which meant yes.|"Let's fix the sleigh," said {hero_name}. Figgins saluted with the wrong hand.|"We need the sleigh," said {hero_name}. {grownup_name} reached for a wrench, and a roll of tape.}
     -> garage
-* [Calm Santa's big meltdown]
+* [Calm poor Figgins down]
     ~ nice += 1
-    {~"Santa first," said {hero_name}. "He looks like he could use a hug." Santa sniffled and said, "I could."|"Santa needs a minute," said {hero_name}. Santa sat on the sleigh and wept into his beard.|"First, Santa," said {hero_name}, and handed him a tissue. Santa blew his nose like a trumpet.}
+    {~"Figgins first," said {hero_name}. "He looks like he could use a hug." From the kitchen came a loud, soggy sniffle.|"Figgins needs a minute," said {hero_name}. Behind the kitchen door, a tiny wail went up, and a pan went clang.|"First, Figgins," said {hero_name}, and picked up a tissue. Santa nodded and pointed at the kitchen, where a small green elf was sobbing into a muffin.}
     -> meltdown

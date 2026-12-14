@@ -2,10 +2,10 @@
 # chapter:garage
 {~The family garage was cold, dusty, and full of things nobody had touched since last summer.|The garage door rattled up, and there it sat: one bent sleigh among the bikes, the paint cans, and a lonely lawn flamingo.|Everyone shuffled into the garage, where the sleigh had been hauled in and parked between the lawnmower and a canoe.} # page # img:garage-sleigh
 {~The sleigh had a crooked runner, a wobbly seat, and a smoking engine that sounded like a sad accordion.|One runner was bent like a pretzel, the seat spun in circles, and the magic dial said "Maybe."|The sleigh creaked, wheezed, and went "{ad_sound}" every time anybody leaned on it.}
-{~Figgins climbed onto the front and tapped the dashboard with a tiny wrench. A spring went "boing" and flew out of the side.|Figgins popped open a hatch and peered inside. "Hm," he said, and closed it again. "That is a lot of hm."|Figgins unrolled a repair manual that was longer than he was. It was written entirely in {ad_adjective} handwriting.}
+{~Figgins climbed onto the front and tapped the dashboard with a tiny wrench. A spring went "boing" and flew out of the side.|Figgins popped open a hatch, peered inside, and closed it again.|Figgins unrolled a repair manual that was longer than he was. It was written entirely in {ad_adjective} handwriting.}
 -> gag("grownup") ->
 Figgins hopped down and wrung his tiny hands.
-{~"We do not have the right parts. We have no sleigh parts. We have the parts of a garage."|"I need {ad_number} sleigh screws and a gizmo. I will take whatever junk you have."|"The sleigh can be fixed with anything, if you believe in it. And a bit of glue."} # voice:elf
+{~"Hm. That is a lot of hm."|"Oh dear. Oh dear. Oh, dear."|"We do not have the right parts. We have no sleigh parts. We have the parts of a garage."|"I need {ad_number} sleigh screws and a gizmo. I will take whatever junk you have."|"The sleigh can be fixed with anything, if you believe in it. And a bit of glue."} # voice:elf
 {~{grownup_name} rolled up {grownup_their} sleeves and began to dig through a box marked STUFF.|{hero_name} found a toolbox, and {sidekick_name} found a tin of something that might have been paint.|The family began to rummage through shelves, boxes, and a bucket of mystery bolts.}
 -> take(Items.magic_key) ->
 -> fix
@@ -15,6 +15,7 @@ Figgins hopped down and wrung his tiny hands.
 {~Santa peered over the heap and nodded slowly.|Santa tapped the sleigh with one finger, and a piece of it fell off.|Santa scratched his beard and stared into the middle distance.}
 {~"I have flown on worse. Not much worse, but worse."|"That is probably fine."|"In my day, we fixed sleighs with candy canes and prayer."} # voice:santa
 {~One runner needed to be straightened, and one seat needed to stay put.|The runner was bent, the dial was stuck, and something under the seat was ticking.|The sleigh had three problems, and one of them was a squirrel.}
+{~Everyone, make your best sleigh-engine noise!|Everybody, go "{ad_sound}" like a sleigh that wants to fly!|Everyone, rev up the sleigh with your loudest engine noise!} # act
 * [Hammer it flat and hope for the best]
     ~ nice -= 1
     {~{grownup_name} grabbed a hammer and gave the runner a good whack. BONG! The sleigh straightened up, and so did everyone's hair.|{hero_name} hit the runner with a mallet, and a very good "{ad_sound}!" came out. The runner was straight. It was also a little bit flat.|Bang, clang, wham! By the time the dust settled, the runner was straight, and the hammer was bent.} # sfx:crash
@@ -62,7 +63,7 @@ Figgins hopped down and wrung his tiny hands.
 -> wrap
 
 = wrap
-{~The sleigh gave a long, happy shudder, and every bolt in it rattled into place.|The sleigh coughed, wheezed, and then hummed like a happy cat.|The sleigh gave a wobble, a wheeze, and a long happy sigh, and it was whole again.} # page # img:garage-fixed
+{~The sleigh gave a long, happy shudder, and every bolt in it rattled into place.|The sleigh coughed, wheezed, and then hummed like a happy cat.|The sleigh gave a wobble, a wheeze, and a long happy sigh, and it was whole again.} # img:garage-fixed
 {~The magic dial swung from "Maybe" to "Definitely," and the whole garage lit up gold.|The dial spun, the bells jingled, and one last spark popped out of the engine like a firecracker.|A stream of golden sparkles poured out of the runners and settled all over the lawn flamingo.} # sfx:sparkle
 Figgins did a little dance on the dashboard.
 {~"Brilliant! Perfectly, absolutely, probably safe!"|"It is fixed! It is mostly fixed! It is as fixed as a sleigh can be!"|"Hooray! Nobody say anything about the squirrel."} # voice:elf

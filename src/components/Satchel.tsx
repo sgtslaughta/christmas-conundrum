@@ -19,7 +19,7 @@ export default function Satchel({ snap, setup }: { snap: Snapshot; setup: Setup 
       <button
         type="button"
         onClick={() => dlg.current?.showModal()}
-        className="fixed top-1/3 right-0 z-20 rounded-l-lg border-2 border-r-0 border-gilt bg-berry px-2 py-4 font-display text-sm text-parchment shadow-lg [writing-mode:vertical-rl] focus-visible:outline-3 focus-visible:outline-gilt"
+        className="fixed right-3 bottom-3 z-20 rounded-lg border-2 border-gilt bg-berry px-4 py-2 font-display text-sm text-parchment shadow-lg min-[900px]:top-1/3 min-[900px]:right-0 min-[900px]:bottom-auto min-[900px]:rounded-l-lg min-[900px]:rounded-r-none min-[900px]:border-r-0 min-[900px]:px-2 min-[900px]:py-4 min-[900px]:[writing-mode:vertical-rl] focus-visible:outline-3 focus-visible:outline-gilt"
       >
         🎒 Satchel{snap.satchel.length > 0 && ` (${snap.satchel.length})`}
       </button>

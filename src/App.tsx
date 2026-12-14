@@ -55,6 +55,7 @@ export default function App() {
   useEffect(() => {
     if (screen !== 'book') return
     const key = (e: KeyboardEvent) => {
+      if (document.querySelector('dialog[open]')) return
       if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target as HTMLElement).tagName)) return
       if (e.key === 'ArrowLeft') flip(current - 1)
       else if (e.key === 'ArrowRight') flip(current + 1)
@@ -63,6 +64,7 @@ export default function App() {
     return () => removeEventListener('keydown', key)
   }, [screen, current, flip])
 
+  if (screen === 'book' && setup && !snap) return null // story starting from hash
   if (screen === 'cover') return <Cover onBegin={() => setScreen('form')} />
   if (screen === 'form' || !setup || !snap) {
     return (
@@ -97,7 +99,10 @@ export default function App() {
       <Book pages={pages} current={current} spread={spread} reduced={reduced} onChoose={story.choose} onFlip={flip} />
       {story.done && current === pages.length - 1 && (
         <div className="mt-6 text-center">
-          <button type="button" className="btn-gilt text-lg" onClick={() => setScreen('end')}>The End</button>
+          <button type="button" className="btn-gilt text-lg" onClick={() => {
+              narr.stop()
+              setScreen('end')
+            }}>The End</button>
         </div>
       )}
       <Satchel snap={snap} setup={setup} />

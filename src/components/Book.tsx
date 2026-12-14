@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef } from 'react'
+import { useCallback, useEffect, useMemo, useRef } from 'react'
 import HTMLFlipBook from 'react-pageflip'
 import { AnimatePresence, motion } from 'motion/react'
 import StoryPageView from './StoryPageView'
@@ -20,6 +20,7 @@ const imgFor = (pages: StoryPage[], i: number) => {
   for (let k = i; k >= 0; k--) if (pages[k].img) return pages[k].img
 }
 
+const NO_STYLE = {}
 type FlipProps = React.ComponentProps<typeof HTMLFlipBook>
 
 export default function Book({ pages, current, spread, reduced, onChoose, onFlip }: Props) {
@@ -36,6 +37,45 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
     if (pf.getCurrentPageIndex() !== want) pf.flip(want)
   }, [per])
   useEffect(sync, [sync, current])
+
+  const flipProps = useMemo(
+    (): Partial<FlipProps> => ({
+    width: spread ? 480 : 400,
+    height: spread ? 640 : 620,
+    size: 'stretch',
+    minWidth: spread ? 300 : 260,
+    maxWidth: spread ? 620 : 520,
+    minHeight: 380,
+    maxHeight: 860,
+    showCover: false,
+    usePortrait: !spread,
+    drawShadow: true,
+    flippingTime: 800,
+    maxShadowOpacity: 0.5,
+    mobileScrollSupport: true,
+    clickEventForward: true,
+    useMouseEvents: true,
+    showPageCorners: true,
+    disableFlipByClick: true,
+    swipeDistance: 30,
+    startZIndex: 0,
+    autoSize: true,
+  }),
+    [spread],
+  )
+  // Growth: mount on the previous page, then sync() flips to the new one.
+  const start = Math.min(shown.current, pages.length - 1) * per
+  // Memoized so react-pageflip doesn't reload its pages on unrelated App renders.
+  const items = useMemo(
+    () =>
+      pages.flatMap((p, i) => {
+    const props = { page: p, img: imgFor(pages, i), active: i === current, onChoose }
+    return spread
+      ? [<StoryPageView key={`${p.id}a`} {...props} part="art" />, <StoryPageView key={`${p.id}t`} {...props} part="text" />]
+      : [<StoryPageView key={p.id} {...props} part="both" />]
+  }),
+    [pages, current, spread, onChoose],
+  )
 
   if (reduced) {
     const p = pages[current]
@@ -65,37 +105,6 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
     )
   }
 
-  const flipProps: Partial<FlipProps> = {
-    width: spread ? 480 : 400,
-    height: spread ? 640 : 620,
-    size: 'stretch',
-    minWidth: spread ? 300 : 260,
-    maxWidth: spread ? 620 : 520,
-    minHeight: 380,
-    maxHeight: 860,
-    showCover: false,
-    usePortrait: !spread,
-    drawShadow: true,
-    flippingTime: 800,
-    maxShadowOpacity: 0.5,
-    mobileScrollSupport: true,
-    clickEventForward: true,
-    useMouseEvents: true,
-    showPageCorners: true,
-    disableFlipByClick: true,
-    swipeDistance: 30,
-    startZIndex: 0,
-    autoSize: true,
-  }
-  // Growth: mount on the previous page, then sync() flips to the new one.
-  const start = Math.min(shown.current, pages.length - 1) * per
-  const items = pages.flatMap((p, i) => {
-    const props = { page: p, img: imgFor(pages, i), active: i === current, onChoose }
-    return spread
-      ? [<StoryPageView key={`${p.id}a`} {...props} part="art" />, <StoryPageView key={`${p.id}t`} {...props} part="text" />]
-      : [<StoryPageView key={p.id} {...props} part="both" />]
-  })
-
   return (
     <div className="mx-auto w-full max-w-[1240px]">
       <HTMLFlipBook
@@ -104,7 +113,7 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
         ref={book}
         startPage={start}
         className=""
-        style={{}}
+        style={NO_STYLE}
         onInit={sync}
         onFlip={(e: { data: number }) => {
           const i = Math.floor(e.data / per)

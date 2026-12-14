@@ -1,6 +1,7 @@
 import { forwardRef } from 'react'
 import Illustration from './Illustration'
 import Dice from './Dice'
+import items from '../data/items.json'
 import { VOICE_STYLE } from '../audio/voice'
 import type { StoryPage } from '../types'
 
@@ -15,6 +16,7 @@ interface Props {
 
 /** forwardRef root so react-pageflip can measure and move it. */
 const StoryPageView = forwardRef<HTMLDivElement, Props>(function StoryPageView({ page, img, part, active, onChoose }, ref) {
+  const found = page.found ? items.find((i) => i.id === page.found!.toLowerCase()) : undefined
   const art = part !== 'text' && (
     <div className={`relative ${part === 'both' ? 'h-[38%] min-h-32 shrink-0' : 'h-full'} p-3`}>
       <Illustration id={img} />
@@ -35,7 +37,7 @@ const StoryPageView = forwardRef<HTMLDivElement, Props>(function StoryPageView({
       ))}
       {page.found && (
         <p className="my-2 font-display text-holly">
-          <span aria-hidden="true">✨ </span>Added to satchel: {page.found}
+          <span aria-hidden="true">✨ </span>Added to satchel: {found ? `${found.emoji} ${found.name}` : page.found}
         </p>
       )}
       {page.roll && <Dice roll={page.roll} active={active} />}

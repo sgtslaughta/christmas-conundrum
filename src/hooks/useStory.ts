@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import storyJson from '../story/story.json'
 import items from '../data/items.json'
 import { createEngine, type Engine } from '../engine/engine'
+import { resetDice } from '../components/Dice'
 import { playSfx } from '../audio/sfx'
 import type { ItemDef, Setup, Snapshot, StoryPage } from '../types'
 
@@ -28,6 +29,7 @@ export function useStory() {
     (setup: Setup) => {
       eng.current = createEngine(storyJson, setup, items as ItemDef[])
       chimed.current.clear()
+      resetDice()
       setCurrent(0)
       sync()
     },
@@ -37,7 +39,8 @@ export function useStory() {
   const choose = useCallback(
     (pageId: number, index: number) => {
       eng.current?.choose(pageId, index)
-      setCurrent(sync())
+      sync()
+      setCurrent(pageId + 1)
     },
     [sync],
   )

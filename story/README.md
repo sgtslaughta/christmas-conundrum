@@ -22,7 +22,7 @@ Play-testing: open `story/main.ink` in the [Inky](https://github.com/inkle/inky)
 - `found` tag value: item name from `Items` list (page shows a sparkle + "Added to satchel").
 - Variables the app sets (all declared in `story/vars.ink`): `seed`; per role `R` in hero/sidekick/grownup: `R_name, R_they, R_They, R_them, R_their, R_are, R_is_pet`(bool), `R_age`, `R_bravery, R_cheer, R_cleverness`, `R_start` (int item value); `sidekick_pet`, `grownup_label`; adlibs as `ad_<key>` (e.g. `ad_food`).
 - `main.ink` first statement: `~ SEED_RANDOM(seed)`. All randomness (shuffles `{~a|b}`, `RANDOM()`) flows from it.
-- Inventory: `LIST Items = fruitcake, kazoo, sock, ...` (order = `value` in `items.json`, 1-based). `VAR satchel = ()`. Start: `~ satchel += Items(hero_start)` etc. Max 3 items (author swap choices).
+- Inventory: `LIST Items = fruitcake, kazoo, sock, ...` (order = `value` in `items.json`, 1-based). `VAR satchel = ()`. Start: `~ satchel += Items(hero_start)` etc. Max 4 items (author swap choices).
 - Naughty/Nice: `VAR nice = 0`.
 
 Ad-lib keys: `sillyWord food animal sound place adjective number exclamation smell dance`.
@@ -42,6 +42,7 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 - **Cheeky option.** Most choice sets offer a kind choice (`~ nice += 1`) and a cheeky one (`~ nice -= 1`). Failures are funnier than successes, never dead ends.
 - **At least 4 different `ad_*` per chapter**, at least 1 `-> gag(...) ->`, and at least 1 item use.
 - **Item uses.** Items are used with `* {satchel ? Items.<id>} [Use {item_name(Items.<id>)}]`.
+- **Short book.** One choice set per chapter, 1-2 pages per chapter, 80-120 words per page (hard cap 150 with the longest adlib values and bonus item lines). Outcome and next beat share a page. Item uses whose choice set was cut become free bonus lines `{satchel ? Items.x: ...}`.
 - **One "who does it?" beat** per chapter: a choice per cast member, then `check`, with outcomes that vary by `*_age`.
 - No brands or trademarked characters (no "Rudolph"; Blitzen and Comet are fine). Family-friendly for ages 4-9, with the odd adult wink.
 - Keep each `.ink` file under 500 lines.
@@ -164,9 +165,10 @@ A new `# sfx:<cue>` needs an entry in `src/data/sfx.json` (`{ "cue": "...", "fil
   - every `check` id both passes and fails across seeds (tune the DC, or a stat bonus, if it never flips);
   - every item has a `satchel ? Items.<id>` use site;
   - every scene image in `images.json` is displayed somewhere (an orphan image fails; `cover` is exempt);
+  - length guards: pages <= 16 (median 11-14), words <= 1,500 (median <= 1,400), choice points <= 7 (median 5-6), rolls <= 3, <= 150 words per page (segments plus choice text), <= 1 page under 25 words per reading, measured with the first value of each adlib pool;
   - voice lines hold only quoted speech (`letter.ink` is exempt);
   - the whole run finishes under 30 seconds.
-- `tests/data.test.ts`: image and ending ids unique, every item has an `item-<id>` icon, item values run 1..N in order, no brand names in prompts, at least 30 core images.
+- `tests/data.test.ts`: image and ending ids unique, every item has an `item-<id>` icon, item values run 1..N in order, no brand names in prompts, at least 50 core images.
 - `tests/framework.test.ts` and `tests/ink-compile.test.ts`: the satchel, checks and compile pipeline.
 
 If the build fails with an Ink error, run `npm run ink` for the message and line number.

@@ -193,14 +193,6 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: A small gift box wrapped in mismatched paper and string, with a question mark tag, seeming to wobble.
 
-### crash-home
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a cozy living room on Christmas Eve seen from the doorway, a crackling fireplace, a decorated tree, a plate of treats and a glass of milk on a table, three small generic figures in pajamas seen from behind curled up near the fire, snowy window with stars. Portrait 3:4 aspect ratio.
-```
-
-Alt: A cozy living room on Christmas Eve with a glowing fire, a tree, and a plate of treats waiting.
-
 ### crash-roof-crash
 
 ```
@@ -216,14 +208,6 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: A dazed Santa sits in the snow on the roof with a sideways hat and a sparkly beard.
-
-### santa-reindeer
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, two shaggy reindeer, one upside down, popping out of a snowbank with antlers tangled and glitter in the air, Santa and a tiny elf looking on, a purple dawn creeping into the sky. Portrait 3:4 aspect ratio.
-```
-
-Alt: Two tangled reindeer pop out of a snowbank as the sky starts to turn purple with dawn.
 
 ### roundup-street
 
@@ -456,30 +440,6 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: A golden letter from Santa waits on the breakfast table beside a mug of cocoa.
-
-### crash-ladder
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy house with a tall sleigh-wrecked roof glowing above, a ladder in the garage, a trampoline half-buried in snow and a fireplace chimney puffing smoke, tiny generic figures in winter coats seen from behind pondering the options. Portrait 3:4 aspect ratio.
-```
-
-Alt: Three ways up to the roof: a ladder, a snowy trampoline, and a sooty chimney.
-
-### crash-arrive
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, small generic figures in bundled winter gear climbing onto a snowy rooftop beside a chimney, soot and snow flying, golden sparkles drifting up, a smoking red sleigh ahead of them. Portrait 3:4 aspect ratio.
-```
-
-Alt: Bundled figures scramble onto the snowy roof beside a smoking sleigh.
-
-### santa-elf
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny Chief Elf with a big green jingling hat and a huge clipboard hanging upside down by one boot from a drainpipe, soot on his face, a smoking sleigh behind him on a snowy roof. Portrait 3:4 aspect ratio.
-```
-
-Alt: A tiny elf with a giant clipboard hangs upside down from a drainpipe beside the wrecked sleigh.
 
 ### roundup-park
 

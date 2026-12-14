@@ -2,7 +2,7 @@
 # chapter:crash
 {~It was Christmas Eve, and the whole house smelled like {ad_smell} and cinnamon.|On the snowiest, sleepiest Christmas Eve ever, the house hummed with {ad_smell} and cocoa.} # page # img:crash-roof-crash
 The fire crackled. {hero_name}, {sidekick_name}, and {grownup_name} were all supposed to be asleep. None of them were.
-A plate of {ad_food} waited for Santa. Everybody was a little bit proud.
+A plate of {ad_food} and {ad_number} glasses of milk waited for Santa.
 -> gag("hero") ->
 Then something high above the house went "{ad_sound}." It was getting louder. # sfx:sleigh-bells
 {~KA-RRRRASH!|KA-BLAMMO-CRUNCH!|WHUMP-CRASH-KA-BOING!} # sfx:crash
@@ -23,5 +23,5 @@ A tiny voice squeaked from the roof. Somebody had to get up on that roof, but ho
     -> santa
 * {satchel ? Items.rubber_chicken} [🎒 Use {item_name(Items.rubber_chicken)}]
     ~ nice -= 1
-    SQUEEEAK! The {item_name(Items.rubber_chicken)} always knows what to do. A small green hand caught it, a rope came down, and up they all went, hauled by one very determined elf.
+    SQUEEEAK! A small green hand caught the {item_name(Items.rubber_chicken)}, a rope came down, and up they all went, hauled by one determined elf.
     -> santa

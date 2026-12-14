@@ -7,7 +7,7 @@ In the blue, silent park, a very large reindeer sat wedged in a very small swing
 {~Everyone, do {ad_dance} to show Vixen how it is done!|Everybody, do {ad_dance} right now, and make it big!} # act
 * [Sit down next to her and wait]
     ~ nice += 1
-    {~{hero_name} sat down beside Vixen and said nothing at all. It worked better than anyone expected.|{grownup_name} sat down in the snow and said, "Take your time." Vixen sniffled and shuffled over to make room.}
+    {~{hero_name} sat down beside Vixen and said nothing at all. It worked better than anyone expected.|{grownup_name} sat down in the snow, patient as a snowman. Vixen sniffled and shuffled over to make room.}
     -> wrap
 * [{hero_name}]
     -> cheer_go("hero")

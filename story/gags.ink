@@ -97,7 +97,7 @@ The whole place smelled like {ad_smell}. {who(r)} blamed the {ad_animal}. The {a
 {who(r)} did a brave little round of {ad_dance} to cheer everybody up. It did not cheer anybody up, but it was extremely committed.
 ->->
 = g5(r)
-"{ad_exclamation}!" cried {who(r)}, which was not helpful, but it did feel good to say.
+"{ad_exclamation}" cried {who(r)}, which was not helpful, but it did feel good to say.
 ->->
 = g6(r)
 A speck of glitter landed on {who(r)}'s nose. Then another. Then {ad_number} more. {They(r)} {are(r)} now officially a glitter parking lot.

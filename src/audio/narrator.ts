@@ -1,6 +1,6 @@
 import type { StoryPage } from '../types'
 import { planPage } from './plan'
-import { playSfx } from './sfx'
+import { playSfx, stopSfx } from './sfx'
 import { pickVoice, VOICE_STYLE } from './voice'
 
 const KEY = 'cc.voice'
@@ -11,12 +11,14 @@ export interface Narrator {
   stop(): void
   setVoice(name: string): void
   voices(): string[]
+  onVoicesChanged(cb: () => void): () => void
 }
 
 export function createNarrator(): Narrator {
   const synth = typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : undefined
   const supported = !!synth
   let gen = 0
+  let utter: SpeechSynthesisUtterance | undefined // held so Chrome can't GC it before onend
   let timer: ReturnType<typeof setTimeout> | undefined
   const store = (): Storage | undefined => (typeof localStorage === 'undefined' ? undefined : localStorage)
 
@@ -36,6 +38,7 @@ export function createNarrator(): Narrator {
     gen++
     clearTimeout(timer)
     synth?.cancel()
+    stopSfx()
   }
 
   const speakPage = (page: StoryPage, onDone: () => void) => {
@@ -51,7 +54,7 @@ export function createNarrator(): Narrator {
       if (s.kind === 'pause') timer = setTimeout(next, s.ms)
       else if (s.kind === 'sfx') void playSfx(s.cue).then(next)
       else {
-        const u = new SpeechSynthesisUtterance(s.text)
+        const u = utter = new SpeechSynthesisUtterance(s.text)
         const v = current()
         if (v) {
           u.voice = v
@@ -72,5 +75,9 @@ export function createNarrator(): Narrator {
     stop,
     setVoice: (name) => store()?.setItem(KEY, name),
     voices: () => english().map((v) => v.name),
+    onVoicesChanged: (cb) => {
+      synth?.addEventListener('voiceschanged', cb)
+      return () => synth?.removeEventListener('voiceschanged', cb)
+    },
   }
 }

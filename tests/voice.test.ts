@@ -49,3 +49,14 @@ test('planPage choices phrasing', () => {
   expect(last(page({ choices: c('A', 'B') }))).toEqual({ kind: 'speak', text: 'Will you: A, or B?', voice: 'narrator' })
   expect(last(page({ choices: c('A', 'B', 'C') }))).toEqual({ kind: 'speak', text: 'Will you: A, B, or C?', voice: 'narrator' })
 })
+
+test('planPage 0/1 choices and blank text', () => {
+  expect(planPage(page({}))).toEqual([])
+  expect(planPage(page({ choices: [{ index: 0, text: 'A' }] }))).toEqual([{ kind: 'speak', text: 'Will you: A?', voice: 'narrator' }])
+  expect(planPage(page({ segments: [{ text: '  ', sfx: ['x'], act: false }] }))).toEqual([{ kind: 'sfx', cue: 'x' }])
+})
+
+test('onVoicesChanged no-op in node', () => {
+  const off = createNarrator().onVoicesChanged(() => {})
+  expect(() => off()).not.toThrow()
+})

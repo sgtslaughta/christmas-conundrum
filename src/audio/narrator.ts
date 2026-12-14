@@ -39,6 +39,7 @@ export function createNarrator(): Narrator {
     clearTimeout(timer)
     synth?.cancel()
     stopSfx()
+    if (utter) utter.onend = utter.onerror = null
   }
 
   const speakPage = (page: StoryPage, onDone: () => void) => {

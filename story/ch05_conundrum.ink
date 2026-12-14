@@ -44,6 +44,17 @@ VAR conundrum_passed = false
     -> attempt("grownup", stat)
 
 === attempt(role, stat)
+{age_of(role) == "pet":
+    {stat == "bravery":
+        {~{who(role)} puffed up and bounded to the front of the sleigh.|{who(role)} went very still, then pushed to the front, past Santa.}
+    }
+    {stat == "cheer":
+        {~{who(role)} perked up and bounced onto the sleigh rail.|{who(role)} wriggled with joy and took center stage.}
+    }
+    {stat == "cleverness":
+        {~{who(role)} went very still and stared at the problem.|{who(role)} tilted {their(role)} head and watched, very carefully.}
+    }
+- else:
 {stat == "bravery":
     {~{who(role)} squared {their(role)} shoulders and marched to the front of the sleigh.|{who(role)} gulped, nodded, and stepped up beside Santa.|{who(role)} took one very deep breath and went first.}
 }
@@ -52,6 +63,7 @@ VAR conundrum_passed = false
 }
 {stat == "cleverness":
     {~{who(role)} narrowed {their(role)} eyes, tapped {their(role)} chin, and thought hard.|{who(role)} looked at the problem from the left, then the right, then upside down.|{who(role)} went very quiet, which is how you can tell a plan is coming.}
+}
 }
 ~ temp cid = obstacle + "-" + stat
 -> check(cid, role, stat, 8) ->

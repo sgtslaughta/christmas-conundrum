@@ -90,7 +90,7 @@ The yeti took a great shuddering breath, and the whole sleigh tilted.
 -> yeti_after
 
 === yeti_after
-{~In the end, the yeti was not scary at all. He was just a big, soft, shivering fellow who had been alone for a very long time.|It turned out that the yeti was only a lonely giant with a runny nose and cold toes, and that was all.|The yeti was no monster. He was a big, furry softy with a sneeze problem.} # page # img:yeti-after
+{~In the end, the yeti was not scary at all. He was just a big, soft, shivering fellow who had been alone for a very long time.|It turned out that the yeti was only a lonely giant with a runny nose and cold toes, and that was all.|The yeti was no monster. He was a big, furry softy with a sneeze problem.} # img:yeti-after
 {conundrum_passed:
     {~The blizzard drifted off, the clouds opened, and the stars came out to see what the fuss was.|The wind sighed, the snow settled, and a patch of clear sky opened up like a window.|The storm quieted, the snowflakes slowed, and the sleigh slid into calm, sparkly air.}
 - else:

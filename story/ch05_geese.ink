@@ -88,7 +88,7 @@ The biggest goose flapped to the front, and the whole sky went still.
 -> geese_after
 
 === geese_after
-{~The geese stopped honking at last, and in the quiet, all that could be heard was the soft whisper of wings.|The sky went still. The geese looked at each other, and at the sleigh, and at the little sign, and realized that they were a bit silly.|The flock settled into a long, wavy line, and the biggest goose took off her scarf, which she did not need, and sighed.} # page # img:geese-after
+{~The geese stopped honking at last, and in the quiet, all that could be heard was the soft whisper of wings.|The sky went still. The geese looked at each other, and at the sleigh, and at the little sign, and realized that they were a bit silly.|The flock settled into a long, wavy line, and the biggest goose took off her scarf, which she did not need, and sighed.} # img:geese-after
 {conundrum_passed:
     {~The geese parted like a curtain, and a wide road of starlight opened up between them.|The Goose Gang formed two lines, like a guard of honor, and the sleigh swept down the middle.|The geese flapped aside, and the whole lane was clear.}
 - else:

@@ -13,7 +13,7 @@ Santa went pale, which is a hard thing for Santa to do.
 
 === accountant_approach
 {~Santa was shaking, his beard was damp, and the reindeer were all looking at the clouds as if trying to look innocent.|The paperwork blew up into the sleigh. There were forms, and forms about forms, and one form with a very small drawing of a {ad_animal}.|The accountant would not let them pass without a stamp. A stamp needs a signature. A signature needs a form. This could go on all night.} # page # img:accountant-approach
-{~"Was the {ad_food} listed as a deduction? And if so, in which column?" # voice:accountant|"Please sign here, here, here, and also here. Initial here. Smile here." # voice:accountant}
+{~"Were the {ad_food} listed as deductions? And if so, in which column?" # voice:accountant|"Please sign here, here, here, and also here. Initial here. Smile here." # voice:accountant}
 * [Be brave and stand up to the audit]
     -> who_step("bravery")
 * [Be cheerful and give him a big holiday hug]
@@ -89,7 +89,7 @@ Santa went pale, which is a hard thing for Santa to do.
 -> accountant_after
 
 === accountant_after
-{~The accountant took off his spectacles, polished them on his scarf, and sighed a long, frosty sigh.|The accountant looked down at his desk, at the paperwork, at the reindeer, and then at the long, cold night ahead of him.|The accountant set down his pencil. For the first time in centuries, he looked like he had nothing to do.} # page # img:accountant-after
+{~The accountant took off his spectacles, polished them on his scarf, and sighed a long, frosty sigh.|The accountant looked down at his desk, at the paperwork, at the reindeer, and then at the long, cold night ahead of him.|The accountant set down his pencil. For the first time in centuries, he looked like he had nothing to do.} # img:accountant-after
 {conundrum_passed:
     {~Suddenly, he stamped the paper with a loud KA-CHUNK. APPROVED, it said, in shiny red ink.|He pulled out a rubber stamp and, with a flourish, stamped the whole sleigh. It said APPROVED, and a gold star on top.|He signed every form with a flourish, stacked them all in a neat pile, and gave the pile a firm pat.}
 - else:

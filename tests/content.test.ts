@@ -10,6 +10,12 @@ import type { AdlibKey, Adlibs, Person, Setup, Snapshot, StoryPage } from '../sr
 import { walk } from './walk'
 
 const STORY_READY = endings.length > 0
+// Length guards: LOOSE for now; tighten as chapters are trimmed (final: pages 16, words 1500, choices 7, page words 150).
+const MAX_PAGES = 45
+const MAX_WORDS = 3100
+const MAX_CHOICES = 22
+const MAX_PAGE_WORDS = 240
+const STUB_WORDS = 25
 const SEEDS = Array.from({ length: 150 }, (_, i) => i + 1)
 const VOICES = ['narrator', 'santa', 'elf', 'reindeer', 'yeti', 'accountant', 'goose']
 const idOf = (e: unknown): string => (typeof e === 'string' ? e : (e as { id: string }).id)
@@ -117,6 +123,31 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
         if (rest) bad.push(`${f}: ${line.trim()}`)
       }
     expect(bad).toEqual([])
+  })
+  it('stays within length guards', () => {
+    const wc = (t: string) => t.split(/\s+/).filter(Boolean).length
+    const pageWords = (p: StoryPage) => p.segments.reduce((n, x) => n + wc(x.text), 0) + p.choices.reduce((n, c) => n + wc(c.text), 0)
+    const med = (a: number[]) => [...a].sort((x, y) => x - y)[a.length >> 1]
+    const pages: number[] = []
+    const words: number[] = []
+    const choices: number[] = []
+    const rolls: number[] = []
+    let stubs = 0
+    for (const { pages: ps } of all()) {
+      const w = ps.map(pageWords)
+      pages.push(ps.length)
+      words.push(w.reduce((a, b) => a + b, 0))
+      choices.push(ps.filter((p) => p.choices.length).length)
+      rolls.push(ps.filter((p) => p.roll).length)
+      stubs += w.filter((n) => n < STUB_WORDS).length
+      expect(Math.max(...w), 'words/page').toBeLessThanOrEqual(MAX_PAGE_WORDS)
+    }
+    console.log(
+      `length: pages med ${med(pages)} max ${Math.max(...pages)} | words med ${med(words)} max ${Math.max(...words)} | choices med ${med(choices)} max ${Math.max(...choices)} | rolls med ${med(rolls)} max ${Math.max(...rolls)} | pages<${STUB_WORDS}w ${stubs}`,
+    )
+    expect(Math.max(...pages), 'pages/reading').toBeLessThanOrEqual(MAX_PAGES)
+    expect(Math.max(...words), 'words/reading').toBeLessThanOrEqual(MAX_WORDS)
+    expect(Math.max(...choices), 'choice points/reading').toBeLessThanOrEqual(MAX_CHOICES)
   })
   it('finishes under 30s', () => expect(Date.now() - t0).toBeLessThan(30_000))
 })

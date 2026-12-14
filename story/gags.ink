@@ -1,6 +1,6 @@
 // Gag pool. Tunnel: -> gag("hero") ->
 // 1-14 universal | 15-18 little-kid | 19-22 kids | 23-26 teen | 27-31 adult/grandparent
-// 32-34 grandparent | 35-37 pet | 38-40 rare (1/40 each pick)
+// 32-34 grandparent | 35-37 pet | 38-40 rare (a call is rare with p = 1/40, uniform over 38-40)
 === function gag_ok(k, age)
 {k <= 14:
     ~ return true
@@ -20,15 +20,19 @@
 {k <= 34:
     ~ return age == "grandparent"
 }
-{k <= 37:
-    ~ return age == "pet"
-}
-~ return RANDOM(1, 40) == 1
+~ return age == "pet"
 
 === gag(role)
-~ temp k = RANDOM(1, 40)
+{ RANDOM(1, 40) == 1:
+    -> gags.run(RANDOM(38, 40), role)
+}
+-> gag_pick(role) ->
+->->
+
+=== gag_pick(role)
+~ temp k = RANDOM(1, 37)
 { not gag_ok(k, age_of(role)):
-    -> gag(role) ->
+    -> gag_pick(role) ->
     ->->
 }
 -> gags.run(k, role)

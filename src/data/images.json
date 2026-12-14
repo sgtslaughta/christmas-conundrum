@@ -136,8 +136,8 @@
     "id": "item-tiny_umbrella",
     "kind": "icon",
     "core": true,
-    "prompt": "a tiny cocktail umbrella in red and green, held open, single object, centered, transparent background",
-    "alt": "Tiny Cocktail Umbrella: Shelters exactly one mouse from exactly one snowflake."
+    "prompt": "a tiny paper umbrella in red and green, held open, single object, centered, transparent background",
+    "alt": "Tiny Paper Umbrella: Shelters exactly one mouse from exactly one snowflake."
   },
   {
     "id": "item-half_cookie",

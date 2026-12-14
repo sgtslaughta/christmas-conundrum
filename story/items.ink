@@ -57,7 +57,7 @@ VAR satchel = ()
     ~ return "Whoopee Cushion Deluxe"
 }
 {item == Items.tiny_umbrella:
-    ~ return "Tiny Cocktail Umbrella"
+    ~ return "Tiny Paper Umbrella"
 }
 {item == Items.half_cookie:
     ~ return "Half a Cookie (Evidence)"

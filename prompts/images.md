@@ -164,10 +164,10 @@ Alt: Whoopee Cushion Deluxe: Makes a noise nobody will admit to.
 ### item-tiny_umbrella
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny cocktail umbrella in red and green, held open, single object, centered, transparent background. Square, single object, transparent background.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny paper umbrella in red and green, held open, single object, centered, transparent background. Square, single object, transparent background.
 ```
 
-Alt: Tiny Cocktail Umbrella: Shelters exactly one mouse from exactly one snowflake.
+Alt: Tiny Paper Umbrella: Shelters exactly one mouse from exactly one snowflake.
 
 ### item-half_cookie
 

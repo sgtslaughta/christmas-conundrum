@@ -76,7 +76,3 @@ VAR conundrum_passed = false
     -> accountant_outcome(role, stat)
 }
 -> geese_outcome(role, stat)
-
-=== delivery ===
-// stub — replaced in 8f
--> END

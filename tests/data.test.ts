@@ -1,9 +1,16 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import images from '../src/data/images.json'
 import items from '../src/data/items.json'
 import endings from '../src/data/endings.json'
 
 describe('asset data', () => {
+  it('ink LIST Items order matches items.json values', () => {
+    const m = readFileSync('story/items.ink', 'utf8').match(/^LIST Items = (.+)$/m)
+    const ink = m![1].split(',').map((x) => x.trim())
+    expect(ink).toEqual([...items].sort((a, b) => a.value - b.value).map((i) => i.id))
+    expect(items.map((i) => i.value)).toEqual(items.map((_, n) => n + 1))
+  })
   it('image ids are unique', () => {
     const ids = images.map((i) => i.id)
     expect(new Set(ids).size).toBe(ids.length)

@@ -18,7 +18,11 @@ The letter said:
     {delivered_by == "sock":
         I'm still thinking about {item_name(Items.sock)}, hung on the mantel. It was just right. # voice:santa
     - else:
-        Sneaking those presents down the chimney was a fine piece of work, and I want {who(delivered_by)} to know it. # voice:santa
+        {delivered_by == "chuck":
+            {~Thank you for throwing that whole sack down the chimney. It was not in the manual, and I have never seen elves so wide-eyed. # voice:santa|The sack went THUMP, the elves went "eep," and the presents all landed with bows on. Best flying toss of my career. # voice:santa}
+        - else:
+            Sneaking those presents down the chimney was a fine piece of work, and I want {who(delivered_by)} to know it. # voice:santa
+        }
     }
 }
 {delivered_by != "sock" && (satchel ? Items.sock) && nice >= 4:

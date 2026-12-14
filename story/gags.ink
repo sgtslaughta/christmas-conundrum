@@ -1,36 +1,41 @@
-// Gag pool. Tunnel: -> gag("hero") ->
+// Common gags: g1..gN, N = COMMONS. Age gating lives in gag_ok (default: any age).
 // 1-14 universal | 15-18 little-kid | 19-22 kids | 23-26 teen | 27-31 adult/grandparent
-// 32-34 grandparent | 35-37 pet | 38-40 rare (a call is rare with p = 1/40, uniform over 38-40)
+// 32-34 grandparent | 35-37 pet
+// Rares (r1..rN, N = RARES) fire with p = 1/RARE_ODDS per call, always age-free.
+CONST COMMONS = 37
+CONST RARES = 3
+CONST RARE_ODDS = 40
+
 === function gag_ok(k, age)
-{k <= 14:
-    ~ return true
-}
-{k <= 18:
+{k >= 15 && k <= 18:
     ~ return age == "little-kid"
 }
-{k <= 22:
+{k >= 19 && k <= 22:
     ~ return age == "little-kid" || age == "big-kid"
 }
-{k <= 26:
+{k >= 23 && k <= 26:
     ~ return age == "teen"
 }
-{k <= 31:
+{k >= 27 && k <= 31:
     ~ return age == "adult" || age == "grandparent"
 }
-{k <= 34:
+{k >= 32 && k <= 34:
     ~ return age == "grandparent"
 }
-~ return age == "pet"
+{k >= 35 && k <= 37:
+    ~ return age == "pet"
+}
+~ return true
 
 === gag(role)
-{ RANDOM(1, 40) == 1:
-    -> gags.run(RANDOM(38, 40), role)
+{ RANDOM(1, RARE_ODDS) == 1:
+    -> rares.run(RANDOM(1, RARES), role)
 }
 -> gag_pick(role) ->
 ->->
 
 === gag_pick(role)
-~ temp k = RANDOM(1, 37)
+~ temp k = RANDOM(1, COMMONS)
 { not gag_ok(k, age_of(role)):
     -> gag_pick(role) ->
     ->->
@@ -76,9 +81,6 @@
 {k == 35: -> g35(r)}
 {k == 36: -> g36(r)}
 {k == 37: -> g37(r)}
-{k == 38: -> g38(r)}
-{k == 39: -> g39(r)}
-{k == 40: -> g40(r)}
 ->->
 
 // ---- universal ----
@@ -200,16 +202,23 @@ The wind whistled a tune that sounded suspiciously like {ad_sillyWord}. {who(r)}
 = g37(r)
 {who(r)} sniffed the air, sneezed, and gave everyone a look that said, "I knew about the {ad_smell} before you did."
 ->->
-// ---- rare (tagged) ----
-= g38(r)
+=== rares
+= run(k, r)
+{k == 1: -> r1(r)}
+{k == 2: -> r2(r)}
+{k == 3: -> r3(r)}
+->->
+
+// ---- rare (tagged): own dispatcher, own CONST ----
+= r1(r)
 Just then, a tiny elf popped out of nowhere and handed everyone a plate of {ad_food}. # rare
 "{ad_exclamation}" # voice:elf
 Then the elf vanished, and so did the plates.
 ->->
-= g39(r)
+= r2(r)
 For one golden second, every bell, every snowflake, and every {ad_animal} in the world stopped to listen to the quiet. Then somebody hiccupped. # rare # sfx:golden-chime
 ->->
-= g40(r)
+= r3(r)
 One of the reindeer recited the rules. # rare
 "Rule number {ad_number}: if anyone says '{ad_sillyWord}' three times, the whole herd must do {ad_dance}. It is very hard on the antlers." # voice:reindeer
 ->->

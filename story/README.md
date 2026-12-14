@@ -92,10 +92,9 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 
 ## Add a gag
 
-Commons are picked by `gag_pick` (`RANDOM(1, 37)`, filtered by `gag_ok`); rares 38-40 are picked in `gag` (`RANDOM(1, 40) == 1`, then `RANDOM(38, 40)`). Adding a common gag shifts the rares, so do all of this in `story/gags.ink` (verified to compile):
+All in `story/gags.ink`:
 
-1. Renumber the rares: stitches `= g40(r)` to `g41`, `g39` to `g40`, `g38` to `g39` (do 40 first), and the matching `run` branches `{k == 40: -> g40(r)}` to `41`, and so on.
-2. Add the new common as `= g38(r)` just above the `// ---- rare (tagged) ----` comment, ending in `->->`:
+1. Append a stitch after the last common gag (just above `=== rares`), ending in `->->`:
 
 ```ink
 = g38(r)
@@ -103,11 +102,10 @@ Commons are picked by `gag_pick` (`RANDOM(1, 37)`, filtered by `gag_ok`); rares 
 ->->
 ```
 
-3. Add `{k == 38: -> g38(r)}` to `run`, after the `k == 37` line.
-4. `gag_pick`: `RANDOM(1, 37)` becomes `RANDOM(1, 38)`.
-5. `gag`: `RANDOM(1, 40) == 1` becomes `RANDOM(1, 41) == 1`, and `RANDOM(38, 40)` becomes `RANDOM(39, 41)`.
-6. `gag_ok` falls through to `age == "pet"` for any k above 34, so give 38 an explicit branch just before the final `~ return age == "pet"`. Universal: `{k == 38: ~ return true}` (written multi-line). For an age-limited gag, return the age test instead, e.g. `~ return age == "teen"`.
-7. Update the header comment (`38 new | 39-41 rare ...`) and run `npm test`.
+2. Add `{k == 38: -> g38(r)}` to `gags.run`, after the `k == 37` line.
+3. Bump `CONST COMMONS = 37` to `38`.
+
+Any age can get it by default. To age-limit it, add a range branch in `gag_ok` (e.g. `{k == 38: ~ return age == "teen"}`, written multi-line). Rares are separate: stitches `rN`, a line in `rares.run`, and `CONST RARES`. They fire at 1 in `RARE_ODDS` calls.
 
 Gags need no images or JSON, but a new `# sfx:` cue must exist in `src/data/sfx.json` (see below).
 

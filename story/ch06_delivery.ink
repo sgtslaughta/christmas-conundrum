@@ -92,7 +92,7 @@ Who would sneak the presents down the chimney?
 -> dawn
 
 = chuck
-~ delivered_by = "hero"
+~ delivered_by = "chuck"
 {~{hero_name} swung the whole sack over the chimney, squeezed both eyes shut, and let go. THUMP, thump, thump, WHUMP!|{hero_name} peered down the chimney, shrugged, and dropped the whole sack in. It landed with a big, soft, tinkly crash.} # img:delivery-inside # sfx:crash
 Figgins covered his eyes with his clipboard.
 {~"That is not in the manual!" # voice:elf|"Nobody saw that. Nobody saw that!" # voice:elf}
@@ -104,7 +104,7 @@ Figgins covered his eyes with his clipboard.
 - "pet":
     {~{who(role)} slipped, slid, and tumbled down the chimney in a big black whoosh, then came out of the fireplace and left a sooty line across the whole white rug.|{who(role)} went down the chimney a bit too fast and landed in the ashes with a puff. Then {they(role)} walked in a big circle, leaving tracks everywhere.}
 - "little-kid":
-    {~{who(role)} got stuck halfway down, giggled, and then fell asleep right there. Santa had to snore-whisper a lullaby to keep the chimney quiet.|{who(role)} slipped on a loose brick, flipped twice, and landed in the fireplace, covered in soot from head to toe. It was a very small, very black snowman.}
+    {~{who(role)} got stuck halfway down, giggled, and then fell asleep right there. Santa had to snore-whisper a lullaby to keep the chimney quiet.|{who(role)} slipped on a loose brick, flipped twice, and landed in the fireplace, covered in soot from head to toe. It was a very small, very sooty snowman.}
 - "teen":
     {~{who(role)} started down the chimney, pulled out a phone to film the very cool moment, and dropped it with a clang. The whole chimney said "BONG." Everybody froze.|{who(role)} climbed down the chimney while filming a "behind the scenes" video, tripped on the second ledge, and landed on a pile of soot. The video was perfect, though.}
 - "grandparent":

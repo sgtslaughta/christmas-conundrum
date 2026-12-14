@@ -148,7 +148,8 @@ describe('story framework', () => {
       s.cast.hero.startItem = starts[0]
       s.cast.sidekick.startItem = starts[1]
       s.cast.grownup.startItem = starts[2]
-      return createEngine(mainJson, s, items as ItemDef[]).snapshot().satchel.sort()
+      // chapter 1 offers carrot/jingle_bell; ignore them
+      return createEngine(mainJson, s, items as ItemDef[]).snapshot().satchel.filter((i) => i !== 'carrot' && i !== 'jingle_bell').sort()
     }
     expect(sat([0, 0, 0])).toEqual([])
     expect(sat([1, 0, 3])).toEqual(['fruitcake', 'sock'])

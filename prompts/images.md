@@ -192,3 +192,35 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: Suspiciously Rattling Mystery Box: Nobody knows what is inside, including the box.
+
+### crash-home
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a cozy living room on Christmas Eve seen from the doorway, a crackling fireplace, a decorated tree, a plate of treats and a glass of milk on a table, three small generic figures in pajamas seen from behind curled up near the fire, snowy window with stars. Portrait 3:4 aspect ratio.
+```
+
+Alt: A cozy living room on Christmas Eve with a glowing fire, a tree, and a plate of treats waiting.
+
+### crash-roof-crash
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh crash-landing on a snowy house roof at night in a burst of golden sparkles, reindeer tumbling through the air, presents flying, a jingle bell bouncing down the shingles, starry sky. Portrait 3:4 aspect ratio.
+```
+
+Alt: A red sleigh crashes onto a snowy roof in a shower of sparkles while reindeer tumble through the air.
+
+### crash-ladder
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a snowy house with a tall sleigh-wrecked roof glowing above, a ladder in the garage, a trampoline half-buried in snow and a fireplace chimney puffing smoke, tiny generic figures in winter coats seen from behind pondering the options. Portrait 3:4 aspect ratio.
+```
+
+Alt: Three ways up to the roof: a ladder, a snowy trampoline, and a sooty chimney.
+
+### crash-arrive
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, small generic figures in bundled winter gear climbing onto a snowy rooftop beside a chimney, soot and snow flying, golden sparkles drifting up, a smoking red sleigh ahead of them. Portrait 3:4 aspect ratio.
+```
+
+Alt: Bundled figures scramble onto the snowy roof beside a smoking sleigh.

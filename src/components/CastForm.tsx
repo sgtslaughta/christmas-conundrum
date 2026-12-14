@@ -39,16 +39,16 @@ const dice = (onClick: () => void, what: string) => (
   <button type="button" className="dice" aria-label={`Random ${what}`} onClick={onClick}>🎲</button>
 )
 
-function TextField({ label, hint, value, onChange, onDice, list, required }: {
-  label: string; hint?: string; value: string; onChange: (v: string) => void; onDice?: () => void; list?: string; required?: boolean
+function TextField({ label, hint, value, onChange, onDice, list, required, who, invalid }: {
+  label: string; who?: string; invalid?: boolean; hint?: string; value: string; onChange: (v: string) => void; onDice?: () => void; list?: string; required?: boolean
 }) {
   const id = useId()
   return (
     <div className="flex flex-col gap-1">
       <label htmlFor={id} className="text-base font-bold">{label}{hint && <span className="font-normal italic"> ({hint})</span>}</label>
       <div className="flex gap-2">
-        <input id={id} className="field" value={value} maxLength={24} list={list} required={required} onChange={(e) => onChange(e.target.value)} />
-        {onDice && dice(onDice, label.toLowerCase())}
+        <input id={id} className="field" value={value} maxLength={24} list={list} required={required} aria-invalid={invalid || undefined} onChange={(e) => onChange(e.target.value)} />
+        {onDice && dice(onDice, `${label.toLowerCase()}${who ? ` for ${who}` : ''}`)}
       </div>
     </div>
   )
@@ -69,7 +69,7 @@ function Select({ label, value, options, names, onChange }: { label: string; val
 function Stats({ p }: { p: Person | Sidekick }) {
   const s = statsFor(p, ITEM_DEFS)
   return (
-    <p className="text-sm" aria-label="Starting stats">
+    <p className="text-sm" role="group" aria-label="Starting stats">
       {(Object.keys(s) as (keyof typeof s)[]).map((k) => <span key={k} className="mr-3 whitespace-nowrap">{STAT_ICON[k]} {s[k]}</span>)}
     </p>
   )
@@ -113,7 +113,7 @@ export default function CastForm({ initial, onSubmit }: { initial: Setup | null;
   }
 
   const nameField = (role: Role, label: string, p: Person) => (
-    <TextField label={label} required value={p.name} onChange={(v) => setCast(role, { name: v })} onDice={() => setCast(role, { name: randomFrom(NAME_POOL) })} />
+    <TextField label={label} required who={`the ${role === 'grownup' ? 'grown-up' : role}`} invalid={!!err && !p.name.trim()} value={p.name} onChange={(v) => setCast(role, { name: v })} onDice={() => setCast(role, { name: randomFrom(NAME_POOL) })} />
   )
   const ageAndPronoun = (role: Role, p: Person, noAge?: boolean) => (
     <div className="flex gap-3">
@@ -127,7 +127,7 @@ export default function CastForm({ initial, onSubmit }: { initial: Setup | null;
 
   return (
     <main className="relative flex min-h-screen items-start justify-center p-3 sm:p-8">
-      <form onSubmit={submit} className="parchment relative w-full max-w-6xl rounded-md p-2 sm:p-4">
+      <form noValidate onSubmit={submit} className="parchment relative w-full max-w-6xl rounded-md p-2 sm:p-4">
         <div className="lights" />
         <div className="gilt-border m-3 flex flex-col gap-5 px-3 py-6 sm:m-4 sm:px-8">
           <header className="flex flex-col items-center gap-2 text-center">
@@ -162,7 +162,7 @@ export default function CastForm({ initial, onSubmit }: { initial: Setup | null;
 
             <Section title="The Grown-up">
               {nameField('grownup', 'Name', grownup)}
-              <TextField label="What do you call them?" hint="Grandma, Dad..." value={grownup.label} list="labels" onChange={(v) => setCast('grownup', { label: v })} onDice={() => setCast('grownup', { label: randomFrom(LABEL_POOL) })} />
+              <TextField label="What do you call them?" hint="Grandma, Dad..." who="the grown-up" value={grownup.label} list="labels" onChange={(v) => setCast('grownup', { label: v })} onDice={() => setCast('grownup', { label: randomFrom(LABEL_POOL) })} />
               <datalist id="labels">{LABEL_POOL.map((l) => <option key={l} value={l} />)}</datalist>
               {ageAndPronoun('grownup', grownup)}
               <Stats p={grownup} />

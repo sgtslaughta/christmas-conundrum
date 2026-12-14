@@ -23,7 +23,7 @@ export default function ItemDraw({ label, value, onChange }: { label: string; va
     <fieldset className="flex flex-col gap-2">
       <legend className="flex w-full items-center justify-between font-display text-sm text-holly">
         <span>{label}: pick a starting item</span>
-        <button type="button" className="dice" aria-label="Draw three new items" onClick={() => setCards(draw())}>🎲</button>
+        <button type="button" className="dice" aria-label={`Draw new items for the ${label.toLowerCase()}`} onClick={() => setCards(draw(value))}>🎲</button>
       </legend>
       {cards.map((v) => {
         const it = ITEMS.find((i) => i.value === v)!

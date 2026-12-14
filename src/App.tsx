@@ -1,9 +1,20 @@
-import { useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useReducedMotion } from 'motion/react'
 import Cover from './components/Cover'
 import CastForm from './components/CastForm'
-import { isValidSetup } from './cast/hash'
+import Book from './components/Book'
+import Satchel from './components/Satchel'
+import Controls from './components/Controls'
+import Snow from './components/Snow'
+import { decodeSetup, encodeSetup, isValidSetup } from './cast/hash'
+import { createNarrator } from './audio/narrator'
 import { loadJSON } from './hooks/useLocalStorage'
+import { useMedia } from './hooks/useMedia'
+import { useNarration } from './hooks/useNarration'
+import { useStory } from './hooks/useStory'
 import type { Setup } from './types'
+
+type Screen = 'cover' | 'form' | 'book' | 'end'
 
 function saved(): Setup | null {
   try {
@@ -13,11 +24,83 @@ function saved(): Setup | null {
   }
 }
 
+const fromHash = (): Setup | null => decodeSetup(location.hash.slice(1))
+
 export default function App() {
-  const [step, setStep] = useState<'cover' | 'form' | 'book'>(() => (location.search.includes('form') ? 'form' : 'cover'))
-  const [, setSetup] = useState<Setup | null>(null)
-  if (step === 'cover') return <Cover onBegin={() => setStep('form')} />
-  // Task 13 replaces the placeholder below with the book.
-  if (step === 'book') return <main className="p-8 text-center text-parchment">The story begins...</main>
-  return <CastForm initial={saved()} onSubmit={(s) => { setSetup(s); setStep('book') }} />
+  const story = useStory()
+  const { pages, snap, current, setCurrent } = story
+  const [setup, setSetup] = useState<Setup | null>(fromHash)
+  const [screen, setScreen] = useState<Screen>(() =>
+    setup ? 'book' : location.search.includes('form') || saved() ? 'form' : 'cover',
+  )
+  const spread = useMedia('(min-width: 900px)')
+  const reduced = !!useReducedMotion()
+  const narrator = useMemo(() => createNarrator(), [])
+
+  useEffect(() => {
+    if (setup && !pages.length) story.start(setup)
+  }, [setup, pages.length, story.start]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const auto = useCallback((i: number) => setCurrent(i), [setCurrent])
+  const narr = useNarration(narrator, pages, current, auto)
+  const flip = useCallback(
+    (i: number) => {
+      if (i < 0 || i >= pages.length) return
+      narr.stop()
+      setCurrent(i)
+    },
+    [pages.length, narr.stop, setCurrent], // eslint-disable-line react-hooks/exhaustive-deps
+  )
+
+  useEffect(() => {
+    if (screen !== 'book') return
+    const key = (e: KeyboardEvent) => {
+      if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target as HTMLElement).tagName)) return
+      if (e.key === 'ArrowLeft') flip(current - 1)
+      else if (e.key === 'ArrowRight') flip(current + 1)
+    }
+    addEventListener('keydown', key)
+    return () => removeEventListener('keydown', key)
+  }, [screen, current, flip])
+
+  if (screen === 'cover') return <Cover onBegin={() => setScreen('form')} />
+  if (screen === 'form' || !setup || !snap) {
+    return (
+      <CastForm
+        initial={setup ?? saved()}
+        onSubmit={(s) => {
+          location.hash = encodeSetup(s)
+          setSetup(s)
+          story.start(s)
+          setScreen('book')
+        }}
+      />
+    )
+  }
+  if (screen === 'end') return <main className="p-8 text-center text-parchment">The End</main>
+
+  return (
+    <main className="relative min-h-screen px-2 pb-16 sm:px-6">
+      <Snow />
+      <Controls
+        narrator={narrator}
+        mode={narr.mode}
+        onReadPage={narr.readPage}
+        onReadAll={narr.readAll}
+        onStop={narr.stop}
+        onNewCast={() => {
+          narr.stop()
+          history.replaceState(null, '', location.pathname)
+          setScreen('form')
+        }}
+      />
+      <Book pages={pages} current={current} spread={spread} reduced={reduced} onChoose={story.choose} onFlip={flip} />
+      {story.done && current === pages.length - 1 && (
+        <div className="mt-6 text-center">
+          <button type="button" className="btn-gilt text-lg" onClick={() => setScreen('end')}>The End</button>
+        </div>
+      )}
+      <Satchel snap={snap} setup={setup} />
+    </main>
+  )
 }

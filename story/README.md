@@ -92,20 +92,36 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 
 ## Add a gag
 
-In `story/gags.ink`, append a stitch `= g41(r)` inside the `gags` knot, ending in `->->`, and use `{who(r)}`, `{their(r)}` and `{ad_*}`:
+Commons are picked by `gag_pick` (`RANDOM(1, 37)`, filtered by `gag_ok`); rares 38-40 are picked in `gag` (`RANDOM(1, 40) == 1`, then `RANDOM(38, 40)`). Adding a common gag shifts the rares, so do all of this in `story/gags.ink` (verified to compile):
+
+1. Renumber the rares: stitches `= g40(r)` to `g41`, `g39` to `g40`, `g38` to `g39` (do 40 first), and the matching `run` branches `{k == 40: -> g40(r)}` to `41`, and so on.
+2. Add the new common as `= g38(r)` just above the `// ---- rare (tagged) ----` comment, ending in `->->`:
 
 ```ink
-= g41(r)
+= g38(r)
 {who(r)} found {ad_number} buttons and no coat. # sfx:sparkle
 ->->
 ```
 
-Then add `{k == 41: -> g41(r)}` to `run`. Gate it by age in `gag_ok` (ranges are in the file's header comment) and widen `RANDOM(1, 37)` in `gag_pick` if you add a common one (rare gags 38-40 sit outside it, so renumber carefully). Gags have no images or JSON.
+3. Add `{k == 38: -> g38(r)}` to `run`, after the `k == 37` line.
+4. `gag_pick`: `RANDOM(1, 37)` becomes `RANDOM(1, 38)`.
+5. `gag`: `RANDOM(1, 40) == 1` becomes `RANDOM(1, 41) == 1`, and `RANDOM(38, 40)` becomes `RANDOM(39, 41)`.
+6. `gag_ok` falls through to `age == "pet"` for any k above 34, so give 38 an explicit branch just before the final `~ return age == "pet"`. Universal: `{k == 38: ~ return true}` (written multi-line). For an age-limited gag, return the age test instead, e.g. `~ return age == "teen"`.
+7. Update the header comment (`38 new | 39-41 rare ...`) and run `npm test`.
+
+Gags need no images or JSON, but a new `# sfx:` cue must exist in `src/data/sfx.json` (see below).
 
 ## Add an item
 
-1. Append the id to the END of `LIST Items` in `story/items.ink` (order = value, never reorder).
-2. Add a branch in `item_name`: `{item == Items.snow_hat: ~ return "Hat of Many Snows"}`.
+1. Append the id to the END of `LIST Items` in `story/items.ink`. The LIST order must match the `value` order in `items.json` (no test links them), so never reorder.
+2. Add a branch to `item_name`, above the final `~ return "a mystery"` (a missing branch silently shows "a mystery"):
+
+```ink
+{item == Items.snow_hat:
+    ~ return "Hat of Many Snows"
+}
+```
+
 3. Add to the end of `src/data/items.json` (value = next integer):
 
 ```json
@@ -133,6 +149,10 @@ Then add `{k == 41: -> g41(r)}` to `run`. Gate it by age in `gag_ok` (ranges are
 
 3. Add to `src/data/endings.json`: `{ "id": "cookie-party", "title": "The Great Cookie Party" }`.
 4. Add `{ "id": "ending-cookie-party", ... }` to `images.json` (kind `scene`, `core: true`).
+
+## New sound cues
+
+A new `# sfx:<cue>` needs an entry in `src/data/sfx.json` (`{ "cue": "...", "file": "<cue>.mp3", "search": "...", "license": "" }`), or the "tags are known" test fails. Then `npm run prompts` refreshes `public/sfx/SOURCES.md`.
 
 ## What the tests will tell you
 

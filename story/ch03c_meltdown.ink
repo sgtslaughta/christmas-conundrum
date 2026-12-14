@@ -18,22 +18,22 @@ Figgins threw his arms up and wailed.
 {~"I can't find the list! I can't find my other boot! I can't find my CALM!"|"I have been in charge for four hundred years and I am doing it all wrong!"|"There is too much going on! It is all going on at once!"} # voice:elf
 * [Pass him a clean towel and a quiet minute]
     ~ nice += 1
-    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} sat down on the floor beside Figgins, and the two of them breathed in and out together. In, out. In, out.|{sidekick_name} fetched a cup of milk and set it down. Figgins sipped, hiccuped, and blinked twice.}
+    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} sat down on the floor beside Figgins, and the two of them breathed in and out together. In, out. In, out.|{grownup_name} fetched a cup of milk and set it down. Figgins sipped, hiccuped, and blinked twice.} # img:meltdown-hug
     -> wrap
 * [Stand up to the panic. Who does it?]
     -> who_calm
 * {satchel ? Items.elf_hat} [🎒 Put the {item_name(Items.elf_hat)} on and say "Chief Elf, we need you."]
     ~ nice += 1
-    {~{hero_name} popped on the elf hat, saluted, and said, "Chief Elf, we need you." Figgins gasped, saluted back, and stood up straight.|The spare hat fit {hero_name} perfectly. Figgins gave a wobbly little smile.|Everyone put on a hat and stood up tall. Figgins looked at the lineup and pulled himself together, one jingle at a time.} # sfx:sleigh-bells
+    {~{hero_name} popped on the elf hat, saluted, and said, "Chief Elf, we need you." Figgins gasped, saluted back, and stood up straight.|The spare hat fit {hero_name} perfectly. Figgins gave a wobbly little smile.|{hero_name} stood up tall in the elf hat, and everyone else stood up tall beside {hero_them}. Figgins looked at the lineup and pulled himself together, one jingle at a time.} # sfx:sleigh-bells # img:meltdown-hug
     {~"Oh. I am needed."|"You are one of us now."|"Chief Elf reporting. Sprinkles and all."} # voice:elf
     -> wrap
 * {satchel ? Items.kazoo} [🎒 Play {item_name(Items.kazoo)}]
     ~ nice -= 1
-    {~{sidekick_name} played a mighty note on the kazoo. BRRRRAAAAP! Figgins stopped mid-wail, mouth open, and then burst out laughing.|The kazoo went "{ad_sound}!" so loudly that all the sprinkles jumped off the ceiling at once.|{hero_name} played "Jingle Bells" on the kazoo, very badly. Figgins stared, then giggled, then wept happily.} # sfx:raspberry
+    {~{grownup_name} played a mighty note on the kazoo. BRRRRAAAAP! Figgins stopped mid-wail, mouth open, and then burst out laughing.|The kazoo went "{ad_sound}!" so loudly that all the sprinkles jumped off the ceiling at once.|{hero_name} played "Jingle Bells" on the kazoo, very badly. Figgins stared, then giggled, then wept happily.} # sfx:raspberry # img:meltdown-hug
     -> wrap
 * {satchel ? Items.ugly_sweater} [🎒 Wrap him in {item_name(Items.ugly_sweater)}]
     ~ nice += 1
-    {~The sweater was so big and so soft and so awfully ugly that Figgins disappeared inside it.|{grownup_name} wrapped the sweater around Figgins like a burrito. The wailing stopped. The sprinkles settled.|The sweater had reindeer on it, and a sleigh, and a candle that blinked. Figgins stared at it and forgot all about being sad.}
+    {~The sweater was so big and so soft and so awfully ugly that Figgins disappeared inside it.|{grownup_name} wrapped the sweater around Figgins like a burrito. The wailing stopped. The sprinkles settled.|The sweater had reindeer on it, and a sleigh, and a candle that blinked. Figgins stared at it and forgot all about being sad.} # img:meltdown-hug
     {~"Oh, this is nice."|"Mmm. Warm."|"I am a burrito now. I accept this."} # voice:elf
     -> wrap
 
@@ -65,7 +65,7 @@ Figgins threw his arms up and wailed.
 -> wrap
 
 = wrap
-{~Figgins sniffed, wiped his nose on his hat, and stood up in the sprinkles, taller than before.|Figgins gave one last hiccup, and a single sprinkle popped out of his ear.|Figgins took a deep breath, blew it out, and blew a sprinkle clean across the room.} # img:meltdown-calm
+{~Figgins sniffed, wiped his nose on his hat, and stood up in the sprinkles, taller than before.|Figgins gave one last hiccup, and a single sprinkle popped out of his ear.|Figgins took a deep breath, blew it out, and blew a sprinkle clean across the room.} # page # img:meltdown-calm
 {~"Thank you. I forgot that everything is easier with friends."|"I am sorry. I just got a bit scrunched. Let us go and save Christmas."|"I am better now. I am almost completely better. Let's go."} # voice:elf
 {~Together they scraped, swept, and mopped, until the kitchen was almost clean. The sprinkles on the ceiling stayed. They looked pretty.|Everyone grabbed a mop, a rag, or a spoon, and in five minutes the kitchen was nearly spotless. Nearly.|Santa swept, {grownup_name} wiped, and {hero_name} found sprinkles in places sprinkles should not be.}
 {~Figgins checked his clipboard, ticked off {ad_number} items, and for the first time in hours, smiled.|Figgins ticked a box on his clipboard. It was the first box he had ticked all night, and it felt wonderful.|Figgins fixed his hat, straightened his boots, and tucked the clipboard under his arm like a captain.} # sfx:sleigh-bells

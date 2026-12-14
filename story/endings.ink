@@ -72,7 +72,7 @@ VAR pool = ()
 {~Figgins marched up with a tiny scroll and a tinier hat, and cleared his throat for a very long time.|Figgins Twinkletoes climbed onto a snowbank, waved his clipboard, and called for silence.|A trumpet of three jingle bells sounded, and Figgins unrolled a certificate as long as his arm.} # page # img:ending-honorary-elf # ending:honorary-elf
 {~"By the power of the North Pole, I name {hero_name}, {sidekick_name}, and {grownup_name} Honorary Elves, First Class!" # voice:elf|"Let it be written in glitter: {hero_name}, {sidekick_name}, and {grownup_name} are officially elves, with full snack rights!" # voice:elf}
 {~Three little pointy hats appeared, and every one of them fit, which is the first sign of real magic.|Each hat came with a tiny bell, a tiny badge, and a tiny speech about {ad_food} safety.|{hero_name} wore the hat to the table. So did {sidekick_name}. So did {grownup_name}, who said it was for warmth.}
-{~The whole workshop cheered and did the {ad_dance}, and the {ad_adjective} elves taught everybody the secret handshake.|Then the elves taught everyone their favorite dance, the {ad_dance}, and nobody was allowed to be bad at it.|Somebody shouted "{ad_exclamation}!" and a hundred elves threw {ad_food} into the air in celebration.}
+{~The whole workshop cheered and did {ad_dance}, and the {ad_adjective} elves taught everybody the secret handshake.|Then the elves taught everyone their favorite dance, {ad_dance}, and nobody was allowed to be bad at it.|Somebody shouted "{ad_exclamation}!" and a hundred elves threw {ad_food} into the air in celebration.}
 {~Best of all, the badge said ELF-IN-TRAINING, and it never, ever came off.|{hero_name} decided right then that this was the best job on Earth, with the best uniform.|It was the most official thing that had ever happened, and it was entirely made of tinsel.}
 -> verdict
 
@@ -109,7 +109,7 @@ VAR pool = ()
 {~Santa looked at his watch, then at {hero_name}, then back at the mountain.|Santa held up ten fingers, then looked at the mountain again.|The sleigh circled once and swooped down onto a glittering ice floor, where a hundred yetis had set up a snow dance floor.}
 {~"Ten minutes, and not a second more!" # voice:santa|"Just one dance. Maybe two." # voice:santa|"Ho ho, all right, but the sleigh stays warm!" # voice:santa}
 The sleigh landed softly in the snow.
-{~The yetis taught everyone the Glacier Shuffle, and {grownup_name} learned it in two steps, which was one more than needed.|{sidekick_name} led the conga line. {hero_name} led the conga line backwards. The yetis led the conga line off a small cliff, and everybody loved it.|There was a yeti band with an ice-drum, a snowshoe bass, and {ad_number} icicles for a xylophone. They played the {ad_dance} song for an hour.}
+{~The yetis taught everyone the Glacier Shuffle, and {grownup_name} learned it in two steps, which was one more than needed.|{sidekick_name} led the conga line. {hero_name} led the conga line backwards. The yetis led the conga line off a small cliff, and everybody loved it.|There was a yeti band with an ice-drum, a snowshoe bass, and {ad_number} icicles for a xylophone. They played music for {ad_dance} for an hour.}
 {satchel ? Items.cocoa_thermos:
     Nobody froze, because {item_name(Items.cocoa_thermos)} poured warm cocoa all night long.
 }
@@ -128,14 +128,14 @@ The sleigh landed softly in the snow.
 {~The sleigh landed on a roof that smelled of cinnamon, butter, and love, and every window glowed warm.|A little house at the edge of the route had its lights on, and a wooden door was already swinging open.|Down the chimney drifted the smell of pie, and the reindeer turned toward it without being asked.} # page # img:ending-grandmas-feast # ending:grandmas-feast
 {~"You're late! Sit! I made too much, as usual!" # voice:narrator|"Come in, come in, all of you! There's a plate for everyone, and two for Santa!" # voice:narrator}
 {~The table groaned under pies, roast potatoes, gravy, and a mountain of {ad_food} stacked like a snowy little hill.|There were steaming dishes and sticky buns, and a bowl of {ad_food} that nobody could quite explain.|Platters came out in a long line, and every one of them was bigger than the one before.}
-{~Santa had three helpings. Figgins had four. The reindeer had a bucket each, and {sidekick_name} ate whatever fell on the floor.|{hero_name} ate until buttons popped. {grownup_name} said "just a small piece" six times.|Everyone sang the {ad_dance} song with their mouths full, which is a thing you can do at Grandma's.}
+{~Santa had three helpings. Figgins had four. The reindeer had a bucket each, and {sidekick_name} somehow had three desserts and denied it.|{hero_name} ate until buttons popped. {grownup_name} said "just a small piece" six times.|Everyone did {ad_dance} with their mouths full, which is a thing you can do at Grandma's.}
 {~Then Grandma wrapped up a bag of leftovers for each, and tucked a kiss on every forehead.|The last slice of pie was split exactly seven ways, and it was the most delicious thing of the whole night.|Santa said it was the best stop on the whole route, and that he'd say that again next year.}
 -> verdict
 
 === santa_retires
 {~Santa leaned back in the seat, took off his hat, and let out a very long, very contented sigh.|The sleigh slowed, and the stars seemed to slow down with it, as Santa gazed at the sunrise.|Santa pulled the reins to a halt on a snowy rooftop, and the whole sleigh went quiet.} # page # img:ending-santa-retires # ending:santa-retires
 {~"I have been doing this for a very long time. Tonight I met a crew that did it better than me. Maybe it is time to retire." # voice:santa|"My knees are old, my beard is itchy, and my sleigh just got fixed by a {grownup_label}. I think it is time to hang up my hat." # voice:santa|"Every Santa must stop one day. Tonight I thought: perhaps this crew should take over." # voice:santa}
-{~Santa looked at {hero_name}, then at {sidekick_name}, then at {grownup_name}. He saw a great elf-hearted team.|Everyone froze at the word retire. Figgins dropped his clipboard. A reindeer coughed.|The word retire hung in the air. Figgins dropped his clipboard, and a reindeer choked on a candy cane.}
+{~Santa looked at {hero_name}, then at {sidekick_name}, then at {grownup_name}. He saw a great elf-hearted team.|Everyone froze. Figgins dropped his clipboard. A reindeer coughed.|The silence hung in the air. Figgins dropped his clipboard, and a reindeer choked on a candy cane.}
 {~"Retire? Just kidding! Kidding. Mostly. But I could take a long nap, and you could run the sleigh for a bit." # voice:santa|"I'll stay another thousand years. But next year, I'm taking a vacation, and you're running things." # voice:santa}
 {~Everybody laughed, and the reindeer sighed in relief. The sleigh's bells rang like a promise.|The crew promised to practice with the {ad_food} cannon, and Santa promised to have a long, quiet bath.|Santa tucked the reins into {hero_name}'s hands, only for a moment, and the whole sky seemed to cheer "{ad_exclamation}!"}
 -> verdict
@@ -156,7 +156,7 @@ The sleigh landed softly in the snow.
 }
 {nice > -2 && nice <= 1:
     {~"Let's see... nice-ish, with a cookie-shaped exception." # voice:santa|"Nice-ish! With one small cookie-shaped footnote I'll never tell." # voice:santa|"Mostly nice, a little bit naughty, and exactly the right amount of interesting." # voice:santa}
-    {~"The cookie matter is closed. You may keep the stockings." # voice:santa|"I'd say you are on the Nice List, in pencil." # voice:santa|"The cookie thing is forgiven. Probably." # voice:santa}
+    {~"The matter is closed. You may keep the stockings." # voice:santa|"I'd say you are on the Nice List, in pencil." # voice:santa|"That small thing is forgiven. Probably." # voice:santa}
 }
 {nice > 1 && nice <= 3:
     {~"Properly nice. All the way down to the socks." # voice:santa|"Nice! Properly, reliably, wonderfully nice!" # voice:santa|"I looked twice. Properly nice, no mistake." # voice:santa}

@@ -21,6 +21,9 @@ The letter said:
         Sneaking those presents down the chimney was a fine piece of work, and I want {who(delivered_by)} to know it. # voice:santa
     }
 }
+{delivered_by != "sock" && (satchel ? Items.sock) && nice >= 4:
+    I am still thinking about that golden sock in your satchel. Keep it warm. # voice:santa
+}
 {obstacle == "yeti":
     {conundrum_passed:
         The yeti and I are still laughing about the mountain. # voice:santa

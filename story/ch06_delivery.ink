@@ -3,7 +3,7 @@ VAR secret_kept = false
 
 === delivery ===
 # chapter:delivery
-{~The sleigh raced the sunrise, and every chimney on Earth seemed to pop up at exactly the right moment.|Faster and faster the sleigh flew, with the dark sky behind it and a thin pink line of dawn creeping up in front.|Down went the presents, house after house, from {ad_place} to the very edges of the map, with the eastern sky turning from navy to peach.|Santa did not stop for a sip, a snack, or a stretch. There were {ad_number} more chimneys to go, and the sun was waking up.} # img:delivery-montage
+{~The sleigh raced the sunrise, and every chimney on Earth seemed to pop up at exactly the right moment.|Faster and faster the sleigh flew, with the dark sky behind it and a thin pink line of dawn creeping up in front.|Down went the presents, house after house, from {ad_place} to the very edges of the map, with the eastern sky turning from navy to peach.|Santa did not stop for a sip, a snack, or a stretch. The chimney count stood at {ad_number}, and the sun was waking up.} # page # img:delivery-montage
 {~Chimney, stocking, chimney, rooftop, chimney, tiny balcony. The elves checked the list so fast that their pencils smoked.|One house got a pile of boxes, another got a single mitten, and a very small igloo got a very small drum.|Santa waved at a sleepy night watchman, who waved back, blinked, and decided to go back to bed.} # sfx:sleigh-bells
 {obstacle == "yeti":
     Far below, on a snowy peak, a tiny furry figure waved a toe at them, which is how yetis say "good luck."
@@ -33,6 +33,9 @@ Who would sneak the presents down the chimney?
     -> sneak("sidekick")
 * [{grownup_name}]
     -> sneak("grownup")
+* [Chuck the whole sack down the chimney and run]
+    ~ nice -= 1
+    -> chuck
 * {satchel ? Items.magic_key} [🎒 Use {item_name(Items.magic_key)}]
     ~ delivered_by = "key"
     ~ nice += 1
@@ -48,8 +51,8 @@ Who would sneak the presents down the chimney?
 * {satchel ? Items.sock} [🎒 Hang {item_name(Items.sock)} on the mantel]
     ~ delivered_by = "sock"
     ~ nice += 1
-    {~The family's mantel had five stockings in a row, and one lonely empty nail with nothing on it. Nobody had noticed in years.|A row of stockings hung on the mantel, and at the very end sat one empty nail, with a little dent where a stocking used to be.} # img:delivery-inside
-    {~Very gently, {hero_name} pulled out {item_name(Items.sock)} and hung it on that nail. It was one extremely fancy sock, and it fit like it had always lived there.|{grownup_name} took {item_name(Items.sock)} from the satchel and hung it on the nail. It swung once, as if it was home.}
+    {~The family's mantel had a row of stockings, and one lonely empty nail with nothing on it. Nobody had noticed in years.|A row of stockings hung on the mantel, and at the very end sat one empty nail, with a little dent where a stocking used to be.} # img:delivery-inside
+    {~Very gently, {hero_name} pulled out {item_name(Items.sock)} and hung it on that nail. It fit like it had always lived there.|{grownup_name} took {item_name(Items.sock)} from the satchel and hung it on the nail. It swung once, as if it was home.}
     A hush fell over the room. Santa took off his hat.
     Figgins wiped his eye with a tinsel cuff.
     {~"I have been looking for that stocking for years. It is yours. It was always yours." # voice:elf|"That nail has been empty since the night this house was built. The sock was the missing piece." # voice:elf}
@@ -88,6 +91,14 @@ Who would sneak the presents down the chimney?
 ~ nice += 1
 -> dawn
 
+= chuck
+~ delivered_by = "hero"
+{~{hero_name} swung the whole sack over the chimney, squeezed both eyes shut, and let go. THUMP, thump, thump, WHUMP!|{hero_name} peered down the chimney, shrugged, and dropped the whole sack in. It landed with a big, soft, tinkly crash.} # img:delivery-inside # sfx:crash
+Figgins covered his eyes with his clipboard.
+{~"That is not in the manual!" # voice:elf|"Nobody saw that. Nobody saw that!" # voice:elf}
+{~The presents landed under the tree a little squashed, but with a bow on every one, and that was close enough.|Every present ended up somewhere near the tree, and one had a bow that was not there before.}
+-> dawn
+
 = flop(role)
 {age_of(role):
 - "pet":
@@ -101,13 +112,13 @@ Who would sneak the presents down the chimney?
 - else:
     {~{who(role)} got stuck halfway down, with both feet kicking in the air. Santa grabbed one boot, Figgins grabbed the other, and out {they(role)} came, with a loud POP.|{who(role)} forgot which way was down, got turned around, and ended up in the fireplace with a lot of soot and a small wail.}
 }
-{~But the presents ended up under the tree anyway, with only a tiny dusting of soot on the star.|The presents landed in a heap around the tree, and a little soot made it look like a snowy night.|Nobody woke up, even though a stocking fell off the mantel and went "boing."} # sfx:crash
+{~But the presents ended up under the tree anyway, with only a tiny dusting of soot on the star.|The presents landed in a heap around the tree, and a little soot made it look like a snowy night.|Nobody woke up, even though a stocking fell off the mantel and went "boing."} # sfx:crash # img:delivery-inside
 {~"Tidy enough! We will call the soot a special effect!" # voice:elf|"Ho ho... that will do. Nobody ever checks the soot." # voice:santa}
 -> dawn
 
 = dawn
-{~Outside, the sky turned from gold to pink, and a very early bird said, "{ad_sound}!" in a very bad whisper.|The sun peeked over the rooftops, and somewhere down the street, a rooster cleared his throat.|A thin line of light crept over the hill, and the whole world smelled faintly of {ad_smell}, and of pine, and of morning.} # page # img:delivery-dawn
-{~Santa climbed back into the sleigh with a groan and a smile.|Back on the roof, Santa tucked in the last sack and brushed the soot from his coat.|Santa stretched, yawned, and checked the sky. He did not have long.}
+{~Outside, the sky turned from gold to pink, and a very early bird went "{ad_sound}!" in a very bad whisper.|The sun peeked over the rooftops, and somewhere down the street, a rooster cleared his throat.|A thin line of light crept over the hill, and the whole world smelled faintly of {ad_smell}, and of pine, and of morning.} # page # img:delivery-dawn
+{~Up on the roof, Santa climbed back into the sleigh with a groan and a smile.|Back on the roof, Santa tucked in the last sack and brushed the soot from his coat.|Up on the roof, Santa stretched, yawned, and checked the sky. He did not have long.}
 {~"I have to go before anybody wakes up. A good elf never gets caught, and a good Santa never gets caught twice." # voice:santa|"Time to go. The sun is up, and I turn into a pumpkin. Or a very tired man with a beard." # voice:santa}
 {~Blitzen and Comet stamped the roof and snorted a soft goodbye.|Blitzen gave a little shake of his antlers. Comet gave a big, soft sniff.|The reindeer shuffled in the harness, ready for the long ride home.}
 {~"Don't forget us. We will remember you. Mostly because of the soot." # voice:reindeer|"Best crew I ever crashed with." # voice:reindeer}

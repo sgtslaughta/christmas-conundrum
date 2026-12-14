@@ -51,7 +51,7 @@ Santa went pale, which is a hard thing for Santa to do.
 === accountant_outcome(role, stat)
 {stat == "bravery":
     {passed:
-        {age_of(role) == "pet": {who(role)} hopped onto the desk and sat on the clipboard so nobody could audit anything. The accountant stared, then gave up and scratched {their(role)} chin. -> accountant_after}
+        {age_of(role) == "pet": {who(role)} hopped onto the desk and sat on the clipboard so nobody could audit anything. The accountant stared, then gave up and scratched his own chin. -> accountant_after}
         {age_of(role) == "teen": {who(role)} said, "Dude. It is Christmas Eve. Nobody audits Christmas Eve." The accountant opened his mouth, closed it, and put his pencil away. Very cool. -> accountant_after}
         {~{who(role)} looked the snowman square in his spectacles and said, "This is Christmas. You cannot audit joy." The abacus fell silent.|{who(role)} marched up to the desk, slapped the clipboard shut, and said, "Santa is on a deadline. Let him through."|{who(role)} stood tall and said, "Excuse me. Some things are not deductible. Kindness, for one." The accountant lowered his pencil.}
         {~"Hm. That is a valid point. I do not like it, but it is valid." # voice:accountant|"Nobody has stood up to me in four hundred years. It is rather refreshing." # voice:accountant}
@@ -66,7 +66,7 @@ Santa went pale, which is a hard thing for Santa to do.
     {passed:
         {age_of(role) == "little-kid": {who(role)} hugged the accountant's frosty knee so hard, and so long, that the snowman had to put down his pencil. Nobody had ever done that before. -> accountant_after}
         {age_of(role) == "grandparent": {who(role)} pulled a plate of {ad_food} from {their(role)} bag and said, "You look thin. Sit. Eat." The accountant sat. The audit melted away. -> accountant_after}
-        {~{who(role)} did the {ad_dance} on top of the paperwork, and the accountant's cold coal eyes began to twinkle.|{who(role)} led everyone in a holiday song, a little off-key, and the snowman tapped his pencil along on the abacus. Click, click, click.|{who(role)} threw a handful of confetti into the air, and the paperwork floated down like snow. The accountant had never seen paperwork look so happy.}
+        {~{who(role)} did {ad_dance} on top of the paperwork, and the accountant's cold coal eyes began to twinkle.|{who(role)} led everyone in a holiday song, a little off-key, and the snowman tapped his pencil along on the abacus. Click, click, click.|{who(role)} threw a handful of confetti into the air, and the paperwork floated down like snow. The accountant had never seen paperwork look so happy.}
         {~"I... I think I am smiling. Is it supposed to feel like this?" # voice:accountant|"Oh dear. Joy. It is on line forty-seven. It is not deductible." # voice:accountant}
         -> accountant_after
     }
@@ -93,7 +93,7 @@ Santa went pale, which is a hard thing for Santa to do.
 {conundrum_passed:
     {~Suddenly, he stamped the paper with a loud KA-CHUNK. APPROVED, it said, in shiny red ink.|He pulled out a rubber stamp and, with a flourish, stamped the whole sleigh. It said APPROVED, and a gold star on top.|He signed every form with a flourish, stacked them all in a neat pile, and gave the pile a firm pat.}
 - else:
-    {~He tried to stamp the papers, but the stamp stuck to his mitten, and then the mitten stuck to the clipboard, and then the clipboard stuck to his nose. He gave up and waved the sleigh through.|It was not exactly tidy. It was not exactly legal. But the snowman had given up, and had cried "Fine! Fine!" and stamped something anyway.|The stamp slipped, the ink smeared, and the whole thing turned out to say "ABOUT RIGHT." Close enough.}
+    {~He tried to stamp the papers, but the stamp stuck to his mitten, and then the mitten stuck to the clipboard, and then the clipboard stuck to his nose. He gave up and waved the sleigh through.|It was not exactly tidy. It was not exactly legal. But the snowman had given up with a wave of his mitten and stamped something anyway.|The stamp slipped, the ink smeared, and the whole thing turned out to say "ABOUT RIGHT." Close enough.}
 }
 {~"I was only doing my job. Nobody ever invites me to the party."|"Every year, I audit. Every year, nobody says thank you. Not once."} # voice:accountant
 {~Santa hopped down and shook the snowman's mitten.|Santa tucked a candy cane into the snowman's pocket.}

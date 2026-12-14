@@ -10,11 +10,11 @@ Then Santa gasped.
 "{hero_name}, {sidekick_name}, and {grownup_name}! You are on the Nice List! Or maybe the Naughty one. I can't read my own writing." # voice:santa
 * [Say hello and help him up]
     ~ nice += 1
-    {~{hero_name} and {grownup_name} each took an arm and heaved. Santa came up with a pop, like a cork.|Everybody pulled together, and Santa rose out of the snow in one big red wobble.|{sidekick_name} tugged his sleeve, {hero_name} pushed from behind, and up went Santa.}
+    {~{hero_name} and {grownup_name} each took an arm and heaved. Santa came up with a pop, like a cork.|Everybody pulled together, and Santa rose out of the snow in one big red wobble.|{sidekick_name} tugged his sleeve, {hero_name} pushed from behind, and up went Santa.} # img:santa-dazed
     -> elf
 * {satchel ? Items.cocoa_thermos} [🎒 Pour Santa a cup from the {item_name(Items.cocoa_thermos)}]
     ~ nice += 1
-    {~Steam curled up. Santa sniffed, sipped, and his eyes went wide. "Cocoa!" he said, and he stood right up.|One sip of bottomless cocoa and Santa's cheeks went rosy. He had not been this awake since 1823.|Santa drank the whole cup in one gulp. The thermos refilled itself, politely.} # sfx:sparkle
+    {~Steam curled up. Santa sniffed, sipped, and his eyes went wide. "Cocoa!" he said, and he stood right up.|One sip of bottomless cocoa and Santa's cheeks went rosy. He had not been this awake since 1823.|Santa drank the whole cup in one gulp. The thermos refilled itself, politely.} # sfx:sparkle # img:santa-dazed
     -> elf
 
 = elf
@@ -41,12 +41,12 @@ Santa smiled a very small smile.
 "So, where shall we begin?" # voice:santa
 * [Round up the scattered reindeer]
     ~ nice += 1
-    {~"Reindeer first," said {hero_name}. "They know the way." Blitzen gave a happy snort.|"Let's find the herd," said {hero_name}. Comet's ears went up, up, up.|"Reindeer first," said {hero_name}, and {grownup_name} nodded, because it made sense.}
+    {~"Reindeer first," said {hero_name}. "They know the way." Blitzen gave a happy snort.|"Let's find the herd," said {hero_name}. Comet's ears went up, up, up.|"Reindeer first," said {hero_name}, and {grownup_name} nodded, because it made sense.} # img:santa-reindeer
     -> roundup
 * [Fix the sleigh in the garage]
-    {~"Sleigh first," said {hero_name}. "We can't go anywhere without it." Santa tapped his nose, which meant yes.|"Let's fix the sleigh," said {hero_name}. Figgins saluted with the wrong hand.|"We need the sleigh," said {hero_name}. {grownup_name} reached for a wrench, and a roll of tape.}
+    {~"Sleigh first," said {hero_name}. "We can't go anywhere without it." Santa tapped his nose, which meant yes.|"Let's fix the sleigh," said {hero_name}. Figgins saluted with the wrong hand.|"We need the sleigh," said {hero_name}. {grownup_name} reached for a wrench, and a roll of tape.} # img:santa-reindeer
     -> garage
 * [Calm poor Figgins down]
     ~ nice += 1
-    {~"Figgins first," said {hero_name}. "He looks like he could use a hug." From the kitchen came a loud, soggy sniffle.|"Figgins needs a minute," said {hero_name}. Behind the kitchen door, a tiny wail went up, and a pan went clang.|"First, Figgins," said {hero_name}, and picked up a tissue. Santa nodded and pointed at the kitchen, where a small green elf was sobbing into a muffin.}
+    {~"Figgins first," said {hero_name}. "He looks like he could use a hug." From the kitchen came a loud, soggy sniffle.|"Figgins needs a minute," said {hero_name}. Behind the kitchen door, a tiny wail went up, and a pan went clang.|"First, Figgins," said {hero_name}, and picked up a tissue. Santa nodded and pointed at the kitchen, where a small green elf was sobbing into a muffin.} # img:santa-elf
     -> meltdown

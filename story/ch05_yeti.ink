@@ -8,6 +8,7 @@ The yeti took a great shuddering breath, and the whole sleigh tilted.
 {~Everyone, sneeze along! Say AH... AH... CHOO! # act|Everybody, shiver and shout BRRRRR! # act}
 -> gag("sidekick") ->
 {~The yeti sniffled, and a snowball the size of a beach ball dropped off his nose.|The yeti hugged himself and rubbed his arms. He did not look angry. He looked cold, and grumpy, and a little bit lost.|The yeti stamped a foot, and the clouds shook. Then he looked down at that foot and wiggled the toes, which were bare and blue.}
+Under all that fur, two enormous bare toes poked out into the cold, and they were bright blue.
 -> take(Items.mystery_box) ->
 -> yeti_approach
 
@@ -44,15 +45,15 @@ The yeti took a great shuddering breath, and the whole sleigh tilted.
     -> yeti_after
 * [Stick out your tongue and blow a raspberry at him]
     ~ nice -= 1
-    {~{hero_name} stuck out a tongue and blew a loud raspberry. For a moment, the wind went silent.|{sidekick_name} wiggled all over, stuck out a tongue, and went "{ad_sound}!" at the yeti. It seemed like a good idea.|{grownup_name} blew a raspberry that rattled the reindeer's antlers. Nobody expected that.} # sfx:raspberry # img:yeti-approach
-    {~The yeti blinked. Then he took a tremendous breath and sneezed the sleigh into a spin. Round and round it went, until everyone was dizzy and one reindeer was facing backward.|The yeti blinked, sniffed, and sneezed, and the sleigh spun like a top. Santa lost his hat. The hat did not come back.}
+    {~{hero_name} stuck out a tongue and blew a loud raspberry. For a moment, the wind went silent.|{sidekick_name} stuck out a tongue and went "{ad_sound}!" at the yeti. It seemed like a good idea.|{grownup_name} blew a raspberry that rattled the reindeer's antlers. Nobody expected that.} # sfx:raspberry # img:yeti-approach
+    {~The yeti blinked. Then he took a tremendous breath and sneezed the sleigh into a spin. Round and round it went, until everyone was dizzy and one reindeer was facing backward.|The yeti blinked, sniffed, and sneezed, and the sleigh spun like a top. Santa lost his hat, and it landed on Comet's antlers like a tiny party.}
     {~"Oh dear. That went worse than I thought." # voice:santa|"Maybe let us try something with fewer raspberries." # voice:santa}
     -> retry
 
 === yeti_outcome(role, stat)
 {stat == "bravery":
     {passed:
-        {age_of(role) == "pet": {who(role)} trotted right up to the yeti's toes and sat down, not afraid of a thing. The yeti could not help but grin. -> yeti_after}
+        {age_of(role) == "pet": {who(role)} marched right up to the yeti's toes and stood there, not afraid of a thing. The yeti could not help but grin. -> yeti_after}
         {age_of(role) == "grandparent": {who(role)} walked straight up to the yeti and said, "Young man, where is your scarf?" The yeti froze, and then shuffled his feet like a little boy. -> yeti_after}
         {~{who(role)} flew right up to the giant, nose to nose, and did not blink. The yeti blinked first, and then he looked a bit ashamed of himself.|{who(role)} stood up in the sleigh and shouted, "We are just passing through!" so bravely that the wind forgot to blow.|{who(role)} marched to the front, planted both feet, and stared the blizzard down. The blizzard flinched.}
         {~"Oh. You are not scared of me." # voice:yeti|"Nobody ever stares back at me!" # voice:yeti}
@@ -67,7 +68,7 @@ The yeti took a great shuddering breath, and the whole sleigh tilted.
     {passed:
         {age_of(role) == "little-kid": {who(role)} began to sing "{ad_sillyWord}, {ad_sillyWord}, {ad_sillyWord}" at the top of {their(role)} lungs. The yeti sat down in the snow and clapped along, and the blizzard calmed to a hush. -> yeti_after}
         {age_of(role) == "grandparent": {who(role)} sang a lullaby from long, long ago. The yeti's eyes drooped, and his nose stopped running, and the blizzard sighed itself away. -> yeti_after}
-        {~{who(role)} did the {ad_dance} in the middle of the sleigh, and the yeti began to copy, shaking the whole sky with his big feet.|{who(role)} started a song about warm socks and hot cocoa. The yeti hummed along, and every snowflake slowed down to listen.|{who(role)} leaned over and shouted, "Happy holidays, big friend!" The yeti's whole face lit up like a lantern.}
+        {~{who(role)} did {ad_dance} in the middle of the sleigh, and the yeti began to copy, shaking the whole sky with his big feet.|{who(role)} started a song about warm socks and hot cocoa. The yeti hummed along, and every snowflake slowed down to listen.|{who(role)} leaned over and shouted, "Happy holidays, big friend!" The yeti's whole face lit up like a lantern.}
         {~"Nobody has ever sung to me before!" # voice:yeti|"Again! Again! Do the dance again!" # voice:yeti}
         -> yeti_after
     }
@@ -96,7 +97,7 @@ The yeti took a great shuddering breath, and the whole sleigh tilted.
 - else:
     {~The blizzard stayed a little while, but the yeti was too embarrassed to keep sneezing, so the storm blew itself out.|It was not the neatest of victories, but the yeti was laughing now, and a laughing yeti makes a very poor blizzard.|It was messy, and it was loud, and somebody was still missing a mitten. But the storm fizzled out all the same.}
 }
-{~The yeti scooped up the sleigh in his enormous paws, set it down on a cloud, and gave the reindeer a gentle scratch behind the ears.|The yeti made a little pile of snow and shaped it into a tiny snowman, just for Santa. Santa saluted it.|The yeti rubbed his nose, waved a hairy hand, and puffed a path through the clouds, one big breath at a time.}
+{~The yeti scooped up the sleigh in his enormous hands, set it down on a cloud, and gave the reindeer a gentle scratch behind the ears.|The yeti made a little pile of snow and shaped it into a tiny snowman, just for Santa. Santa saluted it.|The yeti rubbed his nose, waved a hairy hand, and puffed a path through the clouds, one big breath at a time.}
 {~"Thank you for stopping by. Come back soon! Or never! Whichever you like!" # voice:yeti|"I will sneeze you a tailwind. Mind the ice!" # voice:yeti}
 {~"A friend in the cold is a friend worth keeping." # voice:santa|"Ho ho! Good job, everybody. On we go." # voice:santa}
 {~The sleigh lifted off, the reindeer snorted, and the yeti's blue eyes followed them across the sky. He waved until they were a speck.|On sped the sleigh, with the snow behind it and the bells ringing in front of it. The yeti waved goodbye, with one fancy toe wiggling.} # sfx:sleigh-bells

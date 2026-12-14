@@ -37,13 +37,13 @@ The biggest goose flapped to the front, and the whole sky went still.
 * {satchel ? Items.mystery_box} [🎒 Roll {item_name(Items.mystery_box)} into the flock]
     ~ solved_by = "mystery_box"
     ~ conundrum_passed = true
-    {~{sidekick_is_pet: {sidekick_name} nudged the box off the sleigh.|{sidekick_name} gave the box a mighty shove.} It tumbled across the sky, honking and rattling, and every goose in the gang flew after it.|The box rolled off the rail, bounced off a goose, rattled, popped, and out burst ten thousand rubber ducks. The geese went completely mad.|{hero_name} flicked the mystery box up in the air. It hovered, rattled, and began playing a very tiny, very loud flute. The geese followed it like it was a parade.} # sfx:sparkle
+    {~{sidekick_is_pet: {sidekick_name} pounced on the box and sent it tumbling off the sleigh.|{sidekick_name} gave the box a mighty shove.} It tumbled across the sky, honking and rattling, and every goose in the gang flew after it.|The box rolled off the rail, bounced off a goose, rattled, popped, and out burst ten thousand rubber ducks. The geese went completely mad.|{hero_name} flicked the mystery box up in the air. It hovered, rattled, and began playing a very tiny, very loud flute. The geese followed it like it was a parade.} # sfx:sparkle
     {~"What is it? It rattles! HONK! It is OURS now!" # voice:goose|"A box! A rattling box! The best box! HONK!" # voice:goose}
     -> geese_after
 * [Honk a big rude honk right back at them]
     ~ nice -= 1
     {~{hero_name} cupped both hands and honked back, loud and rude. The geese gasped, all together, with their beaks wide open.|{grownup_name} blew a loud raspberry that sounded exactly like a bad goose. The geese were deeply offended.|{sidekick_name} let out a noise so awful that a nearby cloud turned around and left.} # sfx:raspberry # img:geese-approach
-    {~The whole gang honked back and charged. They pecked the sleigh, tugged on the reindeer's antlers, and stole Santa's hat. It was gone for good.|All at once, a hundred geese chased the sleigh in circles, pecking at the bells. By the time it stopped, the sleigh was upside down, and the geese were cheering.}
+    {~The whole gang honked back and charged. They pecked the sleigh, tugged on the reindeer's antlers, and snatched Santa's hat. They tossed it back later, with a feather stuck in it.|All at once, a hundred geese chased the sleigh in circles, pecking at the bells. By the time it stopped, the sleigh was upside down, and the geese were cheering.}
     {~"That is NOT how you speak to a goose! HONK!" # voice:goose|"HONK. You have made a very big mistake." # voice:goose}
     -> retry
 
@@ -65,7 +65,7 @@ The biggest goose flapped to the front, and the whole sky went still.
     {passed:
         {age_of(role) == "little-kid": {who(role)} sang "{ad_sillyWord}, {ad_sillyWord}, honk, honk, honk!" at the top of {their(role)} lungs. The geese had never heard such a lovely song, and they cried. -> geese_after}
         {age_of(role) == "grandparent": {who(role)} pulled out a handful of crumbs and sang "Bread, glorious bread." The whole flock settled on the rail, cooing like pigeons. -> geese_after}
-        {~{who(role)} began to dance the {ad_dance}, and the geese tilted their heads. One by one, they began to dance along, flapping and honking in time.|{who(role)} struck up a carol, and the geese joined in, honking the tune in four-part harmony. It was dreadful, and wonderful.|{who(role)} led everyone in a big, silly sing-along, and the geese forgot they were meant to be scary.}
+        {~{who(role)} began to do {ad_dance}, and the geese tilted their heads. One by one, they began to dance along, flapping and honking in time.|{who(role)} struck up a carol, and the geese joined in, honking the tune in four-part harmony. It was dreadful, and wonderful.|{who(role)} led everyone in a big, silly sing-along, and the geese forgot they were meant to be scary.}
         {~"HONK. That is the best toll we have ever been paid." # voice:goose|"HONK. Again! Do the silly part again!" # voice:goose}
         -> geese_after
     }

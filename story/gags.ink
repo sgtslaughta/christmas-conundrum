@@ -92,19 +92,19 @@ Somewhere nearby, one very small {ad_animal} said "{ad_sound}!" and then pretend
 The whole place smelled like {ad_smell}. {who(r)} blamed the {ad_animal}. The {ad_animal} blamed {who(r)}. # sfx:raspberry
 ->->
 = g4(r)
-{who(r)} did a brave little {ad_dance} to cheer everybody up. It did not cheer anybody up, but it was extremely committed.
+{who(r)} did a brave little round of {ad_dance} to cheer everybody up. It did not cheer anybody up, but it was extremely committed.
 ->->
 = g5(r)
 "{ad_exclamation}!" cried {who(r)}, which was not helpful, but it did feel good to say.
 ->->
 = g6(r)
-A snowflake landed on {who(r)}'s nose. Then another. Then {ad_number} more. {They(r)} {are(r)} now officially a snowflake parking lot.
+A speck of glitter landed on {who(r)}'s nose. Then another. Then {ad_number} more. {They(r)} {are(r)} now officially a glitter parking lot.
 ->->
 = g7(r)
 Out of nowhere came a sound like a squeaky {ad_sillyWord}. Everyone looked at everyone else. Nobody confessed. # sfx:raspberry
 ->->
 = g8(r)
-Rule number {ad_number} of the North Pole: never trust a snowman who winks first.
+Rule number {ad_number} of the North Pole: never trust anything that winks first.
 ->->
 = g9(r)
 {who(r)} found a candy cane in {their(r)} hat and could not remember putting it there. Best mystery of the week.
@@ -116,10 +116,11 @@ A distant bell went jingle-jingle. Then it went jingle-jingle-{ad_sillyWord}. Th
 {who(r)} slipped, spun around {ad_number} times, and landed perfectly on {their(r)} feet. Then fell over anyway. # sfx:crash
 ->->
 = g12(r)
-Behind a snowbank, someone whispered, "Is it safe?" and someone else whispered, "It is never safe, but it is festive."
+Behind something large and dark, someone whispered, "Is it safe?" and someone else whispered, "It is never safe, but it is festive."
 ->->
 = g13(r)
-A goose honked in the distance. Nobody knew why there was a goose. Nobody wanted to find out. # voice:goose
+A goose honked in the distance. Nobody knew why there was a goose. Nobody wanted to find out.
+"HONK!" # voice:goose
 ->->
 = g14(r)
 The wind whistled a tune that sounded suspiciously like {ad_sillyWord}. {who(r)} hummed along. It was catchy, unfortunately.
@@ -148,17 +149,17 @@ The wind whistled a tune that sounded suspiciously like {ad_sillyWord}. {who(r)}
 "I can do a handstand!" said {who(r)}. {They(r)} could not. It was still a spectacular tumble. # sfx:crash
 ->->
 = g22(r)
-{who(r)} discovered that if you say "{ad_sillyWord}" backwards, it sounds exactly the same. That is how you know it is a good word.
+{who(r)} discovered that if you say "{ad_sillyWord}" backwards, it somehow sounds even sillier. That is how you know it is a good word.
 ->->
 // ---- teens ----
 = g23(r)
 "This is fine," said {who(r)}, in the voice of someone for whom it was not fine.
 ->->
 = g24(r)
-{who(r)} sighed so deeply that a nearby icicle fell over from secondhand embarrassment. # sfx:crash
+{who(r)} sighed so deeply that something nearby fell over from secondhand embarrassment. # sfx:crash
 ->->
 = g25(r)
-{who(r)} refused to {ad_dance}. Then, when nobody was looking, did a quick one anyway. We saw it. We will not tell.
+{who(r)} refused to do {ad_dance}. Then, when nobody was looking, did a quick one anyway. We saw it. We will not tell.
 ->->
 = g26(r)
 {who(r)} said the whole adventure was "not even that cool," while holding a glowing, jingling, sparkling thing very carefully.
@@ -191,21 +192,24 @@ The wind whistled a tune that sounded suspiciously like {ad_sillyWord}. {who(r)}
 ->->
 // ---- pets ----
 = g35(r)
-{who(r)} chased {their(r)} own tail for {ad_number} laps, then looked proud, then looked dizzy. # sfx:dog-bark
+{who(r)} chased {their(r)} own tail for {ad_number} laps, then looked proud, then looked dizzy.
 ->->
 = g36(r)
 {who(r)} stared at the {ad_food} for a long time. The {ad_food} stared back. {who(r)} won.
 ->->
 = g37(r)
-{who(r)} sniffed the air, sneezed, and gave everyone a look that said, "I knew about that {ad_smell} smell before you did."
+{who(r)} sniffed the air, sneezed, and gave everyone a look that said, "I knew about the {ad_smell} before you did."
 ->->
 // ---- rare (tagged) ----
 = g38(r)
-Just then, a tiny elf popped out of a snowdrift, said "{ad_exclamation}", handed everyone a plate of {ad_food}, and vanished. # rare # voice:elf
+Just then, a tiny elf popped out of nowhere and handed everyone a plate of {ad_food}. # rare
+"{ad_exclamation}" # voice:elf
+Then the elf vanished, and so did the plates.
 ->->
 = g39(r)
 For one golden second, every bell, every snowflake, and every {ad_animal} in the world stopped to listen to the quiet. Then somebody hiccupped. # rare # sfx:golden-chime
 ->->
 = g40(r)
-Reindeer Rule number {ad_number}: if anyone says "{ad_sillyWord}" three times, the whole herd must do the {ad_dance}. It is very hard on the antlers. # rare # voice:reindeer
+One of the reindeer recited the rules. # rare
+"Rule number {ad_number}: if anyone says '{ad_sillyWord}' three times, the whole herd must do {ad_dance}. It is very hard on the antlers." # voice:reindeer
 ->->

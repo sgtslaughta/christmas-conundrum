@@ -125,7 +125,7 @@ export interface Snapshot { satchel: string[]; stats: Record<Role, Record<StatNa
 - images: `{ id, kind: 'scene'|'icon', core: boolean, prompt, alt }[]` (prompt excludes style anchor; script prepends it + `"Portrait 3:4 aspect ratio."` for scenes, `"Square, single object, transparent background."` for icons).
 - items: `ItemDef[]` — the 22 items in Task 7's list, `value` 1..22 in that order, icon image id `item-<id>`.
 - sfx: `{ cue, file, search, license: '' }[]` cues: `sleigh-bells, reindeer-snort, santa-chuckle, crash, sparkle, dog-bark, raspberry, page-turn, book-close, golden-chime, dice-roll, whoosh`.
-- endings: `{ id, title }[]` (9, filled in Task 9). storyMap: `{ nodes: {id,label,x,y}[], edges: [from,to][] }` matching Task 7 chapter ids.
+- endings: `{ id, title }[]` (9, filled in Task 9). storyMap: `{ nodes: {id,label,x,y}[], edges: [from,to][] }` matching Task 8 chapter ids (fill in Task 9).
 - [ ] Step 1: Tests: image ids unique; every item has an `item-<id>` icon image; no prompt matches `/disney|pixar|rudolph/i`; ≥30 `core`; every endings id unique.
 - [ ] Step 2: `gen-prompts.mjs` writes `prompts/images.md`: header with Gemini workflow (1. generate `cover` first; 2. attach cover to every later prompt with "Match this illustration style exactly."; 3. save as `public/art/<id>.webp`), then core first, each as `### <id>` + prompt block + alt. Also writes `public/sfx/SOURCES.md` table (cue, file, freesound/Pixabay search, license blank). Add npm script `"prompts"`.
 - [ ] Step 3: `missing-assets.mjs` lists ids without files in `public/art` / `public/sfx`; npm script `"missing"`. Exit 0 always.

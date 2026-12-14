@@ -96,7 +96,8 @@ Santa went pale, which is a hard thing for Santa to do.
     {~He tried to stamp the papers, but the stamp stuck to his mitten, and then the mitten stuck to the clipboard, and then the clipboard stuck to his nose. He gave up and waved the sleigh through.|It was not exactly tidy. It was not exactly legal. But the snowman had given up, and had cried "Fine! Fine!" and stamped something anyway.|The stamp slipped, the ink smeared, and the whole thing turned out to say "ABOUT RIGHT." Close enough.}
 }
 {~"I was only doing my job. Nobody ever invites me to the party."|"Every year, I audit. Every year, nobody says thank you. Not once."} # voice:accountant
-{~Santa hopped down and shook the snowman's mitten. "Come along, old friend. There is a cookie in it for you."|Santa tucked a candy cane into the snowman's pocket. "Accounting is the backbone of Christmas. We could not do it without you."} # voice:santa
+{~Santa hopped down and shook the snowman's mitten.|Santa tucked a candy cane into the snowman's pocket.}
+{~"Come along, old friend. There is a cookie in it for you."|"Accounting is the backbone of Christmas. We could not do it without you."} # voice:santa
 {~The accountant sniffled. He blew his carrot nose into a tiny handkerchief, which was hard, as it was also a carrot.|The accountant blinked behind his tiny glasses and looked suspiciously like he might be about to smile.|The accountant gave the stiffest, politest little wave anyone had ever seen.}
 {~Off flew the sleigh, with the bells ringing and the receipts fluttering behind it like a tail of paper doves.|Past the filing-cabinet cloud they zoomed, and a single stamp fluttered down after them, saying APPROVED.|On the sleigh went, light as a feather, free as a bird, and almost entirely audit-proof.} # sfx:sleigh-bells
 -> delivery

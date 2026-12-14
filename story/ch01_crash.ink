@@ -15,7 +15,8 @@ Then something went "{ad_sound}" high above the house. It was getting louder.
 {~A sleigh came screaming out of the sky and landed right on the roof.|Down from the stars dropped a big red sleigh, which bounced twice on the roof and stuck there.|A shiny red sleigh crash-landed on the rooftop, skidding to a stop beside the chimney.}
 {~Golden sparkles burst everywhere, like a hundred birthday candles blown out at once.|Golden sparkles popped and fizzled over the snow, and every one of them said "ooooh."|A fountain of sparkles went up, and a few of them landed on {grownup_name}'s hat and refused to leave.} # sfx:sparkle
 {~Reindeer tumbled through the air, head over hooves, going "{ad_sound}!"|One reindeer did a somersault, and another did a cartwheel. Neither of them meant to.|The reindeer flipped and flopped and tumbled into a snowdrift, all legs and antlers.}
-{~A tiny voice from the roof squeaked, "Everybody shout OOOOH, to make the sparkles stay!"|A tiny voice from the roof cried, "Quick! Everyone shout HO HO HO to calm the reindeer!"|A tiny voice from the roof wailed, "Clap {ad_number} times, everybody, so the sleigh stops wobbling!"} # act
+{~A tiny voice from the roof squeaked out of the sparkles.|A tiny voice from somewhere on the roof wailed over the noise.|A tiny voice rang out from behind the chimney.}
+{~Everybody shout OOOOH, to make the sparkles stay!|Everyone shout HO HO HO to calm the reindeer!|Clap {ad_number} times, everybody, so the sleigh stops wobbling!} # act
 The crash was so loud that {~a tiny jingle bell rolled down the shingles and landed at {hero_name}'s feet.|a jingle bell bounced off the roof and landed in the snow, still jingling.|a jingle bell came rolling off the roof and went jingle-jingle-{ad_sillyWord}.} # sfx:sleigh-bells
 -> take(Items.jingle_bell) ->
 -> choose
@@ -43,8 +44,8 @@ The crash was so loud that {~a tiny jingle bell rolled down the shingles and lan
     -> arrive
 * {satchel ? Items.rubber_chicken} [🎒 Use {item_name(Items.rubber_chicken)}]
     ~ nice -= 1
-    {~{sidekick_name} squeezed the {item_name(Items.rubber_chicken)}. SQUEEEAK! A reindeer on the roof peeked over the edge to see what was wrong.|SQUEEEAK! The Rubber Chicken of Destiny always knows what to do. Usually it just screams.|{hero_name} tossed the {item_name(Items.rubber_chicken)} up to the roof. A hoof reached down, grabbed it, and then, very slowly, so did a rope.} # img:crash-arrive
-    The reindeer lowered a tangle of harness straps, and up they went, hauled by a very confused team.
+    {~{sidekick_name} squeezed the {item_name(Items.rubber_chicken)}. SQUEEEAK! A tiny elf peeked over the edge of the roof to see what was wrong.|SQUEEEAK! The {item_name(Items.rubber_chicken)} always knows what to do. Usually it just screams.|{hero_name} tossed the {item_name(Items.rubber_chicken)} up to the roof. A small green hand caught it and, a moment later, a rope came down.} # img:crash-arrive
+    The rope was tied to the sleigh, and up they went, hauled by one very determined elf.
     -> arrive
 
 = who_chimney

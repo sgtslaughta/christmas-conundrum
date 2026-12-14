@@ -175,16 +175,9 @@
     "alt": "A dazed Santa sits in the snow on the roof with a sideways hat and a sparkly beard."
   },
   {
-    "id": "roundup-street",
-    "kind": "scene",
-    "core": true,
-    "prompt": "a snowy suburban street at dawn-blue twilight with hoofprints and glittering trails in the snow, tiny generic figures in winter coats seen from behind following them, a tidy hedge and a smiling inflatable snowman ahead",
-    "alt": "Small bundled figures follow glittering hoofprints down a snowy street."
-  },
-  {
     "id": "roundup-park",
     "kind": "scene",
-    "core": false,
+    "core": true,
     "prompt": "a large sulking reindeer sitting on a tiny playground swing in a snowy park, antlers drooping, small generic figures in winter gear approaching from behind, soft blue twilight",
     "alt": "A big reindeer sulks on a tiny swing in a snowy park."
   },
@@ -196,32 +189,11 @@
     "alt": "A reindeer rolls with laughter while a bundled figure dances in the snow."
   },
   {
-    "id": "roundup-rooftop",
-    "kind": "scene",
-    "core": true,
-    "prompt": "several reindeer sliding down a snowy rooftop in a happy tumble of antlers and hooves, a lawn gnome stuck on one antler, golden sparkles trailing, a purple dawn sky",
-    "alt": "A herd of reindeer tumbles down a snowy roof in a shower of sparkles."
-  },
-  {
-    "id": "garage-sleigh",
-    "kind": "scene",
-    "core": true,
-    "prompt": "a dusty family garage with a bent red sleigh parked between bikes and paint cans, a tiny elf with a wrench standing on the dashboard, a spring flying out, warm lamplight",
-    "alt": "A tiny elf stands on a bent sleigh in a cluttered garage."
-  },
-  {
     "id": "garage-bench",
     "kind": "scene",
-    "core": false,
+    "core": true,
     "prompt": "a cluttered workbench piled with household junk, whisks, toasters, hoses, tape and coat hangers, a jolly Santa Claus peering over the heap, a bent sleigh behind him",
     "alt": "Santa peers over a workbench heaped with household junk."
-  },
-  {
-    "id": "garage-gadget",
-    "kind": "scene",
-    "core": false,
-    "prompt": "a small figure in winter gear seen from behind holding a whisk, a toaster and a garden hose above a glowing sleigh, sparks and golden magic swirling in the garage",
-    "alt": "A small figure builds a gadget from junk beside a glowing sleigh."
   },
   {
     "id": "garage-fixed",
@@ -231,16 +203,9 @@
     "alt": "The mended sleigh glows gold as Santa climbs aboard."
   },
   {
-    "id": "meltdown-kitchen",
-    "kind": "scene",
-    "core": true,
-    "prompt": "a messy kitchen covered in rainbow sprinkles and spilled cocoa, a tiny wailing elf with a green hat sitting in a puddle, sprinkles on the ceiling and fridge, warm kitchen light",
-    "alt": "A tiny elf wails in a kitchen covered in sprinkles and cocoa."
-  },
-  {
     "id": "meltdown-hug",
     "kind": "scene",
-    "core": false,
+    "core": true,
     "prompt": "a small figure in winter gear kneeling in sprinkles hugging a tiny trembling elf with a green hat, a large Santa Claus looking on kindly, sprinkles drifting like confetti",
     "alt": "A kneeling figure hugs a trembling little elf amid drifting sprinkles."
   },

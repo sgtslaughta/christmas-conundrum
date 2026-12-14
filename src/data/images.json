@@ -185,8 +185,8 @@
     "id": "roundup-cheer",
     "kind": "scene",
     "core": false,
-    "prompt": "a reindeer laughing so hard it is rolling in the snow beside a playground, a small bundled figure dancing and flailing in front of it, snow flying everywhere",
-    "alt": "A reindeer rolls with laughter while a bundled figure dances in the snow."
+    "prompt": "a large reindeer with proud antlers leading a line of other reindeer sliding down a snowy rooftop at dawn, a small bundled family waving from the street below, glitter in the air",
+    "alt": "A proud reindeer leads the herd sliding down a snowy rooftop while a bundled family waves below."
   },
   {
     "id": "garage-bench",
@@ -206,8 +206,8 @@
     "id": "meltdown-hug",
     "kind": "scene",
     "core": true,
-    "prompt": "a small figure in winter gear kneeling in sprinkles hugging a tiny trembling elf with a green hat, a large Santa Claus looking on kindly, sprinkles drifting like confetti",
-    "alt": "A kneeling figure hugs a trembling little elf amid drifting sprinkles."
+    "prompt": "a tiny wailing elf with a green hat sitting in the middle of a messy kitchen floor covered in sprinkles, spilled cocoa and flour, a large Santa Claus looking on kindly, sprinkles drifting like confetti",
+    "alt": "A little elf wails on a kitchen floor covered in sprinkles while Santa looks on kindly."
   },
   {
     "id": "meltdown-calm",

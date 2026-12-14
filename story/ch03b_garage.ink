@@ -1,9 +1,9 @@
 === garage ===
 # chapter:garage
 {~The garage was cold, dusty, and full of things nobody had touched since last summer.|The garage door rattled up, and there sat one bent sleigh among the bikes, the paint cans, and a lonely lawn flamingo.} # img:garage-bench
-{~One runner was bent like a pretzel, the seat spun in circles, and the magic dial said "Maybe."|The sleigh creaked, wheezed, and went "{ad_sound}" every time anybody leaned on it.}
-Figgins hopped down and wrung his tiny hands.
-{~"Oh dear. Oh dear. We have no sleigh parts. We have the parts of a garage."|"I need {ad_number} sleigh screws and a gizmo. I will take whatever junk you have."} # voice:elf
+One runner was bent like a pretzel, and the magic dial said "Maybe." The sleigh went "{ad_sound}" every time anybody leaned on it.
+Figgins scrambled out from under the sleigh and wrung his tiny hands.
+"Oh dear. We have no sleigh parts, only garage parts. I need {ad_number} screws and one {ad_adjective} gizmo!" # voice:elf
 -> gag("grownup") ->
 {~Everyone, make your best sleigh-engine noise!|Everybody, go "{ad_sound}" like a sleigh that wants to fly!} # act
 * [Hammer it flat and hope for the best]
@@ -30,7 +30,11 @@ Figgins hopped down and wrung his tiny hands.
     -> wrap
 
 = fix_go(role)
-{~{who(role)} stared at the heap, squinted, and grabbed a whisk, a toaster, and a garden hose.|{who(role)} held up a coat hanger, a bicycle bell, and a very large spoon. "I can use these," {they(role)} said.}
+{ age_of(role) == "pet":
+    {who(role)} sniffed the heap and dragged out a whisk, a toaster, and a garden hose.
+- else:
+    {~{who(role)} stared at the heap, squinted, and grabbed a whisk, a toaster, and a garden hose.|{who(role)} held up a coat hanger, a bicycle bell, and a very large spoon, and grinned.}
+}
 -> check("fix", role, "cleverness", 7) ->
 { passed:
     ~ nice += 1
@@ -48,9 +52,9 @@ Figgins hopped down and wrung his tiny hands.
 -> wrap
 
 = wrap
-{~The sleigh gave a long, happy shudder, and every bolt in it rattled into place.|The sleigh coughed, wheezed, and then hummed like a happy cat.} # img:garage-fixed
+{~The sleigh gave a long, happy shudder, and every bolt in it rattled into place.|The sleigh coughed, wheezed, and then hummed like a happy kettle.} # img:garage-fixed
 The magic dial swung from "Maybe" to "Definitely," and golden sparkles settled all over the lawn flamingo. # sfx:sparkle
-{~"Brilliant! Perfectly, absolutely, probably safe!"|"Hooray! Nobody say anything about the squirrel."} # voice:elf
+{~"{ad_exclamation} Perfectly, absolutely, probably safe!"|"{ad_exclamation} Nobody say anything about the squirrel."} # voice:elf
 Santa climbed up into the seat, and the seat, for once, stayed where it was.
 -> take(Items.magic_key) ->
 -> takeoff

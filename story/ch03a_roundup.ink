@@ -1,8 +1,8 @@
 === roundup ===
 # chapter:roundup
-{~{hero_name}, {sidekick_name}, and {grownup_name} tiptoed down the snowy street, following hoofprints and a trail of glitter.|The hoofprints led off in every direction, which was not very helpful. The glitter led off in one, which was.} # img:roundup-park
-{~At the snowy park, a very large reindeer sat wedged in a very small swing, looking at nothing.|In the blue, silent park, something big was sulking on the baby swings, antlers folded in a huff.} # sfx:reindeer-snort
-{~"Go away. I flew into a mailbox. I am going to become a statue. A sad, sad statue."|"I will not go. I am too embarrassed. I am having a very big feeling."} # voice:reindeer
+{hero_name}, {sidekick_name}, and {grownup_name} tiptoed down the snowy street, following hoofprints that went off in {ad_number} directions, and one trail of glitter. # img:roundup-park
+In the blue, silent park, a very large reindeer sat wedged in a very small swing. It was Vixen, and she looked {ad_adjective} and sorry for herself. # sfx:reindeer-snort
+{~"{ad_exclamation} I flew into a mailbox. I am going to become a statue. A sad, sad statue."|"{ad_exclamation} I will not go. I am too embarrassed. I am having a very big feeling."} # voice:reindeer
 -> gag("sidekick") ->
 {~Everyone, do {ad_dance} to show Vixen how it is done!|Everybody, do {ad_dance} right now, and make it big!} # act
 * [Sit down next to her and wait]
@@ -31,7 +31,11 @@
     -> wrap
 
 = cheer_go(role)
-{~{who(role)} cleared {their(role)} throat, made a silly face, and began to do {ad_dance}.|{who(role)} marched up to the swings, bowed, and told a very, very silly joke about {ad_animal}.}
+{ age_of(role) == "pet":
+    {who(role)} bounced up to the swings and did {ad_dance} in {their(role)} own special way.
+- else:
+    {~{who(role)} cleared {their(role)} throat, made a silly face, and began to do {ad_dance}.|{who(role)} marched up to the swings, bowed, and told a very, very silly joke about the {ad_animal}.}
+}
 -> check("cheer", role, "cheer", 7) ->
 { passed:
     ~ nice += 1
@@ -59,7 +63,7 @@
 = wrap
 {~Vixen stood up, shook off the snow, and strode ahead, nose high.|Vixen stretched, sighed, and led the way across the park.} # img:roundup-cheer
 "Fine. Let's find the others. Do not mention the mailbox." # voice:reindeer
-{~On the neighbors' roof, the last reindeer sat in a row like birds on a wire, waiting politely to be rescued.|On a rooftop nearby, the rest of the herd lay in a snoring heap.} One by one, they slid down into a happy pile of antlers.
+On a neighbor's roof, the rest of the herd sat in a row like birds on a wire. One by one, they slid down into a happy pile of antlers.
 Blitzen counted noses, hooves, and antlers. Everyone was there. One of them still had a gnome. Nobody asked.
 -> take(Items.snow_globe) ->
 -> takeoff

@@ -236,10 +236,10 @@ Alt: The mended sleigh glows gold as Santa climbs aboard.
 ### meltdown-hug
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a small figure in winter gear kneeling in sprinkles hugging a tiny trembling elf with a green hat, a large Santa Claus looking on kindly, sprinkles drifting like confetti. Portrait 3:4 aspect ratio.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a tiny wailing elf with a green hat sitting in the middle of a messy kitchen floor covered in sprinkles, spilled cocoa and flour, a large Santa Claus looking on kindly, sprinkles drifting like confetti. Portrait 3:4 aspect ratio.
 ```
 
-Alt: A kneeling figure hugs a trembling little elf amid drifting sprinkles.
+Alt: A little elf wails on a kitchen floor covered in sprinkles while Santa looks on kindly.
 
 ### meltdown-calm
 
@@ -436,10 +436,10 @@ Alt: A golden letter from Santa waits on the breakfast table beside a mug of coc
 ### roundup-cheer
 
 ```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a reindeer laughing so hard it is rolling in the snow beside a playground, a small bundled figure dancing and flailing in front of it, snow flying everywhere. Portrait 3:4 aspect ratio.
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a large reindeer with proud antlers leading a line of other reindeer sliding down a snowy rooftop at dawn, a small bundled family waving from the street below, glitter in the air. Portrait 3:4 aspect ratio.
 ```
 
-Alt: A reindeer rolls with laughter while a bundled figure dances in the snow.
+Alt: A proud reindeer leads the herd sliding down a snowy rooftop while a bundled family waves below.
 
 ### takeoff-route
 

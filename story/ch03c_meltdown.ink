@@ -1,7 +1,7 @@
 === meltdown ===
 # chapter:meltdown
-{~Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled cocoa, flour, and {ad_number} jars of sprinkles.|The kitchen looked like a rainbow had sneezed. In the middle sat one extremely sad elf, in a puddle of cocoa.} # img:meltdown-hug
-"It is all ruined! The list! The map! The sleigh! I am too small, and the clipboard is too big!" # voice:elf
+Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled cocoa, {ad_food}, and {ad_number} jars of sprinkles. # img:meltdown-hug
+"It is all ruined! The list! The map! The sleigh! Everything is {ad_adjective}! The clipboard is too big!" # voice:elf
 -> gag("hero") ->
 Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out of his arms.
 {~Somebody had to get him calm before dawn. He was the one who knew where everything was.|Nothing was going to get done until Figgins stopped shaking.}
@@ -32,11 +32,11 @@ Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out o
     -> wrap
 
 = calm_go(role)
-{~{who(role)} took a big breath and waded into the cocoa puddle.|{who(role)} crunched across the sprinkles, knelt down, and looked Figgins right in the eye.}
+{~{who(role)} took a big breath and waded into the cocoa puddle.|{who(role)} crunched across the sprinkles and looked Figgins right in the eye.}
 -> check("calm", role, "bravery", 7) ->
 { passed:
     ~ nice += 1
-    {age_of(role) == "grandparent": {who(role)} sat down on the sticky floor, took Figgins on {their(role)} lap, and hummed a lullaby. Figgins woke up perfectly calm. -> wrap}
+    {age_of(role) == "grandparent": {who(role)} sat down on the sticky floor, took Figgins on {their(role)} lap, and hummed a lullaby. Figgins was asleep in a minute, and woke up perfectly calm. -> wrap}
     {age_of(role) == "teen": {who(role)} sat beside Figgins, said, "Okay, deep breaths, dude," and actually meant it. It was the nicest thing anybody did all night. -> wrap}
     {age_of(role) == "pet": {who(role)} curled up in Figgins' lap, and Figgins stopped shaking at once. -> wrap}
     {who(role)} held out both arms, and Figgins fell into them with a squeak. The wailing stopped. The whole kitchen took a long breath. # sfx:sparkle
@@ -51,7 +51,7 @@ Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out o
 
 = wrap
 {~Figgins sniffed, wiped his nose on his hat, and stood up in the sprinkles, taller than before.|Figgins gave one last hiccup, and a single sprinkle popped out of his ear.} # img:meltdown-calm
-"Thank you. I forgot that everything is easier with friends. Let us go and save Christmas." # voice:elf
+"{ad_exclamation} Thank you. I forgot that everything is easier with friends. Let us go and save Christmas." # voice:elf
 Together they scraped, swept, and mopped until the kitchen was almost clean. The sprinkles on the ceiling stayed. They looked pretty.
 -> take(Items.fruitcake) ->
 -> takeoff

@@ -449,38 +449,6 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: A kind grandmother hands cookies to the sleigh crew outside her cosy cottage.
 
-### yeti-approach
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh hovering before a huge shivering furry yeti with bare blue toes in a swirling snowstorm, reindeer wobbling, small bundled figures peering over the sleigh rail. Portrait 3:4 aspect ratio.
-```
-
-Alt: The sleigh hovers in the snow in front of the big grumpy yeti.
-
-### yeti-who
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, small bundled figures standing up in a red sleigh facing a huge white furry yeti across a swirl of snow, Santa and a tiny elf watching nervously. Portrait 3:4 aspect ratio.
-```
-
-Alt: A small figure steps forward in the sleigh to face the yeti.
-
-### accountant-approach
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a stern tall snowman accountant at a floating tiny desk piled with forms and stamps, abacus and clipboard in his mittens, Santa Claus looking sweaty, paperwork swirling around a red sleigh in the night sky. Portrait 3:4 aspect ratio.
-```
-
-Alt: Paperwork swirls around the sleigh as the snowman accountant checks his forms.
-
-### accountant-who
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, small bundled figures standing up in a red sleigh before a very tall snowman in tiny spectacles at a floating desk, Santa and a tiny elf watching with worried faces, papers drifting through the night sky. Portrait 3:4 aspect ratio.
-```
-
-Alt: A small figure steps up in the sleigh to face the snowman accountant.
-
 ### accountant-after
 
 ```
@@ -488,22 +456,6 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 ```
 
 Alt: The snowman accountant stamps APPROVED as the sleigh flies on.
-
-### geese-approach
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a bossy big goose in a tiny scarf at the front of a flock hovering in a wall before a red sleigh, reindeer shuffling sideways, Santa Claus scratching his head, moonlit clouds. Portrait 3:4 aspect ratio.
-```
-
-Alt: The goose gang glares at the sleigh and will not move over.
-
-### geese-who
-
-```
-golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, small bundled figures standing up in a red sleigh facing a flock of scarf-wearing geese in a moonlit sky, Santa and a tiny elf watching nervously. Portrait 3:4 aspect ratio.
-```
-
-Alt: A small figure stands up in the sleigh to face the goose gang.
 
 ### delivery-inside
 

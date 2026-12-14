@@ -1,54 +1,44 @@
 === yeti ===
-{~Out of the gray cloud blew a blizzard so thick that the sleigh bells froze mid-jingle.|The clouds closed in, the wind howled, and the whole sky turned into a snow globe somebody was shaking.|The snow came sideways, and then it came upside down, and then it came out of nowhere at all.} # page # img:yeti-appear
-{~Through the whirling white stood a shape as big as a barn, covered in shaggy fur, with enormous blue eyes and a very red nose.|A giant furry figure rose out of the storm, with feet like sofas, fur like a haystack, and a nose like a cherry.|Right in the middle of the sky lane stood a yeti, tall as a house and fluffy as a cloud, with icicles in his whiskers.}
-The yeti took a great shuddering breath, and the whole sleigh tilted.
-{~"AAAAH... AAAAH... CHOOOOO!"|"HAAAH... HAAAH... ACHOOOOO!"} # voice:yeti
-{~The sneeze blew the sleigh backward, and a thousand snowflakes bounced off Santa's belly.|Santa's hat flew off, did a loop, and landed on Comet's antlers.|Snow blasted over the sleigh, and every present rattled like a drawer of spoons.} # sfx:whoosh
-{~"Gah! I do not like it when the weather sneezes at me!" # voice:santa|"Hold on to your hats! And your cookies!" # voice:santa}
-{~Everyone, sneeze along! Say AH... AH... CHOO! # act|Everybody, shiver and shout BRRRRR! # act}
--> gag("sidekick") ->
-{~The yeti sniffled, and a snowball the size of a beach ball dropped off his nose.|The yeti hugged himself and rubbed his arms. He did not look angry. He looked cold, and grumpy, and a little bit lost.|The yeti stamped a foot, and the clouds shook. Then he looked down at that foot and wiggled the toes, which were bare and blue.}
-Under all that fur, two enormous bare toes poked out into the cold, and they were bright blue.
--> take(Items.mystery_box) ->
--> yeti_approach
-
-=== yeti_approach
-{~There was no way around the yeti, and the sleigh could not go through him.|The yeti blocked the whole sky lane, and the reindeer were beginning to wobble.|Santa had no idea what to do. The yeti stared. The yeti sniffled. Something had to happen.} # page # img:yeti-approach
-{~"He's very big!" # voice:elf|"Is it too late to go the long way around?" # voice:elf}
-{~"I am a bit cold and a lot grumpy! Go away, little sleigh!" # voice:yeti|"Nobody ever visits! And now you are in my blizzard!" # voice:yeti}
-* [Be brave and fly right up to him]
-    -> who_step("bravery")
-* [Be cheerful and sing him a song]
-    ~ nice += 1
-    -> who_step("cheer")
-* [Be clever and work out what is wrong]
-    -> who_step("cleverness")
+{~Out of the gray cloud blew a blizzard so thick the sleigh bells froze mid-jingle.|The clouds closed in, and the whole sky turned into a snow globe somebody was shaking.} # page # img:yeti-appear
+A yeti loomed in the swirl, big as a barn and shaggy as a haystack, with a nose like a cherry. Two bare toes poked out of the fur, blue as ice and grumpier than any {ad_animal}.
+"AAAH... AAAH... CHOOOOO!" # voice:yeti
+The sneeze spun the sleigh like a top, and the snow tasted faintly of {ad_food}. Santa's hat popped off with a loud "{ad_sound}!" # sfx:whoosh
+Everyone, shiver and shout "{ad_exclamation}" # act
+-> who_setup ->
+* [{hero_name}]
+    -> attempt("hero", stat_name())
+* [{sidekick_name}]
+    -> attempt("sidekick", stat_name())
+* [{grownup_name}]
+    -> attempt("grownup", stat_name())
 * {satchel ? Items.snow_globe} [🎒 Shake {item_name(Items.snow_globe)} at the blizzard]
     ~ solved_by = "snow_globe"
     ~ conundrum_passed = true
-    {~{hero_name} shook the little snow globe, and the great blizzard turned into a tiny one, right inside the glass. The yeti peered in, delighted.|The snow globe swirled, and the real blizzard sucked itself into it with a sound like a bathtub draining.|One shake, and the wind took a deep breath and tucked itself inside the globe. The sky went clear and sparkly.} # sfx:sparkle
-    {~"My storm! In a ball! I love it!" # voice:yeti|"Ooooh! A little blizzard to take home!" # voice:yeti}
+    {~{hero_name} shook the little snow globe, and the great blizzard turned into a tiny one, right inside the glass. The yeti peered in, delighted.|One shake, and the wind took a deep breath and tucked itself inside the globe. The sky went clear and sparkly.} # sfx:sparkle
+    "My storm! In a ball! I love it!" # voice:yeti
     -> yeti_after
 * {satchel ? Items.fruitcake} [🎒 Offer {item_name(Items.fruitcake)}]
     ~ nice += 1
     ~ solved_by = "fruitcake"
     ~ conundrum_passed = true
-    {~{grownup_name} held up the fruitcake. The yeti sniffed it, took a bite, chewed for a very long time, and then burst into happy tears.|The yeti took the fruitcake in two fingers like a fancy jewel. He had never had a snack that fought back, and he loved it.|The fruitcake was heavy, shiny, and a bit mysterious. The yeti gobbled it up, then licked the plate, then licked the sleigh.}
-    {~"Best. Snack. Ever. It is like chewing a brick of sunshine!" # voice:yeti|"Is it a cake? Is it a rock? Who cares! Yum!" # voice:yeti}
+    {~{grownup_name} held up the fruitcake. The yeti took a bite, chewed for a very long time, and burst into happy tears.|The yeti took the fruitcake in two fingers like a fancy jewel. He had never had a snack that fought back, and he loved it.}
+    "Best. Snack. Ever. It is like chewing a brick of sunshine!" # voice:yeti
     -> yeti_after
 * {satchel ? Items.sock} [🎒 Hand over {item_name(Items.sock)}]
     ~ nice += 1
     ~ solved_by = "sock"
     ~ conundrum_passed = true
-    {~{grownup_name} held out the sock. The yeti looked at it, looked at his blue toes, and pulled it onto his enormous foot. It stretched. It fit. It looked fabulous.|The yeti gasped, snatched the sock, and wiggled it onto one giant toe, and the toe lit up like a lamp.|{hero_name} offered the fancy sock. The yeti put it on his left foot, then his right foot, then his left again, because he was not sure.} # sfx:sparkle
-    {~"My toe! It is warm! It is fancy!" # voice:yeti|"A sock! The finest sock in the whole sky!" # voice:yeti}
+    {~{grownup_name} held out the sock. The yeti looked at it, looked at his blue toes, and pulled it onto his enormous foot. It stretched. It fit. It looked fabulous.|The yeti gasped, snatched the sock, and wiggled it onto one giant toe, and the toe lit up like a lamp.} # sfx:sparkle
+    "My toe! It is warm! It is fancy!" # voice:yeti
     -> yeti_after
 * [Stick out your tongue and blow a raspberry at him]
     ~ nice -= 1
-    {~{hero_name} stuck out a tongue and blew a loud raspberry. For a moment, the wind went silent.|{sidekick_name} stuck out a tongue and went "{ad_sound}!" at the yeti. It seemed like a good idea.|{grownup_name} blew a raspberry that rattled the reindeer's antlers. Nobody expected that.} # sfx:raspberry # img:yeti-approach
-    {~The yeti blinked. Then he took a tremendous breath and sneezed the sleigh into a spin. Round and round it went, until everyone was dizzy and one reindeer was facing backward.|The yeti blinked, sniffed, and sneezed, and the sleigh spun like a top. Santa lost his hat, and it landed on Comet's antlers like a tiny party.}
-    {~"Oh dear. That went worse than I thought." # voice:santa|"Maybe let us try something with fewer raspberries." # voice:santa}
-    -> retry
+    ~ solved_by = ""
+    ~ conundrum_passed = false
+    {~{hero_name} blew a loud raspberry, and for a moment the wind went silent.|{grownup_name} blew a raspberry that rattled the reindeer's antlers. Nobody expected that.} # sfx:raspberry
+    The yeti blinked, took a tremendous breath, and sneezed the sleigh into a spin, until one reindeer was facing backward.
+    "Maybe let us try something with fewer raspberries." # voice:santa
+    -> yeti_after
 
 === yeti_outcome(role, stat)
 {stat == "bravery":
@@ -91,14 +81,12 @@ Under all that fur, two enormous bare toes poked out into the cold, and they wer
 -> yeti_after
 
 === yeti_after
-{~In the end, the yeti was not scary at all. He was just a big, soft, shivering fellow who had been alone for a very long time.|It turned out that the yeti was only a lonely giant with a runny nose and cold toes, and that was all.|The yeti was no monster. He was a big, furry softy with a sneeze problem.} # img:yeti-after
+In the end, the yeti was no monster, just a big, soft, shivering fellow with a sneeze problem. # img:yeti-after
 {conundrum_passed:
-    {~The blizzard drifted off, the clouds opened, and the stars came out to see what the fuss was.|The wind sighed, the snow settled, and a patch of clear sky opened up like a window.|The storm quieted, the snowflakes slowed, and the sleigh slid into calm, sparkly air.}
+    {~The blizzard drifted off, and the stars came out to see what the fuss was.|The wind sighed, the snow settled, and a patch of clear sky opened like a window.}
 - else:
-    {~The blizzard stayed a little while, but the yeti was too embarrassed to keep sneezing, so the storm blew itself out.|It was not the neatest of victories, but the yeti was laughing now, and a laughing yeti makes a very poor blizzard.|It was messy, and it was loud, and somebody was still missing a mitten. But the storm fizzled out all the same.}
+    {~It was messy, and loud, and somebody was missing a mitten, but a laughing yeti makes a very poor blizzard.|The storm fizzled out, because the yeti was too embarrassed to keep sneezing.}
 }
-{~The yeti scooped up the sleigh in his enormous hands, set it down on a cloud, and gave the reindeer a gentle scratch behind the ears.|The yeti made a little pile of snow and shaped it into a tiny snowman, just for Santa. Santa saluted it.|The yeti rubbed his nose, waved a hairy hand, and puffed a path through the clouds, one big breath at a time.}
-{~"Thank you for stopping by. Come back soon! Or never! Whichever you like!" # voice:yeti|"I will sneeze you a tailwind. Mind the ice!" # voice:yeti}
-{~"A friend in the cold is a friend worth keeping." # voice:santa|"Ho ho! Good job, everybody. On we go." # voice:santa}
-{~The sleigh lifted off, the reindeer snorted, and the yeti's blue eyes followed them across the sky. He waved until they were a speck.|On sped the sleigh, with the snow behind it and the bells ringing in front of it. The yeti waved goodbye, with one fancy toe wiggling.} # sfx:sleigh-bells
+"Come back soon! Or never! Whichever you like! I will sneeze you a tailwind." # voice:yeti
+{~The sleigh lifted off, and the yeti waved until they were a speck, with one fancy toe wiggling.|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
 -> delivery

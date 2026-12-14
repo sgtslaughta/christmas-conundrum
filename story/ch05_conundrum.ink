@@ -6,6 +6,7 @@ VAR obstacle_stat = 1
 === conundrum ===
 # chapter:conundrum
 ~ temp k = RANDOM(1, 3)
+~ obstacle_stat = RANDOM(1, 3)
 {k == 1:
     ~ obstacle = "yeti"
     -> yeti
@@ -17,32 +18,27 @@ VAR obstacle_stat = 1
 ~ obstacle = "geese"
 -> geese
 
-// After a cheeky flop: same page as the oops text, only the three real tries remain.
-=== retry
-* [Try again, bravely]
-    -> who_step("bravery")
-* [Try again, with a big smile]
-    ~ nice += 1
-    -> who_step("cheer")
-* [Try again, with actual thinking]
-    -> who_step("cleverness")
+=== function stat_name()
+{obstacle_stat == 1:
+    ~ return "bravery"
+}
+{obstacle_stat == 2:
+    ~ return "cheer"
+}
+~ return "cleverness"
 
-=== who_step(stat)
-{stat == "bravery":
-    {~This job needed somebody brave, with knees that only wobbled a little.|Somebody had to step up and be brave. Bravery was the whole plan now.|It was time for courage, the big shiny kind. Who would step forward?}
+// No-choice tunnel: the setup line for this reading's stat, before the who-does-it choice.
+=== who_setup
+{obstacle_stat == 1:
+    {~This job needed somebody brave, with knees that only wobbled a little.|Bravery was the whole plan now. Who would step up?}
 }
-{stat == "cheer":
-    {~This job needed somebody with a huge smile and a bigger voice.|Cheer was the plan, and cheer needs a cheerful person. Who had the most sparkle?|Somebody had to be bright, bouncy, and loud. Who would be it?}
+{obstacle_stat == 2:
+    {~This job needed somebody with a huge smile and a bigger voice.|Cheer was the plan. Who had the most sparkle?}
 }
-{stat == "cleverness":
-    {~This job needed a brain, and a good one, preferably with a plan inside.|Cleverness was the plan. Somebody had to think, and think fast.|Somebody had to out-think the problem. Who had the best thinking cap?}
-} # img:{obstacle}-who
-* [{hero_name}]
-    -> attempt("hero", stat)
-* [{sidekick_name}]
-    -> attempt("sidekick", stat)
-* [{grownup_name}]
-    -> attempt("grownup", stat)
+{obstacle_stat == 3:
+    {~This job needed a brain, and a good one, preferably with a plan inside.|Cleverness was the plan. Who had the best thinking cap?}
+}
+->->
 
 === attempt(role, stat)
 {age_of(role) == "pet":

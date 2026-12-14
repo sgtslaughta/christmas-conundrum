@@ -9,6 +9,7 @@ import EndSpread from './components/EndSpread'
 import PrintView from './components/PrintView'
 import Snow from './components/Snow'
 import { decodeSetup, encodeSetup, isValidSetup } from './cast/hash'
+import { normalizeSetup } from './cast/pools'
 import { createNarrator } from './audio/narrator'
 import { loadJSON } from './hooks/useLocalStorage'
 import { useMedia } from './hooks/useMedia'
@@ -28,7 +29,10 @@ function saved(): Setup | null {
 
 const newSeed = () => (crypto.getRandomValues(new Uint32Array(1))[0] & 0x7fffffff) || 1
 
-const fromHash = (): Setup | null => decodeSetup(location.hash.slice(1))
+const fromHash = (): Setup | null => {
+  const s = decodeSetup(location.hash.slice(1))
+  return s && normalizeSetup(s)
+}
 
 export default function App() {
   const story = useStory()
@@ -75,7 +79,7 @@ export default function App() {
       <CastForm
         initial={setup ?? saved()}
         onSubmit={(s) => {
-          location.hash = encodeSetup(s)
+          history.replaceState(null, '', '#' + encodeSetup(s))
           setSetup(s)
           story.start(s)
           setScreen('book')
@@ -91,7 +95,7 @@ export default function App() {
           snap={snap}
           onAgain={() => {
             const s = { ...setup, seed: newSeed() }
-            location.hash = encodeSetup(s)
+            history.replaceState(null, '', '#' + encodeSetup(s))
             setSetup(s)
             story.start(s)
             setScreen('book')

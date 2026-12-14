@@ -39,8 +39,8 @@ export function useStory() {
   const choose = useCallback(
     (pageId: number, index: number) => {
       eng.current?.choose(pageId, index)
-      sync()
-      setCurrent(pageId + 1)
+      const lastIndex = sync()
+      setCurrent(Math.min(pageId + 1, lastIndex))
     },
     [sync],
   )

@@ -1,12 +1,22 @@
 const KEY = 'cc.muted'
 const MAX_MS = 4000
 
-export const isMuted = (): boolean => typeof localStorage !== 'undefined' && localStorage.getItem(KEY) === '1'
+export function isMuted(): boolean {
+  try {
+    return typeof localStorage !== 'undefined' && localStorage.getItem(KEY) === '1'
+  } catch {
+    return false
+  }
+}
 
 export function setMuted(b: boolean): void {
-  if (typeof localStorage === 'undefined') return
-  if (b) localStorage.setItem(KEY, '1')
-  else localStorage.removeItem(KEY)
+  try {
+    if (typeof localStorage === 'undefined') return
+    if (b) localStorage.setItem(KEY, '1')
+    else localStorage.removeItem(KEY)
+  } catch {
+    /* storage blocked */
+  }
 }
 
 const active = new Set<() => void>()

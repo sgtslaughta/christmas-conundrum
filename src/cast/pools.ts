@@ -20,7 +20,7 @@ export const ADLIB_POOLS: Record<AdlibKey, string[]> = {
 export const AGES: AgeBracket[] = ['little-kid', 'big-kid', 'teen', 'adult', 'grandparent']
 export const PRONOUNS: Pronoun[] = ['he', 'she', 'they']
 export const PETS: PetType[] = ['dog', 'cat', 'hamster', 'goat', 'parrot', 'guinea-pig']
-const MAX_ITEM = items.length
+export const MAX_ITEM = items.length
 
 export const randomFrom = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)]
 

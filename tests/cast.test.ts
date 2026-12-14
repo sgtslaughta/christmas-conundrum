@@ -47,6 +47,9 @@ test('decode rejects malformed shapes', () => {
   expect(bad((c) => (c.cast.grownup.age = 'ancient'))).toBeNull()
   expect(bad((c) => (c.adlibs.food = 5))).toBeNull()
   expect(bad((c) => (c.cast.sidekick.petType = 'dragon'))).toBeNull()
+  expect(bad((c) => (c.cast.hero.startItem = 1.5))).toBeNull()
+  expect(bad((c) => (c.cast.hero.startItem = 999))).toBeNull()
+  expect(bad((c) => (c.seed = 0.5))).toBeNull()
   expect(bad(() => {})).toEqual(s)
 })
 
@@ -88,4 +91,11 @@ test('inkVars keys are all declared in vars.ink', () => {
   const keys = Object.keys(inkVars(randomSetup(), []))
   for (const k of keys) expect(ink).toMatch(new RegExp(`^VAR ${k} =`, 'm'))
   expect(keys).toHaveLength(ink.match(/^VAR /gm)!.length - 1) // all but ink-owned `nice`
+})
+
+test('normalizeSetup fills empty adlib from decoded hash', () => {
+  const s = randomSetup()
+  s.adlibs.food = '  '
+  const d = decodeSetup(encodeSetup(s))!
+  expect(normalizeSetup(d).adlibs.food.trim()).not.toBe('')
 })

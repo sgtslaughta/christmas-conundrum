@@ -16,7 +16,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc -b --noEmit",
-    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+    "check": "npm run ink && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@fontsource/cinzel-decorative": "^5.3.1",

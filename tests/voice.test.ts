@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { createNarrator } from '../src/audio/narrator'
-import { planPage } from '../src/audio/plan'
+import { chunkText, planPage } from '../src/audio/plan'
 import { pickVoice, VOICE_STYLE } from '../src/audio/voice'
 import type { StoryPage } from '../src/types'
 
@@ -59,4 +59,16 @@ test('planPage 0/1 choices and blank text', () => {
 test('onVoicesChanged no-op in node', () => {
   const off = createNarrator().onVoicesChanged(() => {})
   expect(() => off()).not.toThrow()
+})
+
+test('chunkText splits long text at sentence ends', () => {
+  expect(chunkText('Short one.')).toEqual(['Short one.'])
+  const long = Array.from({ length: 12 }, (_, i) => `This is sentence number ${i}!`).join(' ')
+  const chunks = chunkText(long)
+  expect(chunks.length).toBeGreaterThan(1)
+  expect(chunks.every((c) => c.length <= 200 && /[.!?]$/.test(c))).toBe(true)
+  expect(chunks.join(' ')).toBe(long)
+  const steps = planPage(page({ segments: [{ text: long, voice: 'santa', sfx: ['bell'], act: false }] }))
+  expect(steps.filter((s) => s.kind === 'speak').length).toBe(chunks.length)
+  expect(steps.at(-1)).toEqual({ kind: 'sfx', cue: 'bell' })
 })

@@ -16,7 +16,13 @@ const btn = 'rounded-md border-2 border-gilt bg-parchment/90 px-3 py-1 text-lg f
 export default function Controls({ narrator, mode, onReadPage, onReadAll, onStop, onNewCast }: Props) {
   const [muted, setM] = useState(isMuted)
   const [voices, setVoices] = useState(() => narrator.voices())
-  const [voice, setVoice] = useState(() => localStorage.getItem('cc.voice') ?? '')
+  const [voice, setVoice] = useState(() => {
+    try {
+      return localStorage.getItem('cc.voice') ?? ''
+    } catch {
+      return ''
+    }
+  })
   useEffect(() => narrator.onVoicesChanged(() => setVoices(narrator.voices())), [narrator])
   return (
     <div className="flex flex-wrap items-center justify-center gap-2 p-2" role="toolbar" aria-label="Story controls">

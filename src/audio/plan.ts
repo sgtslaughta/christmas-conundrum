@@ -6,11 +6,28 @@ export type Step =
   | { kind: 'sfx'; cue: string }
   | { kind: 'pause'; ms: number }
 
+const MAX_CHUNK = 200
+
+/** Split at sentence ends into chunks <= ~MAX_CHUNK chars (long utterances stall some browser voices). */
+export function chunkText(text: string): string[] {
+  const out: string[] = []
+  let cur = ''
+  for (const sent of text.match(/[^.!?…]+(?:[.!?…]+["'”’)]*|$)\s*/g) ?? [text]) {
+    if (cur && cur.length + sent.length > MAX_CHUNK) {
+      out.push(cur.trim())
+      cur = ''
+    }
+    cur += sent
+  }
+  if (cur.trim()) out.push(cur.trim())
+  return out
+}
+
 export function planPage(page: StoryPage): Step[] {
   const steps: Step[] = []
   for (const s of page.segments) {
     const voice = s.voice && s.voice in VOICE_STYLE ? s.voice : 'narrator'
-    if (s.text.trim()) steps.push({ kind: 'speak', text: s.text, voice })
+    if (s.text.trim()) for (const text of chunkText(s.text)) steps.push({ kind: 'speak', text, voice })
     for (const cue of s.sfx) steps.push({ kind: 'sfx', cue })
     if (s.act) steps.push({ kind: 'pause', ms: 3000 })
   }

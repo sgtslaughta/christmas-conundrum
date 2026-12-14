@@ -1,5 +1,5 @@
 import type { Setup } from '../types'
-import { ADLIB_POOLS, AGES, PETS, PRONOUNS } from './pools'
+import { ADLIB_POOLS, AGES, MAX_ITEM, PETS, PRONOUNS } from './pools'
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null
 
@@ -7,13 +7,13 @@ const str = (x: unknown) => typeof x === 'string'
 const oneOf = (list: readonly string[], x: unknown) => typeof x === 'string' && list.includes(x)
 
 function validPerson(p: unknown): p is Record<string, unknown> {
-  return isObj(p) && str(p.name) && oneOf(AGES, p.age) && oneOf(PRONOUNS, p.pronoun) && typeof p.startItem === 'number'
+  return isObj(p) && str(p.name) && oneOf(AGES, p.age) && oneOf(PRONOUNS, p.pronoun) && Number.isInteger(p.startItem) && (p.startItem as number) >= 0 && (p.startItem as number) <= MAX_ITEM
 }
 
 export function isValidSetup(s: unknown): s is Setup {
   if (!isObj(s)) return false
   const { cast, adlibs, dedication } = s
-  if (typeof s.seed !== 'number' || !isObj(cast) || !isObj(adlibs) || !isObj(dedication)) return false
+  if (!Number.isInteger(s.seed) || !isObj(cast) || !isObj(adlibs) || !isObj(dedication)) return false
   const { hero, sidekick, grownup } = cast
   return (
     validPerson(hero) && validPerson(sidekick) && validPerson(grownup) &&

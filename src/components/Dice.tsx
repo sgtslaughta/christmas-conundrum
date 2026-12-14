@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useReducer, useState } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import type { Roll } from '../types'
+import { dicePhase } from './dicePhase'
 
 const STAT = { bravery: '🛡️', cheer: '✨', cleverness: '🧠' } as const
 
@@ -10,25 +11,29 @@ export const resetDice = () => played.clear()
 /** Tumbles ~800 ms once `active` first becomes true, ending on the rolled value. */
 export default function Dice({ roll, active }: { roll: Roll; active: boolean }) {
   const reduced = useReducedMotion()
-  const [phase, setPhase] = useState<'idle' | 'rolling' | 'done'>(() => (played.has(roll.id) ? 'done' : 'idle'))
+  const [phase, dispatch] = useReducer(dicePhase, undefined, () => (played.has(roll.id) ? 'done' : 'idle'))
   const [face, setFace] = useState(roll.value)
 
+  // Start once when first active.
   useEffect(() => {
     if (!active || phase !== 'idle') return
     played.add(roll.id)
-    if (reduced) return setPhase('done')
-    setPhase('rolling')
+    dispatch(reduced ? 'skip' : 'start')
+  }, [active, phase, reduced, roll.id])
+
+  // Timers live only while rolling; phase changing to 'done' is the sole cleanup trigger.
+  useEffect(() => {
+    if (phase !== 'rolling') return
     const tick = setInterval(() => setFace(1 + Math.floor(Math.random() * 6)), 90)
     const end = setTimeout(() => {
-      clearInterval(tick)
       setFace(roll.value)
-      setPhase('done')
+      dispatch('finish')
     }, 800)
     return () => {
       clearInterval(tick)
       clearTimeout(end)
     }
-  }, [active, phase, reduced, roll.value, roll.id])
+  }, [phase, roll.value])
 
   return (
     <div className="my-3 flex items-center gap-3">

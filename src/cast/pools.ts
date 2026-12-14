@@ -16,9 +16,9 @@ export const ADLIB_POOLS: Record<AdlibKey, string[]> = {
   dance: ['the chicken dance', 'the moonwalk', 'the robot', 'the worm', 'the macarena', 'the jig', 'the twist', 'the floss', 'the waltz', 'the sprinkler', 'the cha-cha', 'the hokey pokey'],
 }
 
-const AGES: AgeBracket[] = ['little-kid', 'big-kid', 'teen', 'adult', 'grandparent']
-const PRONOUNS: Pronoun[] = ['he', 'she', 'they']
-const PETS: PetType[] = ['dog', 'cat', 'hamster', 'goat', 'parrot', 'guinea-pig']
+export const AGES: AgeBracket[] = ['little-kid', 'big-kid', 'teen', 'adult', 'grandparent']
+export const PRONOUNS: Pronoun[] = ['he', 'she', 'they']
+export const PETS: PetType[] = ['dog', 'cat', 'hamster', 'goat', 'parrot', 'guinea-pig']
 const MAX_ITEM = 12 // ponytail: item count lives in items.json (Task 5); random start picks 1..MAX_ITEM
 
 export const randomFrom = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)]

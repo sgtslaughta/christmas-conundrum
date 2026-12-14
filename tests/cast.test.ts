@@ -34,6 +34,22 @@ test('decode rejects bad input', () => {
   expect(decodeSetup(v2)).toBeNull()
 })
 
+test('decode rejects malformed shapes', () => {
+  const enc = (o: unknown) => btoa(JSON.stringify(o)).replace(/=+$/, '')
+  const s = randomSetup()
+  const bad = (f: (x: any) => void) => {
+    const c = structuredClone(s)
+    f(c)
+    return decodeSetup(enc({ v: 1, ...c }))
+  }
+  expect(bad((c) => (c.cast.hero = {}))).toBeNull()
+  expect(bad((c) => (c.cast.hero.pronoun = 'xe'))).toBeNull()
+  expect(bad((c) => (c.cast.grownup.age = 'ancient'))).toBeNull()
+  expect(bad((c) => (c.adlibs.food = 5))).toBeNull()
+  expect(bad((c) => (c.cast.sidekick.petType = 'dragon'))).toBeNull()
+  expect(bad(() => {})).toEqual(s)
+})
+
 test('normalizeSetup', () => {
   const s = randomSetup()
   s.cast.hero.name = '  ' + 'x'.repeat(40)

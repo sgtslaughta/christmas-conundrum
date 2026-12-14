@@ -1,6 +1,26 @@
 import type { Setup } from '../types'
+import { ADLIB_POOLS, AGES, PETS, PRONOUNS } from './pools'
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null
+
+const str = (x: unknown) => typeof x === 'string'
+const oneOf = (list: readonly string[], x: unknown) => typeof x === 'string' && list.includes(x)
+
+function validPerson(p: unknown): p is Record<string, unknown> {
+  return isObj(p) && str(p.name) && oneOf(AGES, p.age) && oneOf(PRONOUNS, p.pronoun) && typeof p.startItem === 'number'
+}
+
+function validSetup(s: Record<string, unknown>): boolean {
+  const { cast, adlibs, dedication } = s
+  if (typeof s.seed !== 'number' || !isObj(cast) || !isObj(adlibs) || !isObj(dedication)) return false
+  const { hero, sidekick, grownup } = cast
+  return (
+    validPerson(hero) && validPerson(sidekick) && validPerson(grownup) &&
+    oneOf(['person', 'pet'], sidekick.kind) && oneOf(PETS, sidekick.petType) && str(grownup.label) &&
+    Object.keys(ADLIB_POOLS).every((k) => str(adlibs[k])) &&
+    str(dedication.owner) && str(dedication.teller)
+  )
+}
 
 export function encodeSetup(s: Setup): string {
   const bytes = new TextEncoder().encode(JSON.stringify({ v: 1, ...s }))
@@ -12,8 +32,7 @@ export function decodeSetup(h: string): Setup | null {
     const b = h.replace(/-/g, '+').replace(/_/g, '/')
     const bin = atob(b + '='.repeat((4 - (b.length % 4)) % 4))
     const { v, ...s } = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))))
-    if (v !== 1 || !isObj(s.cast) || !isObj(s.adlibs) || !isObj(s.dedication) || typeof s.seed !== 'number') return null
-    if (!isObj(s.cast.hero) || !isObj(s.cast.sidekick) || !isObj(s.cast.grownup)) return null
+    if (v !== 1 || !validSetup(s)) return null
     return s as unknown as Setup
   } catch {
     return null

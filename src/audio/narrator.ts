@@ -30,7 +30,13 @@ export function createNarrator(): Narrator {
   // Resolved lazily at speak time (voices load async; getVoices() is re-read each call, so voiceschanged needs no cache).
   const current = () => {
     const list = english()
-    const name = pickVoice(list, store()?.getItem(KEY) ?? undefined)
+    let saved: string | undefined
+    try {
+      saved = store()?.getItem(KEY) ?? undefined
+    } catch {
+      /* storage blocked (private mode): fall back to default voice */
+    }
+    const name = pickVoice(list, saved)
     return list.find((v) => v.name === name)
   }
 
@@ -74,7 +80,13 @@ export function createNarrator(): Narrator {
     supported,
     speakPage,
     stop,
-    setVoice: (name) => store()?.setItem(KEY, name),
+    setVoice: (name) => {
+      try {
+        store()?.setItem(KEY, name)
+      } catch {
+        /* storage blocked: voice just won't persist */
+      }
+    },
     voices: () => english().map((v) => v.name),
     onVoicesChanged: (cb) => {
       synth?.addEventListener('voiceschanged', cb)

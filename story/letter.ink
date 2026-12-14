@@ -25,7 +25,7 @@ The letter said:
         }
     }
 }
-{delivered_by != "sock" && (satchel ? Items.sock) && nice >= 4:
+{delivered_by != "sock" && (satchel ? Items.sock) && nice >= 3:
     I am still thinking about that golden sock in your satchel. Keep it warm. # voice:santa
 }
 {obstacle == "yeti":
@@ -54,10 +54,10 @@ The letter said:
 - else:
     I hear you plan to tell everyone at breakfast. Good luck with that. # voice:santa
 }
-{nice <= -2:
+{nice <= -1:
     You are gloriously naughty, and I would not change you for the world. # voice:santa
 }
-{nice > -2 && nice <= 1:
+{nice > -1 && nice <= 1:
     You are nice-ish, with a cookie-shaped exception, and I like it that way. # voice:santa
 }
 {nice > 1 && nice <= 3:

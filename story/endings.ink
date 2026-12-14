@@ -16,7 +16,7 @@ VAR pool = ()
 
 // Selector: golden-sock overrides; otherwise a seeded uniform pick among eligible endings (honorary-elf joins when fewer than 2 others are eligible).
 === endings ===
-{(satchel ? Items.sock || delivered_by == "sock") && nice >= 4:
+{(satchel ? Items.sock || delivered_by == "sock") && nice >= 3:
     -> golden_sock
 }
 ~ pool = ()
@@ -38,7 +38,7 @@ VAR pool = ()
 {(has_grandparent() || max_cleverness() >= 5) && RANDOM(1, 2) == 1:
     ~ pool += EndPool.e_retire
 }
-{nice <= 1:
+{nice <= 0:
     ~ pool += EndPool.e_smell
 }
 {LIST_COUNT(pool) < 2:
@@ -150,11 +150,11 @@ The sleigh landed softly in the snow.
 
 === verdict
 {~Last of all, Santa climbed down from the sleigh with his great big book, and everything went quiet.|Before Santa left, he flipped to a special page in his Big Book and looked at the crew over his glasses.|Then came the part everyone had been dreading, or hoping for: Santa opened the Big Book and ran his finger down the list.} # page # img:santa-verdict
-{nice <= -2:
+{nice <= -1:
     {~"I see here that you have been... gloriously naughty." # voice:santa|"Well, well. Gloriously naughty. I have not seen a page like this since 1873." # voice:santa|"Gloriously, spectacularly, loudly naughty. I'm almost impressed." # voice:santa}
     {~"But you saved Christmas, so there is no coal for you. Just a very stern look and a very large cookie." # voice:santa|"No coal this year. Coal would only get your sooty fingerprints all over it." # voice:santa|"You are a menace and a hero, and that is the best kind of person." # voice:santa}
 }
-{nice > -2 && nice <= 1:
+{nice > -1 && nice <= 1:
     {~"Let's see... nice-ish, with a cookie-shaped exception." # voice:santa|"Nice-ish! With one small cookie-shaped footnote I'll never tell." # voice:santa|"Mostly nice, a little bit naughty, and exactly the right amount of interesting." # voice:santa}
     {~"The matter is closed. You may keep the stockings." # voice:santa|"I'd say you are on the Nice List, in pencil." # voice:santa|"That small thing is forgiven. Probably." # voice:santa}
 }

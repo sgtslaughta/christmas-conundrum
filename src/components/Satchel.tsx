@@ -33,7 +33,7 @@ export default function Satchel({ snap, setup }: { snap: Snapshot; setup: Setup 
           <h2 id="satchel-title" className="font-display text-2xl font-bold text-berry">Satchel</h2>
           <button type="button" className="text-2xl" aria-label="Close satchel" onClick={() => dlg.current?.close()}>✕</button>
         </div>
-        <ul className="my-3 grid gap-2 sm:grid-cols-3">
+        <ul className="my-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {snap.satchel.length === 0 && <li className="italic">Nothing yet.</li>}
           {snap.satchel.map((id) => {
             const it = ITEMS.get(id)

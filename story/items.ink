@@ -75,7 +75,7 @@ VAR satchel = ()
 { satchel ? item:
     ->->
 }
-{ LIST_COUNT(satchel) < 3:
+{ LIST_COUNT(satchel) < 4:
     ~ satchel += item
     -> got(item)
 }

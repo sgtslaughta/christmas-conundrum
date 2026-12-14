@@ -4,7 +4,7 @@
 // Rares (r1..rN, N = RARES) fire with p = 1/RARE_ODDS per call, always age-free.
 CONST COMMONS = 37
 CONST RARES = 3
-CONST RARE_ODDS = 40
+CONST RARE_ODDS = 20
 
 === function gag_ok(k, age)
 {k >= 15 && k <= 18:

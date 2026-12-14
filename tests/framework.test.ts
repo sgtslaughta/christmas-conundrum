@@ -74,26 +74,26 @@ describe('story framework', () => {
     expect(roll!.value).toBeLessThanOrEqual(6)
   })
 
-  it('take adds to satchel, sets found, and offers swap on the 4th', () => {
+  it('take adds to satchel, sets found, and offers swap on the 5th', () => {
     const e = make(2)
     const pages = e.pages()
-    expect(pages.some((pg) => pg.found === 'sock')).toBe(true)
+    expect(pages.some((pg) => pg.found === 'snow_globe')).toBe(true)
     const swap = pages[pages.length - 1]
-    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'kazoo', 'sock'])
+    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'kazoo', 'snow_globe', 'sock'])
     expect(swap.choices.map((c) => c.text)).toEqual(
       expect.arrayContaining(['Drop The Mighty Kazoo', 'Leave it']),
     )
-    expect(swap.choices).toHaveLength(4)
+    expect(swap.choices).toHaveLength(5)
     const drop = swap.choices.find((c) => c.text.startsWith('Drop The Mighty'))!
     e.choose(swap.id, drop.index)
-    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'snow_globe', 'sock'])
+    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'half_cookie', 'snow_globe', 'sock'])
   })
 
   it('leaving it keeps the satchel unchanged', () => {
     const e = make(2)
     const swap = e.pages()[e.pages().length - 1]
     e.choose(swap.id, swap.choices.find((c) => c.text === 'Leave it')!.index)
-    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'kazoo', 'sock'])
+    expect(e.snapshot().satchel.sort()).toEqual(['carrot', 'kazoo', 'snow_globe', 'sock'])
   })
 
   it('same seed gives the same gag text; gag plays to the end', () => {
@@ -135,11 +135,11 @@ describe('story framework', () => {
     expect(texts.size).toBeGreaterThan(5)
   })
 
-  it('rare gags appear ~1/40 (1%-5% over 2000 seeds)', () => {
+  it('rare gags appear ~1/20 (2.5%-7.5% over 2000 seeds)', () => {
     let rare = 0
     for (let sd = 1; sd <= 2000; sd++) if (gagPages(sd, 'adult').heroRare) rare++
-    expect(rare / 2000).toBeGreaterThan(0.01)
-    expect(rare / 2000).toBeLessThan(0.05)
+    expect(rare / 2000).toBeGreaterThan(0.025)
+    expect(rare / 2000).toBeLessThan(0.075)
   }, 60000)
 
   it('main.ink adds starting items, skipping 0', () => {

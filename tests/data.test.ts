@@ -27,7 +27,7 @@ describe('asset data', () => {
   })
   it('has >=30 core images once the full set exists', () => {
     // Binding only once scene images land (Task 9); until then only ~23 images exist.
-    if (images.length >= 60) expect(images.filter((i) => i.core).length).toBeGreaterThanOrEqual(30)
+    if (images.length >= 50) expect(images.filter((i) => i.core).length).toBeGreaterThanOrEqual(30)
   })
   it('ending ids are unique', () => {
     const ids = (endings as { id: string }[]).map((e) => e.id)

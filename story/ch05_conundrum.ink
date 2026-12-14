@@ -1,6 +1,7 @@
 VAR obstacle = ""
 VAR solved_by = ""
 VAR conundrum_passed = false
+VAR obstacle_stat = 1
 
 === conundrum ===
 # chapter:conundrum

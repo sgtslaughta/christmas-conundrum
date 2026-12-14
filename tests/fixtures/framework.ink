@@ -12,6 +12,7 @@ Check done. # page
 -> take(Items.kazoo) ->
 -> take(Items.sock) ->
 -> take(Items.snow_globe) ->
+-> take(Items.half_cookie) ->
 Taken. # page
 -> gag("hero") ->
 -> END

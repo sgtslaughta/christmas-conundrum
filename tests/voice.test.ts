@@ -1,0 +1,51 @@
+import { expect, test } from 'vitest'
+import { createNarrator } from '../src/audio/narrator'
+import { planPage } from '../src/audio/plan'
+import { pickVoice, VOICE_STYLE } from '../src/audio/voice'
+import type { StoryPage } from '../src/types'
+
+const gb = (name: string) => ({ name, lang: 'en-GB' })
+const page = (p: Partial<StoryPage>): StoryPage => ({ id: 1, rare: false, segments: [], choices: [], ...p })
+
+test('pickVoice', () => {
+  expect(pickVoice([], undefined)).toBeNull()
+  expect(pickVoice([gb('Daniel'), gb('Google UK English Female')])).toBe('Google UK English Female')
+  expect(pickVoice([gb('Daniel'), gb('Google UK English Female')], 'Daniel')).toBe('Daniel')
+  expect(pickVoice([{ name: 'Alex', lang: 'en-US' }, gb('Daniel')])).toBe('Daniel')
+  expect(pickVoice([{ name: 'Alex', lang: 'en-US' }])).toBe('Alex')
+})
+
+test('createNarrator unsupported in node', () => {
+  const n = createNarrator()
+  expect(n.supported).toBe(false)
+  expect(n.voices()).toEqual([])
+  n.stop()
+  let done = false
+  n.speakPage(page({}), () => (done = true))
+  expect(done).toBe(true)
+})
+
+test('planPage order, sfx after line, act pause', () => {
+  const steps = planPage(page({
+    segments: [
+      { text: 'Hi', sfx: ['bell'], act: false },
+      { text: 'Ho', voice: 'santa', sfx: [], act: true },
+      { text: 'Yo', voice: 'nobody', sfx: [], act: false },
+    ],
+  }))
+  expect(steps).toEqual([
+    { kind: 'speak', text: 'Hi', voice: 'narrator' },
+    { kind: 'sfx', cue: 'bell' },
+    { kind: 'speak', text: 'Ho', voice: 'santa' },
+    { kind: 'pause', ms: 3000 },
+    { kind: 'speak', text: 'Yo', voice: 'narrator' },
+  ])
+  expect(VOICE_STYLE.santa).toEqual({ pitch: 0.6, rate: 0.8 })
+})
+
+test('planPage choices phrasing', () => {
+  const c = (...t: string[]) => t.map((text, index) => ({ index, text }))
+  const last = (p: StoryPage) => planPage(p).at(-1)
+  expect(last(page({ choices: c('A', 'B') }))).toEqual({ kind: 'speak', text: 'Will you: A, or B?', voice: 'narrator' })
+  expect(last(page({ choices: c('A', 'B', 'C') }))).toEqual({ kind: 'speak', text: 'Will you: A, B, or C?', voice: 'narrator' })
+})

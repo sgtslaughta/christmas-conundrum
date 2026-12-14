@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "ink": "node scripts/compile-ink.mjs",
+    "prompts": "node scripts/gen-prompts.mjs",
+    "missing": "node scripts/missing-assets.mjs",
     "predev": "npm run ink",
     "prebuild": "npm run ink",
     "pretest": "npm run ink",

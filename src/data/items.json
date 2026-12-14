@@ -1,0 +1,236 @@
+[
+  {
+    "id": "fruitcake",
+    "value": 1,
+    "name": "Grandpa's Emergency Fruitcake",
+    "desc": "Older than the chimney and twice as dense. Can be thrown, eaten, or used as a doorstop.",
+    "emoji": "🍰",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "kazoo",
+    "value": 2,
+    "name": "The Mighty Kazoo",
+    "desc": "One toot makes grown-ups jump and reindeer dance.",
+    "emoji": "🎺",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "sock",
+    "value": 3,
+    "name": "One Extremely Fancy Sock",
+    "desc": "Its partner was lost long ago. It is very proud anyway.",
+    "emoji": "🧦"
+  },
+  {
+    "id": "hoof_polish",
+    "value": 4,
+    "name": "Glittering Hoof Polish",
+    "desc": "Makes any hoof sparkle like a disco ball.",
+    "emoji": "💅",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "duct_tape",
+    "value": 5,
+    "name": "Roll of Questionable Duct Tape",
+    "desc": "Fixes sleighs, snowmen, and most arguments.",
+    "emoji": "🩹",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "jingle_bell",
+    "value": 6,
+    "name": "One Suspiciously Loud Jingle Bell",
+    "desc": "Jingles even when nobody is touching it.",
+    "emoji": "🔔",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "reading_glasses",
+    "value": 7,
+    "name": "Grandma's Reading Glasses",
+    "desc": "Makes tiny print huge and everyone look slightly wise.",
+    "emoji": "👓",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "magic_key",
+    "value": 8,
+    "name": "The Skeleton-ish Magic Key",
+    "desc": "Opens every door except the one you actually want.",
+    "emoji": "🗝️",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "candy_cane_hook",
+    "value": 9,
+    "name": "Candy-Cane Grappling Hook",
+    "desc": "Great for climbing, and a tasty snack afterward.",
+    "emoji": "🍭",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "snow_globe",
+    "value": 10,
+    "name": "Snow Globe of Tiny Weather",
+    "desc": "The little snowstorm inside seems to have opinions.",
+    "emoji": "🔮",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "rubber_chicken",
+    "value": 11,
+    "name": "Rubber Chicken of Destiny",
+    "desc": "Squeaks at exactly the wrong moment, which is the right one.",
+    "emoji": "🐔",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "cocoa_thermos",
+    "value": 12,
+    "name": "Bottomless Cocoa Thermos",
+    "desc": "Always warm, never empty, slightly too many marshmallows.",
+    "emoji": "☕",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "upside_down_map",
+    "value": 13,
+    "name": "Upside-Down Map of the North Pole",
+    "desc": "Perfectly accurate, if you hold it the wrong way up.",
+    "emoji": "🗺️",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "light_tangle",
+    "value": 14,
+    "name": "Tangle of Twinkly Lights",
+    "desc": "Impossible to untangle, wonderful to wave around.",
+    "emoji": "💡",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "pinecone_of_wisdom",
+    "value": 15,
+    "name": "Pinecone of Wisdom",
+    "desc": "Says nothing, yet somehow you feel smarter holding it.",
+    "emoji": "🌰",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "carrot",
+    "value": 16,
+    "name": "The Last Emergency Carrot",
+    "desc": "Reindeer will do almost anything for it.",
+    "emoji": "🥕",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "ugly_sweater",
+    "value": 17,
+    "name": "Gloriously Ugly Sweater",
+    "desc": "So bold it scares off grumpy trolls.",
+    "emoji": "🧶",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "whoopee_cushion",
+    "value": 18,
+    "name": "Whoopee Cushion Deluxe",
+    "desc": "Makes a noise nobody will admit to.",
+    "emoji": "💨",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "tiny_umbrella",
+    "value": 19,
+    "name": "Tiny Cocktail Umbrella",
+    "desc": "Shelters exactly one mouse from exactly one snowflake.",
+    "emoji": "☂️",
+    "bonus": {
+      "stat": "cleverness",
+      "amount": 1
+    }
+  },
+  {
+    "id": "half_cookie",
+    "value": 20,
+    "name": "Half a Cookie (Evidence)",
+    "desc": "Somebody took a bite. The investigation is ongoing.",
+    "emoji": "🍪",
+    "bonus": {
+      "stat": "bravery",
+      "amount": 1
+    }
+  },
+  {
+    "id": "elf_hat",
+    "value": 21,
+    "name": "Borrowed Elf Hat",
+    "desc": "Jingles when you walk and makes strangers trust you.",
+    "emoji": "🧝",
+    "bonus": {
+      "stat": "cheer",
+      "amount": 1
+    }
+  },
+  {
+    "id": "mystery_box",
+    "value": 22,
+    "name": "Suspiciously Rattling Mystery Box",
+    "desc": "Nobody knows what is inside, including the box.",
+    "emoji": "🎁"
+  }
+]

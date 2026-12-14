@@ -1,3 +1,4 @@
+import items from '../data/items.json'
 import type { AdlibKey, AgeBracket, Pronoun, PetType, Setup } from '../types'
 
 export const NAME_POOL = ['Pip', 'Juniper', 'Bramble', 'Wren', 'Tansy', 'Fig', 'Clementine', 'Rowan', 'Marzipan', 'Olive', 'Biscuit', 'Hazel', 'Nutmeg', 'Poppy']
@@ -19,7 +20,7 @@ export const ADLIB_POOLS: Record<AdlibKey, string[]> = {
 export const AGES: AgeBracket[] = ['little-kid', 'big-kid', 'teen', 'adult', 'grandparent']
 export const PRONOUNS: Pronoun[] = ['he', 'she', 'they']
 export const PETS: PetType[] = ['dog', 'cat', 'hamster', 'goat', 'parrot', 'guinea-pig']
-const MAX_ITEM = 12 // ponytail: item count lives in items.json (Task 5); random start picks 1..MAX_ITEM
+const MAX_ITEM = items.length
 
 export const randomFrom = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)]
 

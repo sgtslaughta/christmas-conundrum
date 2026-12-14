@@ -1,0 +1,163 @@
+[
+  {
+    "id": "cover",
+    "kind": "scene",
+    "core": true,
+    "prompt": "the family, generic storybook figures seen from behind and bundled in puffy winter coats, standing in a snowy front yard at night, looking up as a sleigh crash-lands on their roof in a burst of golden sparkles, reindeer tumbling through the air, a red Santa hat flying off, cozy lit windows, starry sky",
+    "alt": "A family in winter coats watches a sleigh crash onto their snowy roof in a burst of golden sparkles."
+  },
+  {
+    "id": "item-fruitcake",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a dense, dark, brick-like fruitcake with candied cherries, tied with a faded ribbon, single object, centered, transparent background",
+    "alt": "Grandpa's Emergency Fruitcake: Older than the chimney and twice as dense. Can be thrown, eaten, or used as a doorstop."
+  },
+  {
+    "id": "item-kazoo",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a shiny brass-colored kazoo with a red ribbon, single object, centered, transparent background",
+    "alt": "The Mighty Kazoo: One toot makes grown-ups jump and reindeer dance."
+  },
+  {
+    "id": "item-sock",
+    "kind": "icon",
+    "core": true,
+    "prompt": "one extremely fancy striped sock with a gold tassel and a tiny bow, single object, centered, transparent background",
+    "alt": "One Extremely Fancy Sock: Its partner was lost long ago. It is very proud anyway."
+  },
+  {
+    "id": "item-hoof_polish",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a small glass bottle of glittering silver hoof polish with a tiny brush, single object, centered, transparent background",
+    "alt": "Glittering Hoof Polish: Makes any hoof sparkle like a disco ball."
+  },
+  {
+    "id": "item-duct_tape",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a rumpled roll of silver duct tape with a torn end, single object, centered, transparent background",
+    "alt": "Roll of Questionable Duct Tape: Fixes sleighs, snowmen, and most arguments."
+  },
+  {
+    "id": "item-jingle_bell",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a single large golden jingle bell with a red ribbon, single object, centered, transparent background",
+    "alt": "One Suspiciously Loud Jingle Bell: Jingles even when nobody is touching it."
+  },
+  {
+    "id": "item-reading_glasses",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a pair of round wire-rimmed reading glasses on a beaded chain, single object, centered, transparent background",
+    "alt": "Grandma's Reading Glasses: Makes tiny print huge and everyone look slightly wise."
+  },
+  {
+    "id": "item-magic_key",
+    "kind": "icon",
+    "core": true,
+    "prompt": "an ornate old brass skeleton key with a swirly bow and a faint golden glow, single object, centered, transparent background",
+    "alt": "The Skeleton-ish Magic Key: Opens every door except the one you actually want."
+  },
+  {
+    "id": "item-candy_cane_hook",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a giant red-and-white candy cane tied to a coil of rope, like a grappling hook, single object, centered, transparent background",
+    "alt": "Candy-Cane Grappling Hook: Great for climbing, and a tasty snack afterward."
+  },
+  {
+    "id": "item-snow_globe",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a round snow globe with a tiny cottage and a swirling little blizzard inside, single object, centered, transparent background",
+    "alt": "Snow Globe of Tiny Weather: The little snowstorm inside seems to have opinions."
+  },
+  {
+    "id": "item-rubber_chicken",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a floppy yellow rubber chicken with a silly expression and a tiny crown, single object, centered, transparent background",
+    "alt": "Rubber Chicken of Destiny: Squeaks at exactly the wrong moment, which is the right one."
+  },
+  {
+    "id": "item-cocoa_thermos",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a dented red thermos with steam and a marshmallow floating out of the top, single object, centered, transparent background",
+    "alt": "Bottomless Cocoa Thermos: Always warm, never empty, slightly too many marshmallows."
+  },
+  {
+    "id": "item-upside_down_map",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a rolled-open parchment map of the North Pole drawn upside down, with a gilded compass rose, single object, centered, transparent background",
+    "alt": "Upside-Down Map of the North Pole: Perfectly accurate, if you hold it the wrong way up."
+  },
+  {
+    "id": "item-light_tangle",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a hopelessly tangled ball of glowing multicolored string lights, single object, centered, transparent background",
+    "alt": "Tangle of Twinkly Lights: Impossible to untangle, wonderful to wave around."
+  },
+  {
+    "id": "item-pinecone_of_wisdom",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a wise-looking pinecone with a dusting of snow and a faint golden glow, single object, centered, transparent background",
+    "alt": "Pinecone of Wisdom: Says nothing, yet somehow you feel smarter holding it."
+  },
+  {
+    "id": "item-carrot",
+    "kind": "icon",
+    "core": true,
+    "prompt": "one large bright orange carrot with leafy green top and a tiny gold star tag, single object, centered, transparent background",
+    "alt": "The Last Emergency Carrot: Reindeer will do almost anything for it."
+  },
+  {
+    "id": "item-ugly_sweater",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a gloriously ugly knitted holiday sweater with a lumpy reindeer and pom-poms, single object, centered, transparent background",
+    "alt": "Gloriously Ugly Sweater: So bold it scares off grumpy trolls."
+  },
+  {
+    "id": "item-whoopee_cushion",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a fat whoopee cushion decorated with holly leaves, slightly deflated, single object, centered, transparent background",
+    "alt": "Whoopee Cushion Deluxe: Makes a noise nobody will admit to."
+  },
+  {
+    "id": "item-tiny_umbrella",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a tiny cocktail umbrella in red and green, held open, single object, centered, transparent background",
+    "alt": "Tiny Cocktail Umbrella: Shelters exactly one mouse from exactly one snowflake."
+  },
+  {
+    "id": "item-half_cookie",
+    "kind": "icon",
+    "core": true,
+    "prompt": "half a frosted sugar cookie with a bite taken out and a few crumbs, single object, centered, transparent background",
+    "alt": "Half a Cookie (Evidence): Somebody took a bite. The investigation is ongoing."
+  },
+  {
+    "id": "item-elf_hat",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a floppy green elf hat with a bell on the tip and a striped brim, single object, centered, transparent background",
+    "alt": "Borrowed Elf Hat: Jingles when you walk and makes strangers trust you."
+  },
+  {
+    "id": "item-mystery_box",
+    "kind": "icon",
+    "core": true,
+    "prompt": "a small gift box wrapped in mismatched paper and string, with a question mark tag, seeming to wobble, single object, centered, transparent background",
+    "alt": "Suspiciously Rattling Mystery Box: Nobody knows what is inside, including the box."
+  }
+]

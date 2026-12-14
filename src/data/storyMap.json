@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "crash",
+      "label": "The Crash",
+      "x": 5,
+      "y": 50
+    },
+    {
+      "id": "santa",
+      "label": "Santa Down",
+      "x": 17,
+      "y": 50
+    },
+    {
+      "id": "roundup",
+      "label": "Reindeer Roundup",
+      "x": 38,
+      "y": 20
+    },
+    {
+      "id": "garage",
+      "label": "The Garage",
+      "x": 38,
+      "y": 50
+    },
+    {
+      "id": "meltdown",
+      "label": "Meltdown",
+      "x": 38,
+      "y": 80
+    },
+    {
+      "id": "takeoff",
+      "label": "Takeoff",
+      "x": 58,
+      "y": 50
+    },
+    {
+      "id": "conundrum",
+      "label": "The Conundrum",
+      "x": 72,
+      "y": 50
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery",
+      "x": 85,
+      "y": 50
+    },
+    {
+      "id": "letter",
+      "label": "The Letter",
+      "x": 96,
+      "y": 50
+    }
+  ],
+  "edges": [
+    [
+      "crash",
+      "santa"
+    ],
+    [
+      "santa",
+      "roundup"
+    ],
+    [
+      "santa",
+      "garage"
+    ],
+    [
+      "santa",
+      "meltdown"
+    ],
+    [
+      "roundup",
+      "takeoff"
+    ],
+    [
+      "garage",
+      "takeoff"
+    ],
+    [
+      "meltdown",
+      "takeoff"
+    ],
+    [
+      "takeoff",
+      "conundrum"
+    ],
+    [
+      "conundrum",
+      "delivery"
+    ],
+    [
+      "delivery",
+      "letter"
+    ]
+  ]
+}

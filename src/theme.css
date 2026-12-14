@@ -1,0 +1,95 @@
+@theme {
+  --color-parchment: #f4e9d0;
+  --color-ink: #3b2a1a;
+  --color-holly: #2f5d3a;
+  --color-berry: #9b1d20;
+  --color-gilt: #c9a227;
+  --font-display: 'Cinzel Decorative', serif;
+  --font-body: 'IM Fell English', Georgia, serif;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background:
+    radial-gradient(ellipse at 50% 35%, rgb(255 190 90 / 0.22), transparent 60%),
+    radial-gradient(ellipse at center, #1f3d27 0%, #0f2016 100%);
+  background-attachment: fixed;
+}
+
+.parchment {
+  background:
+    radial-gradient(ellipse at 20% 10%, rgb(255 255 255 / 0.35), transparent 50%),
+    radial-gradient(ellipse at 90% 95%, rgb(120 70 20 / 0.28), transparent 55%),
+    repeating-linear-gradient(93deg, rgb(120 80 30 / 0.035) 0 2px, transparent 2px 7px),
+    var(--color-parchment);
+  box-shadow: inset 0 0 60px rgb(110 70 20 / 0.35), 0 10px 40px rgb(0 0 0 / 0.5);
+}
+
+.gilt-border {
+  border: 3px double var(--color-gilt);
+  outline: 1px solid var(--color-gilt);
+  outline-offset: 6px;
+}
+
+.dropcap::first-letter {
+  font-family: var(--font-display);
+  color: var(--color-berry);
+  float: left;
+  font-size: 3.4em;
+  line-height: 0.85;
+  padding: 0.05em 0.1em 0 0;
+}
+
+.btn-gilt {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-parchment);
+  background: linear-gradient(180deg, #b32a2d, var(--color-berry) 60%, #7a1417);
+  border: 2px solid var(--color-gilt);
+  border-radius: 999px;
+  padding: 0.7em 2.4em;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgb(201 162 39 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.btn-gilt:hover { transform: translateY(-1px); box-shadow: 0 0 26px rgb(201 162 39 / 0.75), inset 0 1px 0 rgb(255 255 255 / 0.25); }
+.btn-gilt:focus-visible { outline: 3px solid var(--color-gilt); outline-offset: 4px; }
+
+/* Twinkling fairy-light border */
+.lights {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  --d: 10px;
+  background:
+    radial-gradient(circle, var(--color-gilt) 0 3px, transparent 4px) 0 0 / 22px var(--d) repeat-x,
+    radial-gradient(circle, var(--color-berry) 0 3px, transparent 4px) 11px 100% / 22px var(--d) repeat-x,
+    radial-gradient(circle, #6fbf7f 0 3px, transparent 4px) 0 0 / var(--d) 22px repeat-y,
+    radial-gradient(circle, var(--color-gilt) 0 3px, transparent 4px) 100% 11px / var(--d) 22px repeat-y;
+  filter: drop-shadow(0 0 4px rgb(255 200 80 / 0.9));
+  animation: twinkle 2.4s ease-in-out infinite alternate;
+}
+@keyframes twinkle { from { opacity: 0.45; } to { opacity: 1; } }
+
+/* Snow */
+.flake {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.8;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translate3d(var(--drift, 30px), 105vh, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lights { animation: none; opacity: 0.8; }
+  .btn-gilt { transition: none; }
+}

@@ -29,9 +29,9 @@ const mk = (hero: Person, sidekick: Setup['cast']['sidekick'], grownup: Setup['c
 })
 const kid = (n: string, a: Person['age'], p: Person['pronoun'], i: number) => ({ ...person(n, a, p, i), kind: 'person' as const, petType: 'dog' as const })
 const CASTS: Record<string, Setup> = {
-  'all-kids': mk(person('Pip', 'little-kid', 'she', 1), kid('Fig', 'big-kid', 'he', 3), { ...person('Wren', 'teen', 'they', 22), label: 'Mom' }),
-  'all-adults': mk(person('Olive', 'grandparent', 'she', 2), kid('Rowan', 'adult', 'he', 5), { ...person('Hazel', 'adult', 'she', 7), label: 'Auntie' }),
-  mixed: mk(person('Poppy', 'big-kid', 'she', 4), kid('Nutmeg', 'teen', 'they', 10), { ...person('Biscuit', 'grandparent', 'he', 22), label: 'Grandpa' }),
+  'all-kids': mk(person('Pip', 'little-kid', 'she', 1), sidekickPerson('Fig', 'big-kid', 'he', 3), { ...person('Wren', 'teen', 'they', 22), label: 'Mom' }),
+  'all-adults': mk(person('Olive', 'grandparent', 'she', 2), sidekickPerson('Rowan', 'adult', 'he', 5), { ...person('Hazel', 'adult', 'she', 7), label: 'Auntie' }),
+  mixed: mk(person('Poppy', 'big-kid', 'she', 4), sidekickPerson('Nutmeg', 'teen', 'they', 10), { ...person('Biscuit', 'grandparent', 'he', 22), label: 'Grandpa' }),
   'pet-sidekick': mk(person('Tansy', 'little-kid', 'they', 6), { ...person('Clementine', 'little-kid', 'they', 8), kind: 'pet', petType: 'goat' }, { ...person('Juniper', 'adult', 'they', 3), label: 'Papa' }),
 }
 
@@ -84,6 +84,7 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     const outcomes = new Map<string, Set<boolean>>()
     for (const r of all().flatMap((x) => x.pages.map((p) => p.roll).filter(Boolean)))
       outcomes.set(r!.id, (outcomes.get(r!.id) ?? new Set()).add(r!.success))
+    expect(outcomes.size, 'no rolls seen').toBeGreaterThan(0)
     for (const [id, set] of outcomes) expect(set.size, `roll ${id}`).toBe(2)
   })
   it('every item has a use site', () => {

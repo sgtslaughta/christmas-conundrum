@@ -6,15 +6,31 @@ Source from freesound.org or pixabay.com. Filter to CC0 licenses only. Save as `
 
 | Cue | File | Search | License |
 | --- | --- | --- | --- |
-| sleigh-bells | sleigh-bells.mp3 | sleigh bells jingle short |  |
-| reindeer-snort | reindeer-snort.mp3 | reindeer snort animal breath |  |
-| santa-chuckle | santa-chuckle.mp3 | jolly old man belly laugh ho ho ho |  |
-| crash | crash.mp3 | wooden crash thud impact cartoon |  |
-| sparkle | sparkle.mp3 | magic sparkle twinkle chime short |  |
-| dog-bark | dog-bark.mp3 | small dog bark single |  |
-| raspberry | raspberry.mp3 | blowing raspberry cartoon fart |  |
-| page-turn | page-turn.mp3 | book page turn paper |  |
-| book-close | book-close.mp3 | book close thump |  |
-| golden-chime | golden-chime.mp3 | magical golden chime glissando |  |
-| dice-roll | dice-roll.mp3 | dice roll on table wood |  |
-| whoosh | whoosh.mp3 | whoosh swoosh air fast |  |
+| sleigh-bells | sleigh-bells.mp3 | sleigh bells jingle short | Pixabay Content License |
+| reindeer-snort | reindeer-snort.mp3 | reindeer snort animal breath | Pixabay Content License |
+| santa-chuckle | santa-chuckle.mp3 | jolly old man belly laugh ho ho ho | Pixabay Content License |
+| crash | crash.mp3 | wooden crash thud impact cartoon | Pixabay Content License |
+| sparkle | sparkle.mp3 | magic sparkle twinkle chime short | Pixabay Content License |
+| dog-bark | dog-bark.mp3 | small dog bark single | Pixabay Content License |
+| raspberry | raspberry.mp3 | blowing raspberry cartoon fart | Pixabay Content License |
+| page-turn | page-turn.mp3 | book page turn paper | Pixabay Content License |
+| book-close | book-close.mp3 | book close thump | Pixabay Content License |
+| golden-chime | golden-chime.mp3 | magical golden chime glissando | Pixabay Content License |
+| dice-roll | dice-roll.mp3 | dice roll on table wood | Pixabay Content License |
+| whoosh | whoosh.mp3 | whoosh swoosh air fast | Pixabay Content License |
+| choose | choose.mp3 |  | Pixabay Content License |
+| unwrap | unwrap.mp3 |  | Pixabay Content License |
+| ladder | ladder.mp3 | wooden ladder climb steps | Pixabay Content License |
+| boing | boing.mp3 | cartoon boing spring | Pixabay Content License |
+| wind | wind.mp3 | sleigh flying wind whoosh | Pixabay Content License |
+| honk | honk.mp3 | goose honk | Pixabay Content License |
+| clang | clang.mp3 | metal hammer clang | Pixabay Content License |
+| zap | zap.mp3 | electric zap spark | Pixabay Content License |
+| munch | munch.mp3 | crunchy munch eating | Pixabay Content License |
+| ratchet | ratchet.mp3 | ratchet wrench tools | Pixabay Content License |
+| slide-whistle | slide-whistle.mp3 | slide whistle down cartoon | Pixabay Content License |
+| knock | knock.mp3 | door knock | Pixabay Content License |
+| unlock | unlock.mp3 | key unlock click | Pixabay Content License |
+| tiptoe | tiptoe.mp3 | sneaky tiptoe footsteps | Pixabay Content License |
+| tape-rip | tape-rip.mp3 | duct tape rip | Pixabay Content License |
+| thud | thud.mp3 | soft thud land | Pixabay Content License |

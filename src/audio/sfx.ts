@@ -1,6 +1,8 @@
 import { synthSfx } from './synth'
 const KEY = 'cc.muted'
 const MAX_MS = 4000
+// ponytail: trim long recordings at playback (no audio tools in the build). Seconds; fades out over the last 0.4s.
+const CUT: Record<string, number> = { crash: 2.4, unwrap: 1.8, 'sleigh-bells': 2.2, 'golden-chime': 2.2, sparkle: 1.6, 'santa-chuckle': 3, 'reindeer-snort': 1.6, ladder: 2.6, tiptoe: 2, wind: 2.4 }
 
 export function isMuted(): boolean {
   try {
@@ -50,7 +52,14 @@ export function playSfx(cue: string): Promise<void> {
       void synthSfx(cue).then(resolve)
     }
     active.add(finish)
-    const timer = setTimeout(finish, MAX_MS)
+    const cut = CUT[cue]
+    const timer = setTimeout(finish, cut ? cut * 1000 : MAX_MS)
+    if (cut) {
+      a.addEventListener('timeupdate', () => {
+        const left = cut - a.currentTime
+        if (left < 0.4) a.volume = Math.max(0, left / 0.4)
+      })
+    }
     a.addEventListener('ended', finish)
     a.addEventListener('error', fallback)
     a.play().catch((e: DOMException) => (e.name === 'NotSupportedError' ? fallback() : finish()))

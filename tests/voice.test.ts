@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { createNarrator } from '../src/audio/narrator'
-import { chunkText, planPage } from '../src/audio/plan'
+import { chunkText, phonetic, planPage } from '../src/audio/plan'
 import { pickVoice, VOICE_STYLE } from '../src/audio/voice'
 import type { StoryPage } from '../src/types'
 
@@ -40,7 +40,8 @@ test('planPage order, sfx after line, act pause', () => {
     { kind: 'pause', ms: 3000, seg: 1 },
     { kind: 'speak', text: 'Yo', voice: 'narrator', seg: 2, at: 0 },
   ])
-  expect(VOICE_STYLE.santa).toEqual({ pitch: 0.6, rate: 0.8 })
+  expect(VOICE_STYLE.santa).toMatchObject({ male: true })
+  expect(VOICE_STYLE.santa.pitch).toBeLessThan(0.85) // deep, but not a giant
 })
 
 test('planPage choices phrasing', () => {
@@ -91,4 +92,40 @@ test('word-tracking offsets hold on the real story', async () => {
 test('chunks cover every character, even punctuation after a closing quote', () => {
   const t = 'A squeaky "Mercy me!". The geese giggled.'
   expect(chunkText(t).join(' ')).toBe(t)
+})
+
+test('phonetic: sound words are spoken, not spelled out; print stays as written', () => {
+  expect(phonetic('KA-BLAMMO-CRUNCH! went the sleigh')).toBe('kuh-blammo, crunch! went the sleigh')
+  expect(phonetic('the sparkles said "ooooooh."')).toBe('the sparkles said "ooh."')
+  expect(phonetic('HONK HONK!')).toBe('honk honk!')
+  expect(phonetic('Rrrrrip went the paper')).toBe('Rrip went the paper')
+})
+
+test('quoted dialogue in narration gets the lifted quote voice, offsets intact', () => {
+  const text = 'Santa sighed. "Oh dear," he said.'
+  const page: StoryPage = { id: 0, rare: false, segments: [{ text, sfx: [], act: false }], choices: [] }
+  const speaks = planPage(page).filter((s) => s.kind === 'speak')
+  expect(speaks.map((s) => s.voice)).toContain('quote')
+  for (const s of speaks) if (s.kind === 'speak') expect(text.slice(s.at!, s.at! + s.text.length)).toBe(s.text)
+})
+
+test('quoted lines take the voice of the cast member who says them', () => {
+  const cast = {
+    hero: { name: 'Fig', age: 'little-kid', pronoun: 'she', startItem: 1 },
+    sidekick: { name: 'Rex', age: 'adult', pronoun: 'he', startItem: 1, kind: 'pet', petType: 'mouse' },
+    grownup: { name: 'Hazel', age: 'grandparent', pronoun: 'he', startItem: 1, label: 'Grandpa' },
+  } as const
+  const text = '"Reindeer first," said Fig. "Hush now, Fig," said Hazel.'
+  const page: StoryPage = { id: 0, rare: false, segments: [{ text, sfx: [], act: false }], choices: [] }
+  const quotes = planPage(page, cast as never).filter((s) => s.kind === 'speak' && s.voice === 'quote')
+  const [fig, hazel] = quotes.map((s) => (s.kind === 'speak' ? s.style : undefined))
+  expect(fig?.pitch).toBeGreaterThan(1.5) // little kid: high
+  expect(hazel?.male).toBe(true) // grandpa: male voice, low and slow
+  expect(hazel!.pitch).toBeLessThan(1)
+})
+
+test('action calls are read in the revved-up narrator voice', () => {
+  const steps = planPage(page({ segments: [{ text: 'Everybody shout HELLO SANTA!', voice: undefined, sfx: [], act: true }] }))
+  expect(steps[0]).toMatchObject({ kind: 'speak', voice: 'hype' })
+  expect(VOICE_STYLE.hype.rate).toBeGreaterThan(VOICE_STYLE.narrator.rate)
 })

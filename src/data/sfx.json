@@ -3,72 +3,224 @@
     "cue": "sleigh-bells",
     "file": "sleigh-bells.mp3",
     "search": "sleigh bells jingle short",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "dragon-studio",
+    "source": "https://pixabay.com/sound-effects/musical-christmas-sleigh-bells-jingling-451852/"
   },
   {
     "cue": "reindeer-snort",
     "file": "reindeer-snort.mp3",
     "search": "reindeer snort animal breath",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "dragon-studio",
+    "source": "https://pixabay.com/sound-effects/nature-horse-snort-364469/"
   },
   {
     "cue": "santa-chuckle",
     "file": "santa-chuckle.mp3",
     "search": "jolly old man belly laugh ho ho ho",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "voicebosch",
+    "source": "https://pixabay.com/sound-effects/people-ho-ho-ho-merry-christmas-santa-claus-181123/"
   },
   {
     "cue": "crash",
     "file": "crash.mp3",
     "search": "wooden crash thud impact cartoon",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-large-crash-with-cataiff-14490/"
   },
   {
     "cue": "sparkle",
     "file": "sparkle.mp3",
     "search": "magic sparkle twinkle chime short",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "shidenbeatsmusic",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-sound-effect-twinklesparkle-115095/"
   },
   {
     "cue": "dog-bark",
     "file": "dog-bark.mp3",
     "search": "small dog bark single",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "yodguard",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-friendly-small-dog-bark-1-535470/"
   },
   {
     "cue": "raspberry",
     "file": "raspberry.mp3",
     "search": "blowing raspberry cartoon fart",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-tongue-raspberry-104434/"
   },
   {
     "cue": "page-turn",
     "file": "page-turn.mp3",
     "search": "book page turn paper",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "creatorshome",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-turn-a-page-336933/"
   },
   {
     "cue": "book-close",
     "file": "book-close.mp3",
     "search": "book close thump",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "oxidvideos",
+    "source": "https://pixabay.com/sound-effects/book-closing-466850/"
   },
   {
     "cue": "golden-chime",
     "file": "golden-chime.mp3",
     "search": "magical golden chime glissando",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-magic-spell-02-250240/"
   },
   {
     "cue": "dice-roll",
     "file": "dice-roll.mp3",
     "search": "dice roll on table wood",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-rolling-dice-2-102706/"
   },
   {
     "cue": "whoosh",
     "file": "whoosh.mp3",
     "search": "whoosh swoosh air fast",
-    "license": ""
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-cartoony-whooshes-7114/"
+  },
+  {
+    "cue": "choose",
+    "file": "choose.mp3",
+    "search": "",
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-bubble-pop-06-351337/"
+  },
+  {
+    "cue": "unwrap",
+    "file": "unwrap.mp3",
+    "search": "",
+    "license": "Pixabay Content License",
+    "author": "dragon-studio",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-unwrapping-a-christmas-present-451854/"
+  },
+  {
+    "cue": "ladder",
+    "file": "ladder.mp3",
+    "search": "wooden ladder climb steps",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-climbing-the-ladder-104087/"
+  },
+  {
+    "cue": "boing",
+    "file": "boing.mp3",
+    "search": "cartoon boing spring",
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-cartoon-spring-boing-140378/"
+  },
+  {
+    "cue": "wind",
+    "file": "wind.mp3",
+    "search": "sleigh flying wind whoosh",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-whoosh-long-low-6087/"
+  },
+  {
+    "cue": "honk",
+    "file": "honk.mp3",
+    "search": "goose honk",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-goose-bell-36559/"
+  },
+  {
+    "cue": "clang",
+    "file": "clang.mp3",
+    "search": "metal hammer clang",
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-metal-hit-153323/"
+  },
+  {
+    "cue": "zap",
+    "file": "zap.mp3",
+    "search": "electric zap spark",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-electric-zap-001-6374/"
+  },
+  {
+    "cue": "munch",
+    "file": "munch.mp3",
+    "search": "crunchy munch eating",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-cartoon-bite-39234/"
+  },
+  {
+    "cue": "ratchet",
+    "file": "ratchet.mp3",
+    "search": "ratchet wrench tools",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-ratchet-socket-wrench-tool-95253/"
+  },
+  {
+    "cue": "slide-whistle",
+    "file": "slide-whistle.mp3",
+    "search": "slide whistle down cartoon",
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-whistle-slide-down-04-352454/"
+  },
+  {
+    "cue": "knock",
+    "file": "knock.mp3",
+    "search": "door knock",
+    "license": "Pixabay Content License",
+    "author": "universfield",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-intense-door-knocking-637240/"
+  },
+  {
+    "cue": "unlock",
+    "file": "unlock.mp3",
+    "search": "key unlock click",
+    "license": "Pixabay Content License",
+    "author": "dragon-studio",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-heavy-door-unlocking-515258/"
+  },
+  {
+    "cue": "tiptoe",
+    "file": "tiptoe.mp3",
+    "search": "sneaky tiptoe footsteps",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/household-footsteps-tap-35682/"
+  },
+  {
+    "cue": "tape-rip",
+    "file": "tape-rip.mp3",
+    "search": "duct tape rip",
+    "license": "Pixabay Content License",
+    "author": "freesound_community",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-duct-tape-unroll-5-85825/"
+  },
+  {
+    "cue": "thud",
+    "file": "thud.mp3",
+    "search": "soft thud land",
+    "license": "Pixabay Content License",
+    "author": "virtualzero",
+    "source": "https://pixabay.com/sound-effects/film-special-effects-thud-clear-studio-hd-379987/"
   }
 ]

@@ -23,6 +23,7 @@
     "@fontsource/im-fell-english": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "inkjs": "^2.4.0",
+    "kokoro-js": "^1.2.1",
     "motion": "^15.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

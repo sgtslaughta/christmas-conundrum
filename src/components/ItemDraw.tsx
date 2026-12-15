@@ -1,3 +1,4 @@
+import ItemIcon from './ItemIcon'
 import { useState } from 'react'
 import items from '../data/items.json'
 import type { ItemDef, StatName } from '../types'
@@ -36,7 +37,7 @@ export default function ItemDraw({ label, value, onChange }: { label: string; va
             onClick={() => onChange(v)}
             className={`flex items-start gap-3 rounded-md border-2 p-2 text-left transition-colors focus-visible:outline-3 focus-visible:outline-gilt ${on ? 'border-gilt bg-gilt/25 shadow-[0_0_10px_rgb(201_162_39/0.7)]' : 'border-ink/20 bg-white/30 hover:border-gilt/70'}`}
           >
-            <span className="text-3xl" aria-hidden="true">{it.emoji}</span>
+            <ItemIcon id={it.id} emoji={it.emoji} className="h-14 w-14 shrink-0" />
             <span className="flex flex-col text-sm leading-snug">
               <strong className="text-base">{it.name}</strong>
               <span>{it.desc}</span>

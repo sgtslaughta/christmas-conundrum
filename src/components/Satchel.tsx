@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import itemsJson from '../data/items.json'
+import ItemIcon from './ItemIcon'
 import type { ItemDef, Role, Setup, Snapshot, StatName } from '../types'
 
 const ITEMS = new Map((itemsJson as ItemDef[]).map((i) => [i.id, i]))
@@ -19,9 +20,12 @@ export default function Satchel({ snap, setup }: { snap: Snapshot; setup: Setup 
       <button
         type="button"
         onClick={() => dlg.current?.showModal()}
-        className="fixed right-3 bottom-3 z-20 rounded-lg border-2 border-gilt bg-berry px-4 py-2 font-display text-sm text-parchment shadow-lg min-[900px]:top-1/3 min-[900px]:right-0 min-[900px]:bottom-auto min-[900px]:rounded-l-lg min-[900px]:rounded-r-none min-[900px]:border-r-0 min-[900px]:px-2 min-[900px]:py-4 min-[900px]:[writing-mode:vertical-rl] focus-visible:outline-3 focus-visible:outline-gilt"
+        className="fixed top-2 right-2 z-40 rounded-lg border-2 border-gilt bg-berry px-4 py-2 font-display text-sm text-parchment shadow-lg min-[900px]:top-1/3 min-[900px]:right-0 min-[900px]:z-20 min-[900px]:bottom-auto min-[900px]:rounded-l-lg min-[900px]:rounded-r-none min-[900px]:border-r-0 min-[900px]:px-2 min-[900px]:py-4 min-[900px]:[writing-mode:vertical-rl] focus-visible:outline-3 focus-visible:outline-gilt"
       >
-        🎒 Satchel{snap.satchel.length > 0 && ` (${snap.satchel.length})`}
+        <span aria-hidden="true">🎒</span> <span className="max-[899px]:sr-only">Satchel</span>{snap.satchel.length > 0 && (
+          // re-keyed so the count pops each time something new lands in the satchel
+          <span key={snap.satchel.length} className="pop ms-1">({snap.satchel.length})</span>
+        )}
       </button>
       <dialog
         ref={dlg}
@@ -39,7 +43,7 @@ export default function Satchel({ snap, setup }: { snap: Snapshot; setup: Setup 
             const it = ITEMS.get(id)
             return (
               <li key={id} className="gilt-border bg-white/40 p-2 text-sm">
-                <div className="text-3xl" aria-hidden="true">{it?.emoji ?? '🎁'}</div>
+                <ItemIcon id={id} emoji={it?.emoji} className="mb-1 h-16 w-16" />
                 <strong>{it?.name ?? id}</strong>
                 <p>{it?.desc}</p>
               </li>

@@ -7,6 +7,8 @@ import { parseTags } from './tags'
 export interface Engine {
   pages(): StoryPage[]
   choose(pageId: number, index: number): void
+  /** The pages a choice would lead to, without taking it (same dice, same text: ink state is restored). */
+  peek(index: number): StoryPage[]
   snapshot(): Snapshot
   done(): boolean
 }
@@ -15,9 +17,11 @@ const ROLES: Role[] = ['hero', 'sidekick', 'grownup']
 const STATS: StatName[] = ['bravery', 'cheer', 'cleverness']
 
 function parseRoll(v: string): Roll | undefined {
-  const [id, who, stat, value, res] = v.split(':')
+  const [id, who, stat, value, res, bonus, target] = v.split(':')
   if (!id || !res) return undefined
-  return { id, who: who as Role, stat: stat as StatName, value: Number(value), success: res === 'pass' }
+  const roll: Roll = { id, who: who as Role, stat: stat as StatName, value: Number(value), success: res === 'pass' }
+  if (bonus && target) Object.assign(roll, { bonus: Number(bonus), target: Number(target) })
+  return roll
 }
 
 export function createEngine(storyJson: object | string, setup: Setup, items: ItemDef[]): Engine {
@@ -36,6 +40,10 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
     return p
   }
 
+  const num = (name: string): number => {
+    const v = story.variablesState[name]
+    return typeof v === 'number' ? v : 0
+  }
   function advance(): void {
     while (story.canContinue) {
       const text = (story.Continue() ?? '').trim()
@@ -52,6 +60,14 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
       if ('rare' in tags) page.rare = true
       if ('roll' in tags) page.roll = parseRoll(tags.roll)
       if (!text) continue
+      if ('ask' in tags) {
+        page.ask = text
+        const stat = tags.power as StatName | undefined
+        if (stat && STATS.includes(stat)) {
+          page.power = { stat, values: Object.fromEntries(ROLES.map((r) => [r, num(`${r}_${stat}`)])) as Record<Role, number> }
+        }
+        continue
+      }
       page.segments.push({
         text,
         voice: tags.voice,
@@ -64,10 +80,7 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
     fresh = true
   }
 
-  const num = (name: string): number => {
-    const v = story.variablesState[name]
-    return typeof v === 'number' ? v : 0
-  }
+
 
   advance()
 
@@ -79,6 +92,22 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
       last.chosen = index
       story.ChooseChoiceIndex(index)
       advance()
+    },
+    peek(index) {
+      const last = pages[pages.length - 1]
+      if (!last || last.chosen !== undefined || !last.choices.some((c) => c.index === index)) return []
+      const saved = story.state.toJson()
+      const keep = { n: pages.length, c: chapters.length, ending, fresh, choices: last.choices }
+      story.ChooseChoiceIndex(index)
+      advance()
+      const out = pages.slice(keep.n)
+      pages.length = keep.n
+      chapters.length = keep.c
+      ending = keep.ending
+      fresh = keep.fresh
+      last.choices = keep.choices
+      story.state.LoadJson(saved)
+      return out
     },
     snapshot() {
       const list = story.variablesState.satchel as InkList | undefined

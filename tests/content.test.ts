@@ -39,7 +39,7 @@ const CASTS: Record<string, Setup> = {
   'all-kids': mk(person('Pip', 'little-kid', 'she', 1), sidekickPerson('Fig', 'big-kid', 'he', 3), { ...person('Wren', 'teen', 'they', 22), label: 'Mom' }),
   'all-adults': mk(person('Olive', 'grandparent', 'she', 2), sidekickPerson('Rowan', 'adult', 'he', 5), { ...person('Hazel', 'adult', 'she', 7), label: 'Auntie' }),
   mixed: mk(person('Poppy', 'big-kid', 'she', 4), sidekickPerson('Nutmeg', 'teen', 'they', 10), { ...person('Biscuit', 'grandparent', 'he', 22), label: 'Grandpa' }),
-  'pet-sidekick': mk(person('Tansy', 'little-kid', 'they', 6), { ...person('Clementine', 'little-kid', 'they', 8), kind: 'pet', petType: 'goat' }, { ...person('Juniper', 'adult', 'they', 3), label: 'Papa' }),
+  'pet-sidekick': mk(person('Tansy', 'little-kid', 'they', 6), { ...person('Clementine', 'little-kid', 'they', 8), kind: 'pet', petType: 'mouse' }, { ...person('Juniper', 'adult', 'they', 3), label: 'Papa' }),
 }
 
 type Result = { pages: StoryPage[]; snapshot: Snapshot }
@@ -187,4 +187,15 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     expect([...over], 'pages over the cap with longest adlibs').toEqual([])
   }, 30_000)
   it('finishes under 30s', () => expect(Date.now() - t0).toBeLessThan(30_000))
+})
+
+it('every choice is introduced by a question (# ask) that ends with "?"', async () => {
+  const { walk } = await import('./walk')
+  const { randomSetup } = await import('../src/cast/pools')
+  for (let seed = 1; seed <= 60; seed++) {
+    for (const p of walk(randomSetup(), seed).pages) {
+      if (!p.choices.length) continue
+      expect(p.ask, `page ${p.chapter ?? p.id}: ${p.choices.map((c) => c.text).join(' / ')}`).toMatch(/\?["”]?$/)
+    }
+  }
 })

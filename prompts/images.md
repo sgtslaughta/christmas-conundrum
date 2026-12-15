@@ -201,6 +201,22 @@ golden-age fairy-tale storybook illustration, gouache and watercolor, warm candl
 
 Alt: A red sleigh crashes onto a snowy roof in a shower of sparkles while reindeer tumble through the air.
 
+### crash-chimney-stuck
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, inside a cosy living room on Christmas Eve, Santa's big black boots and red trousers dangling down out of the fireplace chimney, a puff of soot, stockings on the mantel, three children in pyjamas and a dog staring up in surprise, warm firelight. Portrait 3:4 aspect ratio.
+```
+
+Alt: Santa's boots dangle out of the chimney into a cosy fireplace while the family stares up in surprise.
+
+### crash-snowman-sleigh
+
+```
+golden-age fairy-tale storybook illustration, gouache and watercolor, warm candlelit palette, soft vignette, ornate gilded border feel, a red sleigh skidding into a garden snowman at night, the snowman's head rolling away across the snow, reindeer tangled in strings of glowing fairy lights, a tiny elf hat poking out of the snowman's head, starry sky, cosy house in the background. Portrait 3:4 aspect ratio.
+```
+
+Alt: A red sleigh skids into a garden snowman whose head rolls away, while reindeer get tangled in fairy lights.
+
 ### santa-dazed
 
 ```

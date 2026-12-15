@@ -6,9 +6,10 @@ Figgins scrambled out from under the sleigh.
 "Oh dear! I need {ad_number} screws and one {ad_adjective} gizmo!" # voice:elf
 -> gag("grownup") ->
 {~Everyone, make your best sleigh-engine noise!|Everybody, go "{ad_sound}" like a sleigh that wants to fly!} # act
+Who will fix the bent runner? # ask # power:cleverness
 * [Hammer it flat and hope for the best]
     ~ nice -= 1
-    {~{grownup_name} gave the runner a good whack. BONG! The sleigh straightened up, and so did everyone's hair.|{hero_name} hit the runner with a mallet, and a very good "{ad_sound}!" came out. The runner was straight. It was also a little bit flat.} # sfx:crash
+    {~{grownup_name} gave the runner a good whack. BONG! The sleigh straightened up, and so did everyone's hair.|{hero_name} hit the runner with a mallet, and a very good "{ad_sound}!" came out. The runner was straight. It was also a little bit flat.} # sfx:clang
     -> wrap
 * [{hero_name}]
     -> fix_go("hero")
@@ -18,15 +19,15 @@ Figgins scrambled out from under the sleigh.
     -> fix_go("grownup")
 * {satchel ? Items.duct_tape} [🎒 Wrap it up with {item_name(Items.duct_tape)}]
     ~ nice += 1
-    Rrrrrip! The sleigh ended up wrapped like a mummy, but it held. {hero_name} taped the runner, then the seat, then Figgins, by accident.
+    Rrrrrip! The sleigh ended up wrapped like a mummy, but it held. {hero_name} taped the runner, then the seat, then Figgins, by accident. # sfx:tape-rip
     -> wrap
 * {satchel ? Items.light_tangle} [🎒 Wire it up with {item_name(Items.light_tangle)}]
     ~ nice += 1
-    Every bulb went on at once. ZZZZZT! The magic dial stopped saying "Maybe" and said "Yes!" # sfx:sparkle
+    Every bulb went on at once. ZZZZZT! The magic dial stopped saying "Maybe" and said "Yes!" # sfx:zap
     -> wrap
 * {satchel ? Items.reading_glasses} [🎒 Read the manual with {item_name(Items.reading_glasses)}]
     ~ nice += 1
-    {grownup_name} perched the glasses on {grownup_their} nose, and the tiny writing went big. "Oh," said {grownup_name}. "The dial is just upside down."
+    {grownup_name} perched the glasses on {grownup_their} nose, and the tiny writing went big. "Oh," said {grownup_name}. "The dial is just upside down." # sfx:ratchet
     -> wrap
 
 = fix_go(role)
@@ -38,16 +39,16 @@ Figgins scrambled out from under the sleigh.
 -> check("fix", role, "cleverness", 7) ->
 { passed:
     ~ nice += 1
-    {age_of(role) == "grandparent": "Back in my day, we used worse," {who(role)} said. In a minute, the toaster was a thruster and the sleigh was humming. -> wrap}
-    {age_of(role) == "teen": {who(role)} put it all together in forty seconds without looking up from a phone. "It's just physics," {they(role)} said, pretty smug. -> wrap}
-    {age_of(role) == "pet": {who(role)} nudged the right lever, pressed the right button, and the whole sleigh hummed. Nobody asked how. -> wrap}
-    Click, clack, twist! In no time at all the gadget was done, and the sleigh purred like a cat. Even Figgins clapped. # sfx:sparkle
+    {age_of(role) == "grandparent": "Back in my day, we used worse," {who(role)} said. In a minute, the toaster was a thruster and the sleigh was humming. # sfx:clang -> wrap}
+    {age_of(role) == "teen": {who(role)} put it all together in forty seconds without looking up from a phone. "It's just physics," {they(role)} said, pretty smug. # sfx:zap -> wrap}
+    {age_of(role) == "pet": {who(role)} nudged the right lever, pressed the right button, and the whole sleigh hummed. Nobody asked how. # sfx:sparkle -> wrap}
+    Click, clack, twist! In no time at all, the gadget was done, and the sleigh purred like a cat. Even Figgins clapped. # sfx:ratchet
     -> wrap
 }
 ~ nice -= 1
-{age_of(role) == "grandparent": {who(role)} pressed the button, and the sleigh played "Jingle Bells" backwards and shot confetti out of the exhaust. It worked, sort of. -> wrap}
-{age_of(role) == "teen": {who(role)} filmed the gizmo, then flipped the wrong switch. The sleigh started playing music, very loud. It was fixed, but it was also a disco. -> wrap}
-{age_of(role) == "pet": {who(role)} chewed through exactly the wrong wire. The sleigh squeaked. Then it giggled. Then it worked fine. -> wrap}
+{age_of(role) == "grandparent": {who(role)} pressed the button, and the sleigh played "Jingle Bells" backwards and shot confetti out of the exhaust. It worked, sort of. # sfx:sleigh-bells -> wrap}
+{age_of(role) == "teen": {who(role)} filmed the gizmo, then flipped the wrong switch. The sleigh started playing music, very loud. It was fixed, but it was also a disco. # sfx:raspberry -> wrap}
+{age_of(role) == "pet": {who(role)} chewed through exactly the wrong wire. The sleigh squeaked. Then it giggled. Then it worked fine. # sfx:zap -> wrap}
 {who(role)} twisted a wrong knob, and the sleigh went "{ad_sound}!" and sneezed a cloud of sparks over the whole garage. Somehow, that fixed it. # sfx:crash
 -> wrap
 

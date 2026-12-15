@@ -8,6 +8,7 @@ The reindeer leaped, and the whole sleigh popped off the roof like a cork, with 
 "Hats are on! I checked {ad_number} times! Go!" # voice:elf
 Everyone, lean back and shout "{ad_exclamation}" # act
 "Three ways to go! Over the city, through the Northern Lights, or a quick stop at Granny Frost's for {ad_food}!" # voice:elf
+Which way should the sleigh fly? # ask
 * [Over the city lights]
     ~ route = "city"
     -> city
@@ -19,19 +20,19 @@ Everyone, lean back and shout "{ad_exclamation}" # act
     -> grandmas
 
 = city
-{~The city rolled out below, a carpet of tiny gold squares, and every window winked up at the sleigh.|Down below, the city glowed like a giant jewelry box, and every skyscraper wore a Christmas hat made of lights.} # img:takeoff-city
+{~The city rolled out below, a carpet of tiny gold squares, and every window winked up at the sleigh.|Down below, the city glowed like a giant jewelry box, and every skyscraper wore a Christmas hat made of lights.} # img:takeoff-city # sfx:wind
 A taxi honked at them in a voice that was pure {ad_animal}, which seemed unfair, since they were in the sky.
 {satchel ? Items.hoof_polish: {hero_name} leaned over and dabbed {item_name(Items.hoof_polish)} on Blitzen's hooves, and the sleigh shot ahead in a golden blur.|The reindeer puffed. The sleigh was heavier than it looked, and the city went by at a very polite speed.}
 -> rejoin
 
 = aurora
-{~Higher and higher they climbed, until the sky turned green, then pink, then purple, in great shimmering curtains.|The Northern Lights rippled overhead like a giant ribbon shaken by an invisible hand.} # img:takeoff-aurora
+{~Higher and higher they climbed, until the sky turned green, then pink, then purple, in great shimmering curtains.|The Northern Lights rippled overhead like a giant ribbon shaken by an invisible hand.} # img:takeoff-aurora # sfx:sparkle
 The air smelled of {ad_smell}, which nobody could explain. Then the pretty lights turned out to have a cold side, and a shower of sleet fell sideways.
 {satchel ? Items.tiny_umbrella: Pop! {hero_name} opened {item_name(Items.tiny_umbrella)}. It was only as big as a saucer, but somehow it covered the whole sleigh.|Sleet pinged off the antlers and slid down Santa's collar, and everyone squashed under a blanket, shivering and giggling.}
 -> rejoin
 
 = grandmas
-{~A little house with a bright porch light sat at the edge of town, and a warm smile of smoke curled from its chimney.|The sleigh landed in a snowy yard in front of a little house that smelled of cinnamon and warm bread.} # img:takeoff-grandmas
+{~A little house with a bright porch light sat at the edge of town, and a warm smile of smoke curled from its chimney.|The sleigh landed in a snowy yard in front of a little house that smelled of cinnamon and warm bread.} # img:takeoff-grandmas # sfx:knock
 Granny Frost was already at the door in her slippers.
 "Goodness, you are late! Come in, come in, you are letting in the cold." # voice:narrator
 She stuffed cookies and {ad_food} into every pocket and hugged Santa right off the ground.

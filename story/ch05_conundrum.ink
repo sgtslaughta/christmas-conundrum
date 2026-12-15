@@ -37,6 +37,7 @@ VAR obstacle_stat = 1
 {obstacle_stat == 3:
     {~This job needed a brain, and a good one, preferably with a plan inside.|Cleverness was the plan. Who had the best thinking cap?}
 }
+Who will take this on? # ask # power:{stat_name()}
 ->->
 
 === attempt(role, stat)

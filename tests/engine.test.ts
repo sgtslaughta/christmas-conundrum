@@ -42,6 +42,15 @@ describe('engine', () => {
     for (let s = 0; s < 20; s++) words.add(/red|green|blue/.exec(make(s).pages()[0].segments.map((x) => x.text).join(' '))![0])
     expect(words.size).toBeGreaterThan(1)
   })
+  it('peek shows what a choice leads to, without taking it', () => {
+    const e = make(1)
+    const before = JSON.stringify(e.pages())
+    const peeked = JSON.stringify(e.peek(1))
+    expect(JSON.stringify(e.pages())).toBe(before) // nothing moved
+    const n = e.pages().length
+    e.choose(0, 1)
+    expect(JSON.stringify(e.pages().slice(n))).toBe(peeked) // same text the real choice gives
+  })
   it('locks non-last pages and finishes', () => {
     const e = make(1)
     expect(() => e.choose(5, 0)).toThrow('locked')

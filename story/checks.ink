@@ -8,5 +8,5 @@ VAR passed = false
 { passed:
     ~ result = "pass"
 }
-{who(role)} rolled a {r}, and {passed:it was enough!|it was not quite enough.} # roll:{id}:{role}:{stat}:{r}:{result} # sfx:dice-roll
+{who(role)} rolled a {r}, and {passed:it was enough!|it was not quite enough.} # roll:{id}:{role}:{stat}:{r}:{result}:{stat_of(role, stat)}:{dc} # sfx:dice-roll
 ->->

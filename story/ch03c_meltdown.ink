@@ -6,9 +6,10 @@ Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled c
 Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out of his arms.
 {~Somebody had to get him calm before dawn. He was the one who knew where everything was.|Nothing was going to get done until Figgins stopped shaking.}
 {~Everyone, take a big calm breath... and out!|Everybody, breathe in slowly... and out with a big whoosh!} # act
+Who will help Figgins feel better? # ask # power:bravery
 * [Pass him a clean towel and a quiet minute]
     ~ nice += 1
-    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} sat down on the floor beside Figgins, and the two of them breathed in and out together. In, out. In, out.}
+    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} sat down on the floor beside Figgins, and the two of them breathed in and out together. In, out. In, out.} # sfx:tiptoe
     -> wrap
 * [{hero_name}]
     -> calm_go("hero")
@@ -27,7 +28,7 @@ Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out o
     -> wrap
 * {satchel ? Items.ugly_sweater} [🎒 Wrap him in {item_name(Items.ugly_sweater)}]
     ~ nice += 1
-    {grownup_name} wrapped the sweater around Figgins like a burrito. The wailing stopped. The sprinkles settled.
+    {grownup_name} wrapped the sweater around Figgins like a burrito. The wailing stopped. The sprinkles settled. # sfx:whoosh
     "I am a burrito now. I accept this." # voice:elf
     -> wrap
 
@@ -36,22 +37,22 @@ Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out o
 -> check("calm", role, "bravery", 7) ->
 { passed:
     ~ nice += 1
-    {age_of(role) == "grandparent": {who(role)} sat down on the sticky floor, took Figgins on {their(role)} lap, and hummed a lullaby. Figgins was asleep in a minute, and woke up perfectly calm. -> wrap}
-    {age_of(role) == "teen": {who(role)} sat beside Figgins, said, "Okay, deep breaths, dude," and actually meant it. It was the nicest thing anybody did all night. -> wrap}
-    {age_of(role) == "pet": {who(role)} curled up in Figgins' lap, and Figgins stopped shaking at once. -> wrap}
+    {age_of(role) == "grandparent": {who(role)} sat down on the sticky floor, took Figgins on {their(role)} lap, and hummed a lullaby. Figgins was asleep in a minute, and woke up perfectly calm. # sfx:sleigh-bells -> wrap}
+    {age_of(role) == "teen": {who(role)} sat beside Figgins, said, "Okay, deep breaths, dude," and actually meant it. It was the nicest thing anybody did all night. # sfx:santa-chuckle -> wrap}
+    {age_of(role) == "pet": {who(role)} curled up in Figgins' lap, and Figgins stopped shaking at once. # sfx:thud -> wrap}
     {who(role)} held out both arms, and Figgins fell into them with a squeak. The wailing stopped. The whole kitchen took a long breath. # sfx:sparkle
     -> wrap
 }
 ~ nice -= 1
-{age_of(role) == "grandparent": {who(role)} sat down for a cuddle, and then could not get back up. Santa had to haul {them(role)} up. Somewhere in there, Figgins forgot to cry. -> wrap}
-{age_of(role) == "teen": {who(role)} said, "Okay, deep breaths, dude," then slipped in the cocoa and landed in the cake. Figgins laughed so hard he forgot to be upset. -> wrap}
-{age_of(role) == "pet": {who(role)} spotted the sprinkles and ate every one in sight. Figgins stopped crying out of sheer astonishment. -> wrap}
+{age_of(role) == "grandparent": {who(role)} sat down for a cuddle, and then could not get back up. Santa had to haul {them(role)} up. Somewhere in there, Figgins forgot to cry. # sfx:thud -> wrap}
+{age_of(role) == "teen": {who(role)} said, "Okay, deep breaths, dude," then slipped in the cocoa and landed in the cake. Figgins laughed so hard he forgot to be upset. # sfx:slide-whistle -> wrap}
+{age_of(role) == "pet": {who(role)} spotted the sprinkles and ate every one in sight. Figgins stopped crying out of sheer astonishment. # sfx:munch -> wrap}
 {who(role)} took one step, slid on a sprinkle, and went "{ad_sound}!" all the way across the floor into the fridge. Figgins burst out laughing, which was exactly the point. # sfx:crash
 -> wrap
 
 = wrap
 {~Figgins sniffed, wiped his nose on his hat, and stood up in the sprinkles, taller than before.|Figgins gave one last hiccup, and a single sprinkle popped out of his ear.} # img:meltdown-calm
 "{ad_exclamation} Thank you. I forgot that everything is easier with friends. Let us go and save Christmas." # voice:elf
-Together they scraped, swept, and mopped until the kitchen was almost clean. The sprinkles on the ceiling stayed. They looked pretty.
+Together, they scraped, swept, and mopped until the kitchen was almost clean. The sprinkles on the ceiling stayed. They looked pretty.
 -> take(Items.fruitcake) ->
 -> takeoff

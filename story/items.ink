@@ -80,6 +80,7 @@ VAR satchel = ()
     -> got(item)
 }
 The satchel is full! Something has to go to make room for {item_name(item)}.
+What should go to make room for {item_name(item)}? # ask
 * [Leave it]
     Ah well. {~Some treasures are meant to stay behind.|Maybe next time, little treasure.|The satchel is a very strict bouncer.}
     ->->
@@ -195,6 +196,6 @@ The satchel is full! Something has to go to make room for {item_name(item)}.
     -> got(item)
 
 === got(item)
-Into the satchel: {item_name(item)}! # found:{item}
+{~Something lumpy and wrapped turned up. What could it be?|A little present was waiting right there in the snow!|Ooh, something wrapped and wiggly turned up! Into the satchel it goes.} # found:{item}
 Twinkle, twinkle! # sfx:sparkle
 ->->

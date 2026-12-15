@@ -4,6 +4,8 @@ INCLUDE items.ink
 INCLUDE checks.ink
 INCLUDE gags.ink
 INCLUDE ch01_crash.ink
+INCLUDE ch01_chimney.ink
+INCLUDE ch01_snowman.ink
 INCLUDE ch02_santa.ink
 INCLUDE ch03a_roundup.ink
 INCLUDE ch03b_garage.ink
@@ -28,4 +30,4 @@ INCLUDE letter.ink
     ~ satchel += Items(grownup_start)
 }
 
--> crash
+{~-> crash|-> chimney|-> snowman}

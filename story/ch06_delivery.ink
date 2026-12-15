@@ -18,6 +18,7 @@ Everybody, shout HO HO HO! # act
 -> gag("grownup") ->
 The sleigh dipped toward a crooked chimney. It was your own house!
 {~"Last stop, your house. I am too round for that chimney. Somebody small and sneaky, please!" # voice:santa|"The last one is yours! I am far too round for that chimney. Somebody small and sneaky, please!" # voice:santa}
+Who will sneak down the chimney? # ask # power:cleverness
 * [{hero_name}]
     -> sneak("hero")
 * [{sidekick_name}]
@@ -30,7 +31,7 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 * {satchel ? Items.magic_key} [🎒 Use {item_name(Items.magic_key)}]
     ~ delivered_by = "key"
     ~ nice += 1
-    {hero_name} held up {item_name(Items.magic_key)}, glowing like a tiny lighthouse, and asked a question.
+    {hero_name} held up {item_name(Items.magic_key)}, glowing like a tiny lighthouse, and asked a question. # sfx:unlock
     {~"Why not use the front door?" # voice:narrator|"Santa, have you ever tried the front door?" # voice:narrator}
     Santa blinked.
     {~"The front door! In all these years, I never thought of that." # voice:santa|"The door! I have been going down chimneys since the dawn of time!" # voice:santa}
@@ -40,7 +41,7 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 * {satchel ? Items.sock} [🎒 Hang {item_name(Items.sock)} on the mantel]
     ~ delivered_by = "sock"
     ~ nice += 1
-    The mantel had a row of stockings and one empty nail. Very gently, {hero_name} hung {item_name(Items.sock)} on it, and it fit like it had always lived there.
+    The mantel had a row of stockings and one empty nail. Very gently, {hero_name} hung {item_name(Items.sock)} on it, and it fit like it had always lived there. # sfx:thud
     Santa took off his hat and filled the sock to the brim, with a candy cane on top.
     {~"That nail has been empty since the house was built. The sock was the missing piece." # voice:elf|"I have been looking for that stocking for years. It was always yours." # voice:elf}
     -> dawn
@@ -61,15 +62,15 @@ The sleigh dipped toward a crooked chimney. It was your own house!
 = win(role)
 {age_of(role):
 - "pet":
-    {~{who(role)} slipped down the chimney like a sneaky shadow and towed the sack all the way to the tree.|{who(role)} wriggled down without a sound and came out in a puff of soot, with every present after.}
+    {~{who(role)} slipped down the chimney like a sneaky shadow and towed the sack all the way to the tree.|{who(role)} wriggled down without a sound and came out in a puff of soot, with every present after.} # sfx:tiptoe
 - "little-kid":
-    {~{who(role)} slid down in a giggling whoosh, landed on a cushion, and tiptoed as if the floor were eggs.|{who(role)} went down headfirst, came up the right way, and not one present went "crunch."}
+    {~{who(role)} slid down in a giggling whoosh, landed on a cushion, and tiptoed as if the floor were eggs.|{who(role)} went down headfirst, came up the right way, and not one present went "crunch."} # sfx:whoosh
 - "teen":
-    {~{who(role)} dropped into the fireplace without a sound and gave everyone a lazy thumbs-up.|{who(role)} slid down silently, mouthed "easy," and honestly, it was a pretty good drop.}
+    {~{who(role)} dropped into the fireplace without a sound and gave everyone a lazy thumbs-up.|{who(role)} slid down silently, mouthed "easy," and honestly, it was a pretty good drop.} # sfx:thud
 - "grandparent":
-    {~{who(role)} slid down like a much younger person and arranged every present like a professional.|{who(role)} came down without a hitch. Nobody dared ask how.}
+    {~{who(role)} slid down like a much younger person and arranged every present like a professional.|{who(role)} came down without a hitch. Nobody dared ask how.} # sfx:tiptoe
 - else:
-    {~{who(role)} lowered {them(role)}self down with a careful plan and landed so quietly that a mouse sat up and clapped.|{who(role)} slipped down as smooth as a spoon and reached the tree with every present in one piece.}
+    {~{who(role)} lowered {them(role)}self down with a careful plan and landed so quietly that a mouse sat up and clapped.|{who(role)} slipped down as smooth as a spoon and reached the tree with every present in one piece.} # sfx:tiptoe
 }
 {~"Perfect! Not a creak!" # voice:elf|"Textbook delivery. I am putting that in the brochure." # voice:elf}
 ~ nice += 1
@@ -102,7 +103,7 @@ The presents landed under the tree a little squashed, but with a bow on every on
 
 = dawn
 ~ secret_kept = nice >= 1
-The sun peeked up, a very early bird went "{ad_sound}!" and the world smelled of {ad_smell} and morning. # img:delivery-dawn
+The sun peeked up. A very early bird went "{ad_sound}!" and the world smelled of {ad_smell} and morning. # img:delivery-dawn
 {secret_kept:
     {~"You were the best crew a Santa ever had. Keep this our little secret, and I will be very proud." # voice:santa|"Not a word to anybody, now. A good crew keeps a good secret." # voice:santa}
 - else:

@@ -1,9 +1,9 @@
 === yeti ===
 {~Out of the gray cloud blew a blizzard so thick the sleigh bells froze mid-jingle.|The clouds closed in, and the whole sky turned into a snow globe somebody was shaking.} # page # chapter:conundrum # img:yeti-appear
-A yeti loomed in the swirl, big as a barn and shaggy as a haystack, with a nose like a cherry. Two bare toes poked out of the fur, blue as ice and grumpier than any {ad_animal}.
+A yeti loomed in the swirl, big as a barn and shaggy as a haystack, with a nose like a cherry. Two bare toes poked out of the fur, blue as ice and grumpier than any {ad("animal")}.
 "AAAH... AAAH... CHOOOOO!" # voice:yeti
-The sneeze spun the sleigh like a top, and the snow tasted faintly of {ad_food}. Santa's hat popped off with a loud "{ad_sound}!" # sfx:whoosh
-Everyone, shiver and shout "{ad_exclamation}" # act
+The sneeze spun the sleigh like a top, and the snow tasted faintly of {ad("food")}. Santa's hat popped off with a loud "{ad("sound")}!" # sfx:whoosh
+Everyone, shiver and shout "{ad("exclamation")}" # act
 -> who_setup ->
 * [{hero_name}]
     -> attempt("hero", stat_name())
@@ -56,15 +56,15 @@ Everyone, shiver and shout "{ad_exclamation}" # act
 }
 {stat == "cheer":
     {passed:
-        {age_of(role) == "little-kid": {who(role)} began to sing "{ad_sillyWord}, {ad_sillyWord}, {ad_sillyWord}" at the top of {their(role)} lungs. The yeti sat down in the snow and clapped along, and the blizzard calmed to a hush. # sfx:thud -> yeti_after}
+        {age_of(role) == "little-kid": {who(role)} began to sing "{ad("sillyWord")}" over and over at the top of {their(role)} lungs. The yeti sat down in the snow and clapped along, and the blizzard calmed to a hush. # sfx:thud -> yeti_after}
         {age_of(role) == "grandparent": {who(role)} sang a lullaby from long, long ago. The yeti's eyes drooped, and his nose stopped running, and the blizzard sighed itself away. # sfx:sparkle -> yeti_after}
-        {~{who(role)} did {ad_dance} in the middle of the sleigh, and the yeti began to copy, shaking the whole sky with his big feet.|{who(role)} started a song about warm socks and hot cocoa. The yeti hummed along, and every snowflake slowed down to listen.|{who(role)} leaned over and shouted, "Happy holidays, big friend!" The yeti's whole face lit up like a lantern.} # sfx:sleigh-bells
+        {~{who(role)} did {ad("dance")} in the middle of the sleigh, and the yeti began to copy, shaking the whole sky with his big feet.|{who(role)} started a song about warm socks and hot cocoa. The yeti hummed along, and every snowflake slowed down to listen.|{who(role)} leaned over and shouted, "Happy holidays, big friend!" The yeti's whole face lit up like a lantern.} # sfx:sleigh-bells
         {~"Nobody has ever sung to me before!" # voice:yeti|"Again! Again! Do the dance again!" # voice:yeti}
         -> yeti_after
     }
-    {age_of(role) == "pet": {who(role)} did {their(role)} very best cheer. It was mostly {ad_sound}, then some more {ad_sound}, and then a sneeze. The yeti sneezed back, and everyone laughed. # sfx:dog-bark -> yeti_after}
+    {age_of(role) == "pet": {who(role)} did {their(role)} very best cheer. It was mostly "{ad("sound")}," then a wiggle, and then a sneeze. The yeti sneezed back, and everyone laughed. # sfx:dog-bark -> yeti_after}
     {age_of(role) == "teen": {who(role)} began a cheer, saw everyone looking, went bright red, and finished it in a whisper. The yeti clapped slowly anyway. # sfx:thud -> yeti_after}
-    {~{who(role)} began to sing, but the wind stole the words and tied them in a knot. What came out was "{ad_exclamation}", and then a hiccup.|{who(role)} bowed too low, and the wind took {their(role)} hat. A snowflake landed on {their(role)} tongue, and the whole song came out as "bleh."|{who(role)} gave the loudest cheer {they(role)} could, and the sneeze blew it back into {their(role)} face. The yeti laughed so hard he forgot to sniffle.} # sfx:raspberry
+    {~{who(role)} began to sing, but the wind stole the words and tied them in a knot. What came out was "{ad("exclamation")}", and then a hiccup.|{who(role)} bowed too low, and the wind took {their(role)} hat. A snowflake landed on {their(role)} tongue, and the whole song came out as "bleh."|{who(role)} gave the loudest cheer {they(role)} could, and the sneeze blew it back into {their(role)} face. The yeti laughed so hard he forgot to sniffle.} # sfx:raspberry
     -> yeti_after
 }
 {passed:

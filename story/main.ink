@@ -1,4 +1,5 @@
 INCLUDE vars.ink
+INCLUDE adlibs.ink
 INCLUDE cast.ink
 INCLUDE items.ink
 INCLUDE checks.ink

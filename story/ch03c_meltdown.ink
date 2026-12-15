@@ -1,7 +1,7 @@
 === meltdown ===
 # chapter:meltdown
-Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled cocoa, {ad_food}, and {ad_number} jars of sprinkles. # img:meltdown-hug
-"It is all ruined! The list! The map! The sleigh! Everything is {ad_adjective}! The clipboard is too big!" # voice:elf
+Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled cocoa, {ad("food")}, and {ad("number")} jars of sprinkles. # img:meltdown-hug
+"It is all ruined! The list! The map! The sleigh! Everything is {ad("adjective")}! The clipboard is too big!" # voice:elf
 -> gag("hero") ->
 Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out of his arms.
 {~Somebody had to get him calm before dawn. He was the one who knew where everything was.|Nothing was going to get done until Figgins stopped shaking.}
@@ -9,7 +9,7 @@ Santa tried to hug Figgins, but the elf was too sprinkly and slipped right out o
 Who will help Figgins feel better? # ask # power:bravery
 * [Pass him a clean towel and a quiet minute]
     ~ nice += 1
-    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} sat down on the floor beside Figgins, and the two of them breathed in and out together. In, out. In, out.} # sfx:tiptoe
+    {~{grownup_name} handed Figgins a warm towel and said nothing at all. Slowly, the shaking turned to sniffles, and the sniffles turned to sighs.|{hero_name} wrapped a clean towel around Figgins, sat down on the floor beside him, and the two of them breathed in and out together. In, out. In, out.} # sfx:tiptoe
     -> wrap
 * [{hero_name}]
     -> calm_go("hero")
@@ -47,12 +47,12 @@ Who will help Figgins feel better? # ask # power:bravery
 {age_of(role) == "grandparent": {who(role)} sat down for a cuddle, and then could not get back up. Santa had to haul {them(role)} up. Somewhere in there, Figgins forgot to cry. # sfx:thud -> wrap}
 {age_of(role) == "teen": {who(role)} said, "Okay, deep breaths, dude," then slipped in the cocoa and landed in the cake. Figgins laughed so hard he forgot to be upset. # sfx:slide-whistle -> wrap}
 {age_of(role) == "pet": {who(role)} spotted the sprinkles and ate every one in sight. Figgins stopped crying out of sheer astonishment. # sfx:munch -> wrap}
-{who(role)} took one step, slid on a sprinkle, and went "{ad_sound}!" all the way across the floor into the fridge. Figgins burst out laughing, which was exactly the point. # sfx:crash
+{who(role)} took one step, slid on a sprinkle, and went "{ad("sound")}!" all the way across the floor into the fridge. Figgins burst out laughing, which was exactly the point. # sfx:crash
 -> wrap
 
 = wrap
 {~Figgins sniffed, wiped his nose on his hat, and stood up in the sprinkles, taller than before.|Figgins gave one last hiccup, and a single sprinkle popped out of his ear.} # img:meltdown-calm
-"{ad_exclamation} Thank you. I forgot that everything is easier with friends. Let us go and save Christmas." # voice:elf
+"{ad("exclamation")} Thank you. I forgot that everything is easier with friends. Let us go and save Christmas." # voice:elf
 Together, they scraped, swept, and mopped until the kitchen was almost clean. The sprinkles on the ceiling stayed. They looked pretty.
 -> take(Items.fruitcake) ->
 -> takeoff

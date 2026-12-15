@@ -1,8 +1,8 @@
 === geese ===
 {~A cloud of white feathers burst out of the dark with an enormous honk, and the sleigh's bells shivered.|Out of the night came a great V of white shapes, flapping hard, and every one of them was honking.} # page # chapter:conundrum # img:geese-appear
-Every goose wore a tiny scarf and an extremely serious scowl, and they smelled strongly of {ad_smell}. Their sign read NO SLEYS, and the biggest goose had already banned {ad_number} sleighs and looked very proud of the spelling.
-"HONK. This is our sky lane. You need a permit, and also some {ad_food}." # voice:goose
-Everybody, flap your arms and shout "{ad_sound}!" # act
+Every goose wore a tiny scarf and an extremely serious scowl, and they smelled strongly of {ad("smell")}. Their sign read NO SLEYS, and the biggest goose had already banned {ad("number")} sleighs and looked very proud of the spelling.
+"HONK. This is our sky lane. You need a permit, and also some {ad("food")}." # voice:goose
+Everybody, flap your arms and shout "{ad("sound")}!" # act
 -> who_setup ->
 * [{hero_name}]
     -> attempt("hero", stat_name())
@@ -42,7 +42,7 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
 {stat == "bravery":
     {passed:
         {age_of(role) == "pet": {who(role)} puffed out {their(role)} chest and dived straight at the biggest goose. The goose took one look at that face and parted the flock like a curtain. # sfx:honk -> geese_after}
-        {age_of(role) == "grandparent": {who(role)} wagged a finger at the biggest goose and said, "I raised {ad_number} children. I do not fear a goose." The gang parted, trembling. # sfx:thud -> geese_after}
+        {age_of(role) == "grandparent": {who(role)} wagged a finger at the biggest goose and said, "I raised {ad("number")} children. I do not fear a goose." The gang parted, trembling. # sfx:thud -> geese_after}
         {~{who(role)} stood on the sleigh rail and honked a mighty honk back. The geese went silent, and the biggest one gave the tiniest nod.|{who(role)} marched to the front and said, "Move it, feather-brains." Nobody had ever said that to the Goose Gang. They parted like a feathery sea.|{who(role)} flapped both arms, honked as loud as a trumpet, and flew the sleigh straight into the flock. The geese blinked and scattered.} # sfx:whoosh
         {~"HONK. That one is brave. HONK. Let them pass." # voice:goose|"HONK. They have wings of steel. HONK. We respect it." # voice:goose}
         -> geese_after
@@ -54,21 +54,21 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
 }
 {stat == "cheer":
     {passed:
-        {age_of(role) == "little-kid": {who(role)} sang "{ad_sillyWord}, {ad_sillyWord}, honk, honk, honk!" at the top of {their(role)} lungs. The geese had never heard such a lovely song, and they honked happy tears. # sfx:honk -> geese_after}
+        {age_of(role) == "little-kid": {who(role)} sang "{ad("sillyWord")}, honk, honk, honk!" at the top of {their(role)} lungs. The geese had never heard such a lovely song, and they honked happy tears. # sfx:honk -> geese_after}
         {age_of(role) == "grandparent": {who(role)} pulled out a handful of crumbs and sang "Bread, glorious bread." The whole flock settled on the rail, cooing like pigeons. # sfx:munch -> geese_after}
-        {~{who(role)} began to do {ad_dance}, and the geese tilted their heads. One by one, they began to dance along, flapping and honking in time.|{who(role)} struck up a carol, and the geese joined in, honking the tune in four-part harmony. It was dreadful, and wonderful.|{who(role)} led everyone in a big, silly sing-along, and the geese forgot they were meant to be scary.} # sfx:sleigh-bells
+        {~{who(role)} began to do {ad("dance")}, and the geese tilted their heads. One by one, they began to dance along, flapping and honking in time.|{who(role)} struck up a carol, and the geese joined in, honking the tune in four-part harmony. It was dreadful, and wonderful.|{who(role)} led everyone in a big, silly sing-along, and the geese forgot they were meant to be scary.} # sfx:sleigh-bells
         {~"HONK. That is the best toll we have ever been paid." # voice:goose|"HONK. Again! Do the silly part again!" # voice:goose}
         -> geese_after
     }
-    {age_of(role) == "pet": {who(role)} gave a joyful "{ad_sound}!" The geese did not like the competition, and honked back until nobody could hear anything. # sfx:honk -> geese_after}
+    {age_of(role) == "pet": {who(role)} gave a joyful "{ad("sound")}!" The geese did not like the competition, and honked back until nobody could hear anything. # sfx:honk -> geese_after}
     {age_of(role) == "teen": {who(role)} said, "I am not doing a song," and sang one anyway, with {their(role)} eyes shut. The geese rated it three out of five. # sfx:santa-chuckle -> geese_after}
-    {~{who(role)} started a song, but the wind blew {their(role)} voice away, and what came out was a squeaky "{ad_exclamation}" instead. The geese giggled behind their wings.|{who(role)} did a big happy dance, tripped on a sack, and slid under Santa's seat. The geese applauded, as if that was the best part.|{who(role)} began to sing, and a goose joined in from the wrong key. {who(role)} tried to match it, then the other way, and the whole song wobbled to a stop.} # sfx:raspberry
+    {~{who(role)} started a song, but the wind blew {their(role)} voice away, and what came out was a squeaky "{ad("exclamation")}" instead. The geese giggled behind their wings.|{who(role)} did a big happy dance, tripped on a sack, and slid under Santa's seat. The geese applauded, as if that was the best part.|{who(role)} began to sing, and a goose joined in from the wrong key. {who(role)} tried to match it, then the other way, and the whole song wobbled to a stop.} # sfx:raspberry
     -> geese_after
 }
 {passed:
     {age_of(role) == "grandparent": {who(role)} looked at the flock and said, "You are in a V, but it is lopsided. Let me fix it." The geese shuffled in, humbled. A perfect V formed, and the sleigh slid right through the middle. # sfx:whoosh -> geese_after}
     {age_of(role) == "pet": {who(role)} noticed the geese all looked at one goose before they flapped. Follow the leader. {They(role)} stared at the leader, and the whole flock lost its beat. # sfx:thud -> geese_after}
-    {~{who(role)} said, "A great gang like yours needs a great leader. May I suggest a race? The winner leads the V." The geese all took off, and the sleigh slipped through the gap.|{who(role)} pointed at a pretend flock of geese in the distance and called, "Look! Bigger geese! And they have bread!" The Goose Gang went tearing off.|{who(role)} whispered something to the biggest goose about a secret pond full of {ad_food}. The goose whispered it to the next, and the next, and the whole flock flew away to find it.} # sfx:wind
+    {~{who(role)} said, "A great gang like yours needs a great leader. May I suggest a race? The winner leads the V." The geese all took off, and the sleigh slipped through the gap.|{who(role)} pointed at a pretend flock of geese in the distance and called, "Look! Bigger geese! And they have bread!" The Goose Gang went tearing off.|{who(role)} whispered something to the biggest goose about a secret pond full of {ad("food")}. The goose whispered it to the next, and the next, and the whole flock flew away to find it.} # sfx:wind
     {~"HONK. A pond! Of snacks! We must go! HONK!" # voice:goose|"HONK. Smart one. HONK. We are late for dinner." # voice:goose}
     -> geese_after
 }

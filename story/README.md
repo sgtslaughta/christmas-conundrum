@@ -36,12 +36,14 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 - **One `# img:` per page.** The last wins, so a second tag wastes art. Every page needs one.
 - **No `# page` right after an outcome.** Text after a choice already starts a new page; let outcome and continuation share it and tag it `# img:`. Put `# page` on the first line of each beat otherwise.
 - **One `take` per page**, and a chapter's first line is `# chapter:<id>`. Max one `# sfx` per line.
-- **Plural-safe ad-libs.** Any noun phrase can come back ("cookies", "a very large goat"). Never write "the {ad_food} is". Don't assume the value's nature ("it was an odd snack").
+- **Plural-safe ad-libs.** Any noun phrase can come back ("cookies", "a very large goat"). Never write "the {ad(\"food\")} is". Don't assume the value's nature ("it was an odd snack").
 - **Pet-safe wording.** Six pet types (dog, cat, hamster, goat, parrot, guinea-pig): no legs, paws or purring unless gated by `{sidekick_is_pet: ... | ...}`. A person sidekick is not a pet.
 - **Gender-neutral grandparents.** A grandparent cast member may be Grandma or Grandpa. Use `{R_name}` / `{grownup_label}`, never hardcode "Grandma" or he/she (use the pronoun helpers).
 - **Happy endings.** Every ending, verdict and letter is warm: Christmas is saved and Santa is grateful. The lowest verdict band is cheeky-but-on-the-Nice-List, never shaming. No "naughty", "coal", "menace" or "disappoint" there (a test enforces it).
 - **Cheeky option.** Most choice sets offer a kind choice (`~ nice += 1`) and a cheeky one (`~ nice -= 1`). Failures are funnier than successes, never dead ends.
-- **At least 4 different `ad_*` per chapter**, at least 1 `-> gag(...) ->`, and at least 1 item use.
+- **Ad-libs go through the budget.** Write `{ad("food")}`, never `{ad_food}` (endings and the letter: `{ad3("food")}`). See `story/adlibs.ink`: a word shows at most 2 times in the story and once more in the ending, then a stock word takes over (a test enforces max 3 lines). The stock word must fit every sentence that key is used in. A line repeating a key stores it once: `~ temp a = ad("animal")`.
+- **Failures cost time, never Christmas.** A failed `check` adds 1 to `late`; Santa, takeoff and delivery read it as the sunrise clock. Fail text is a funny setback, not "somehow it worked".
+- **At least 4 different ad-libs per chapter**, at least 1 `-> gag(...) ->`, and at least 1 item use.
 - **Item uses.** Items are used with `* {satchel ? Items.<id>} [Use {item_name(Items.<id>)}]`.
 - **Short book.** One choice set per chapter, 1-2 pages per chapter, 80-120 words per page (hard cap 150 with the longest adlib values and bonus item lines). Outcome and next beat share a page. Item uses whose choice set was cut become free bonus lines `{satchel ? Items.x: ...}`.
 - **One-step "who does it?"** inside the chapter's single choice set: the 3 cast names, a kind option, a cheeky (-1) option and any 🎒 items together, each name going to a `check` with outcomes that vary by `*_age`.
@@ -55,8 +57,8 @@ Ad-lib keys: `sillyWord food animal sound place adjective number exclamation sme
 ```ink
 === snowball ===
 # chapter:snowball
-{~Snow began to fall in fat, silly clumps.|The sleigh hit a cloud shaped like {ad_food}.|A snowball whizzed past {hero_name}'s ear.} # page # img:snowball-fight
-{~Everyone, throw an invisible snowball and shout {ad_exclamation}!|Everybody shout {ad_exclamation} as loud as you can!} # act
+{~Snow began to fall in fat, silly clumps.|The sleigh hit a cloud shaped like {ad("food")}.|A snowball whizzed past {hero_name}'s ear.} # page # img:snowball-fight
+{~Everyone, throw an invisible snowball and shout {ad("exclamation")}!|Everybody shout {ad("exclamation")} as loud as you can!} # act
 -> gag("sidekick") ->
 "Who throws first?" # voice:elf
 * [Wait for the snow to settle]
@@ -110,7 +112,7 @@ All in `story/gags.ink`:
 
 ```ink
 = g38(r)
-{who(r)} found {ad_number} buttons and no coat. # sfx:sparkle
+{who(r)} found {ad("number")} buttons and no coat. # sfx:sparkle
 ->->
 ```
 

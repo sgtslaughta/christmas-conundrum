@@ -1,10 +1,10 @@
 === roundup ===
 # chapter:roundup
-{hero_name}, {sidekick_name}, and {grownup_name} tiptoed down the snowy street, following hoofprints that went off in {ad_number} directions, and one trail of glitter. # img:roundup-park
-In the blue, silent park, a very large reindeer sat wedged in a very small swing. It was Vixen, and she looked {ad_adjective} and sorry for herself. # sfx:reindeer-snort
-{~"{ad_exclamation} I flew into a mailbox. I am going to become a statue. A sad, sad statue."|"{ad_exclamation} I will not go. I am too embarrassed. I am having a very big feeling."} # voice:reindeer
+{hero_name}, {sidekick_name}, and {grownup_name} tiptoed down the snowy street, following hoofprints that went off in {ad("number")} directions, and one trail of glitter. # img:roundup-park
+In the blue, silent park, a very large reindeer sat wedged in a very small swing. It was Vixen, and she looked {ad("adjective")} and sorry for herself. # sfx:reindeer-snort
+{~"{ad("exclamation")} I flew into a mailbox. I am going to become a statue. A sad, sad statue."|"{ad("exclamation")} I will not go. I am too embarrassed. I am having a very big feeling."} # voice:reindeer
 -> gag("sidekick") ->
-{~Everyone, do {ad_dance} to show Vixen how it is done!|Everybody, do {ad_dance} right now, and make it big!} # act
+{~Everyone, do {ad("dance")} to show Vixen how it is done!|Everybody, do {ad("dance")} right now, and make it big!} # act
 Who will coax Vixen off the swing? # ask # power:cheer
 * [Sit down next to her and wait]
     ~ nice += 1
@@ -33,15 +33,15 @@ Who will coax Vixen off the swing? # ask # power:cheer
 
 = cheer_go(role)
 { age_of(role) == "pet":
-    {who(role)} bounced up to the swings and did {ad_dance} in {their(role)} own special way.
+    {who(role)} bounced up to the swings and did {ad("dance")} in {their(role)} own special way.
 - else:
-    {~{who(role)} cleared {their(role)} throat, made a silly face, and began to do {ad_dance}.|{who(role)} marched up to the swings, bowed, and told a very, very silly joke about the {ad_animal}.}
+    {~{who(role)} cleared {their(role)} throat, made a silly face, and began to do {ad("dance")}.|{who(role)} marched up to the swings, bowed, and told a very, very silly joke about the {ad("animal")}.}
 }
 -> check("cheer", role, "cheer", 7) ->
 { passed:
     ~ nice += 1
     {age_of(role) == "grandparent":
-        {who(role)} did such a wonderful version of {ad_dance} that Vixen laughed until she hiccuped. # sfx:reindeer-snort
+        {who(role)} did such a wonderful version of {ad("dance")} that Vixen laughed until she hiccuped. # sfx:reindeer-snort
         "I have not seen moves like that since the last century." # voice:reindeer
         -> wrap
     }
@@ -55,10 +55,10 @@ Who will coax Vixen off the swing? # ask # power:cheer
     -> wrap
 }
 ~ nice -= 1
-{age_of(role) == "grandparent": {who(role)} slipped and slid across the whole park on one hip, going "{ad_sound}!" Vixen laughed anyway. # sfx:slide-whistle -> wrap}
+{age_of(role) == "grandparent": {who(role)} slipped and slid across the whole park on one hip, going "{ad("sound")}!" Vixen laughed anyway. # sfx:slide-whistle -> wrap}
 {age_of(role) == "teen": {who(role)} tripped on a swing and fell into a snowbank. It was recorded, naturally. Vixen laughed until she cried. # sfx:thud -> wrap}
 {age_of(role) == "pet": {who(role)} did a flip and landed in a snowbank with a mouthful of snow. Vixen snorted with laughter, and that counted. # sfx:boing -> wrap}
-{who(role)} bonked into the swing set, which went "{ad_sound}!" Vixen snorted, giggled, and finally cracked. The silly mistake worked better than the joke. # sfx:crash
+{who(role)} bonked into the swing set, which went "{ad("sound")}!" Vixen snorted, giggled, and finally cracked. The silly mistake worked better than the joke. # sfx:crash
 -> wrap
 
 = wrap

@@ -4,7 +4,14 @@ VAR conundrum_passed = false
 VAR obstacle_stat = 1
 
 === conundrum ===
-~ temp k = RANDOM(1, 3)
+// The route picked the trouble: Northern Lights -> yeti, Granny Frost's -> accountant, city -> geese.
+~ temp k = 3
+{route == "aurora":
+    ~ k = 1
+}
+{route == "grandmas":
+    ~ k = 2
+}
 ~ obstacle_stat = RANDOM(1, 3)
 {k == 1:
     ~ obstacle = "yeti"

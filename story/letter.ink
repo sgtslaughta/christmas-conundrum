@@ -1,6 +1,8 @@
+VAR leave = ""
+VAR leave_food = ""
 === santa_letter ===
 # chapter:letter
-{~Later, when the house was quiet and the sleigh was a tiny dot, a letter appeared on the kitchen table. It was a very {ad_adjective} letter in curly gold handwriting.|Later, on the kitchen table, there was a very {ad_adjective} envelope that smelled of pine and peppermint, addressed to {hero_name}.} # page # img:santa-letter
+{~Later, when the house was quiet and the sleigh was a tiny dot, a letter appeared on the kitchen table. It was a very {ad3("adjective")} letter in curly gold handwriting.|Later, on the kitchen table, there was a very {ad3("adjective")} envelope that smelled of pine and peppermint, addressed to {hero_name}.} # page # img:santa-letter
 The letter said:
 {~Dear {hero_name}, # voice:santa|My dear {hero_name}, # voice:santa}
 {route == "city":
@@ -47,5 +49,7 @@ The letter said:
 }
 {~With love, and a little bit of soot, # voice:santa|Merry Christmas, # voice:santa}
 Santa Claus # voice:santa
-P.S. Please leave {ad_food} next year, one for the reindeer, and no more {ad_smell}. # voice:santa
+{leave == "food":P.S. I will be dreaming about that plate all year. Save one for the reindeer! # voice:santa}
+{leave == "carrots":P.S. The reindeer say thank you for the carrots, in advance, very loudly. # voice:santa}
+{leave == "joke":P.S. I am already practicing my laugh. Ho... ho... make it a really bad one. # voice:santa}
 -> END

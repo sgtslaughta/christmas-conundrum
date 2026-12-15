@@ -3,7 +3,8 @@ VAR secret_kept = false
 
 === delivery ===
 # chapter:delivery
-{~The sleigh raced the sunrise, dropping presents from {ad_place} to the edges of the map. That made {ad_number} chimneys!|Faster and faster the sleigh flew over {ad_place}. The chimney count stood at {ad_number}.} # page # img:delivery-home
+{late >= 2:The sun was peeking up! Santa pulled the EMERGENCY ZOOM lever, and everybody's cheeks flapped.|{late == 1:A pink glow crept along the sky. Santa cracked his knuckles and flew faster.|Still dark and starry. Thanks to the crew, Santa was right on time.}} # page # img:delivery-home
+{~The sleigh raced the sunrise, dropping presents everywhere, even in {ad("place")}. That made {ad("number")} chimneys!|Chimney after chimney whizzed by, and somebody even left a present in {ad("place")}. The count stood at {ad("number")}.}
 The elves checked the list so fast their pencils smoked. # sfx:sleigh-bells
 {obstacle == "yeti":
     Far below, a furry figure waved one toe, which is yeti for "good luck."
@@ -15,8 +16,7 @@ The elves checked the list so fast their pencils smoked. # sfx:sleigh-bells
     Behind them, the geese sent a rude, friendly goodbye.
 }
 Everybody, shout HO HO HO! # act
--> gag("grownup") ->
-The sleigh dipped toward a crooked chimney. It was your own house!
+The sleigh dipped toward a crooked chimney. It was their very own house!
 {~"Last stop, your house. I am too round for that chimney. Somebody small and sneaky, please!" # voice:santa|"The last one is yours! I am far too round for that chimney. Somebody small and sneaky, please!" # voice:santa}
 Who will sneak down the chimney? # ask # power:cleverness
 * [{hero_name}]
@@ -35,7 +35,7 @@ Who will sneak down the chimney? # ask # power:cleverness
     {~"Why not use the front door?" # voice:narrator|"Santa, have you ever tried the front door?" # voice:narrator}
     Santa blinked.
     {~"The front door! In all these years, I never thought of that." # voice:santa|"The door! I have been going down chimneys since the dawn of time!" # voice:santa}
-    Click! The magic key turned like it had been waiting its whole life, and every present tiptoed in past the sleeping {ad_animal} slippers and under the tree. # sfx:sparkle
+    Click! The magic key turned like it had been waiting its whole life, and every present tiptoed in past the sleeping {ad("animal")} slippers and under the tree. # sfx:sparkle
     {~"No soot. No chimney. No stuck. Genius!" # voice:elf|"We could have done this for centuries!" # voice:elf}
     -> dawn
 * {satchel ? Items.sock} [🎒 Hang {item_name(Items.sock)} on the mantel]
@@ -103,7 +103,7 @@ The presents landed under the tree a little squashed, but with a bow on every on
 
 = dawn
 ~ secret_kept = nice >= 1
-The sun peeked up. A very early bird went "{ad_sound}!" and the world smelled of {ad_smell} and morning. # img:delivery-dawn
+The sun peeked up. A very early bird went "{ad("sound")}!" and the world smelled of {ad("smell")} and morning. # img:delivery-dawn
 {secret_kept:
     {~"You were the best crew a Santa ever had. Keep this our little secret, and I will be very proud." # voice:santa|"Not a word to anybody, now. A good crew keeps a good secret." # voice:santa}
 - else:

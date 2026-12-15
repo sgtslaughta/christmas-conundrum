@@ -71,46 +71,46 @@ VAR pool = ()
 === honorary_elf
 {~Figgins marched up with a tiny scroll and a tinier hat, and cleared his throat.|Figgins Twinkletoes climbed onto a snowbank, waved his clipboard, and called for silence.} # page # img:ending-honorary-elf # ending:honorary-elf
 {~"By the power of the North Pole, I name {hero_name}, {sidekick_name}, and {grownup_name} Honorary Elves, First Class!" # voice:elf|"Let it be written in glitter: {hero_name}, {sidekick_name}, and {grownup_name} are elves, with full snack rights!" # voice:elf}
-Three little pointy hats appeared, and every one fit, the first sign of real magic. The elves taught everybody {ad_dance}, and {ad_food} flew through the air.
+Three little pointy hats appeared, and every one fit, the first sign of real magic. The elves taught everybody {ad3("dance")}, and {ad3("food")} flew through the air.
 -> verdict
 
 === new_reindeer
 {~The reindeer huddled in a circle and whispered, which is hard to do with antlers.|Blitzen and Comet stamped in the snow and looked at {grownup_name} for a very long moment.} # page # img:ending-new-reindeer # ending:new-reindeer
 {~"After that chimney, the team needs a new reindeer, with a big heart and no fear of roofs. {grownup_name}, you have shown great hoof-work tonight." # voice:santa|"The team is short one set of antlers. {grownup_name}, would you do the honors?" # voice:santa}
 Figgins fastened felt antlers and a harness on {grownup_name}, who took one gallop around the roof and lifted off the shingles by exactly one inch. Honorary Reindeer, Part-Time, was printed on the harness.
-"{ad_exclamation} Best antler job I have ever done!" # voice:elf
+"{ad3("exclamation")} Best antler job I have ever done!" # voice:elf
 -> verdict
 
 === pet_sleigh_team
 {~The reindeer looked at {sidekick_name}. {sidekick_name} looked back. A very serious silence followed.|Comet leaned down and sniffed {sidekick_name} all over, then gave one slow nod.} # page # img:ending-pet-sleigh-team # ending:pet-sleigh-team
 {~"Reindeer, meet your newest teammate. Mind the antlers, and mind the snacks." # voice:santa|"Nine reindeer, and now a {sidekick_pet}! Ten on the team. Somebody tell the sleigh to make room." # voice:santa}
-A tiny harness and a blue ribbon went around {sidekick_name}, who sat up front, in charge of the bell. That is why a sleigh with nine reindeer sometimes arrives with ten, and why one of them goes "{ad_sound}!" and works for {ad_food}.
+A tiny harness and a blue ribbon went around {sidekick_name}, who sat up front, in charge of the bell. That is why a sleigh with nine reindeer sometimes arrives with ten, and why one of them goes "{ad3("sound")}!" and works for {ad3("food")}.
 -> verdict
 
 === smells_like_adlib
-{~The sleigh had a little smell. Not a bad smell, exactly. A very specific smell of {ad_smell}.|Santa lifted his nose and sniffed the air for a long, long time. It smelled very strongly of {ad_smell}.} # page # img:ending-smells-like-adlib # ending:smells-like-adlib
-{~"Is that... {ad_smell}? In my sleigh? Who did that?" # voice:santa|"I have smelled many things in my line of work, but never exactly... that." # voice:santa}
-{hero_name} pointed at {sidekick_name}. {sidekick_name} pointed at {grownup_name}. {grownup_name} pointed at the {ad_animal}-shaped cloud. Santa laughed until the bells rang along, then bottled the smell, labeled it "{ad_smell}, Limited Edition," and shelved it next to the {ad_food}.
+{~The sleigh had a little smell. Not a bad smell, exactly. A very specific smell of {ad3("smell")}.|Santa lifted his nose and sniffed the air for a long, long time. It smelled very strongly of {ad3("smell")}.} # page # img:ending-smells-like-adlib # ending:smells-like-adlib
+{~"Is that... {ad3("smell")}? In my sleigh? Who did that?" # voice:santa|"I have smelled many things in my line of work, but never exactly... that." # voice:santa}
+{hero_name} pointed at {sidekick_name}. {sidekick_name} pointed at {grownup_name}. {grownup_name} pointed at the {ad3("animal")}-shaped cloud. Santa laughed until the bells rang along, then bottled the smell, labeled it "Christmas Eve Mystery, Limited Edition," and shelved it next to the {ad3("food")}.
 -> verdict
 
 === yeti_party
 {~Far below the sleigh, the whole mountain started to glow, and a drum began to pound.|On the snowy peak, a hundred furry yetis were stomping a beat that made the clouds wobble.} # page # img:ending-yeti-party # ending:yeti-party
-{~"Party! Party! Party at the mountain! The little ones must come!" # voice:yeti|"Dance! Dance! We have {ad_food} and it is very cold!" # voice:yeti}
+{~"Party! Party! Party at the mountain! The little ones must come!" # voice:yeti|"Dance! Dance! We have {ad3("food")} and it is very cold!" # voice:yeti}
 {~"Ten minutes, and not a second more!" # voice:santa|"Just one dance. Maybe two." # voice:santa}
-The yetis taught everyone the Glacier Shuffle, with {ad_food} for all. {satchel ? Items.cocoa_thermos:Nobody froze, because {item_name(Items.cocoa_thermos)} poured cocoa all night.|The band had an ice-drum and {ad_number} icicles for a xylophone.} At dawn, the biggest yeti hugged Santa so tightly his hat popped off.
-"{ad_exclamation} Come back next year!" # voice:yeti
+The yetis taught everyone the Glacier Shuffle, with {ad3("food")} for all. {satchel ? Items.cocoa_thermos:Nobody froze, because {item_name(Items.cocoa_thermos)} poured cocoa all night.|The band had an ice-drum and {ad3("number")} icicles for a xylophone.} At dawn, the biggest yeti hugged Santa so tightly his hat popped off.
+"{ad3("exclamation")} Come back next year!" # voice:yeti
 -> verdict
 
 === audit_passed
 {~A thin gray envelope fluttered down from the sky and landed in Santa's lap with a little stamp.|The accountant's stamp lit up in the dawn light and printed itself across the sky, big and clear.} # page # img:ending-audit-passed # ending:audit-passed
-{~"Presents delivered: all of them. Chimneys used: most of them. Cookies eaten: a respectful amount. AUDIT PASSED." # voice:accountant|"After a thorough review, I have found only {ad_number} small errors, and they are the nice kind. AUDIT PASSED." # voice:accountant}
-Santa read it twice, because nobody had ever passed that audit. Figgins fainted with joy, then fainted again, to be thorough. {hero_name} got {ad_number} tiny gold stars for neat work, and {sidekick_name} got one for loud work, with {ad_food} for everybody. It was all deductible.
+{~"Presents delivered: all of them. Chimneys used: most of them. Cookies eaten: a respectful amount. AUDIT PASSED." # voice:accountant|"After a thorough review, I have found only {ad3("number")} small errors, and they are the nice kind. AUDIT PASSED." # voice:accountant}
+Santa read it twice, because nobody had ever passed that audit. Figgins fainted with joy, then fainted again, to be thorough. {hero_name} got {ad3("number")} tiny gold stars for neat work, and {sidekick_name} got one for loud work, with {ad3("food")} for everybody. It was all deductible.
 -> verdict
 
 === grandmas_feast
 {~The sleigh landed on a roof that smelled of cinnamon and butter, and every window glowed warm.|Down the chimney of a little house drifted the smell of pie, and the reindeer turned toward it without being asked.} # page # img:ending-grandmas-feast # ending:grandmas-feast
 {~"You're late! Sit! I made too much, as usual!" # voice:narrator|"Come in, come in, all of you! There's a plate for everyone, and two for Santa!" # voice:narrator}
-Granny Frost's table groaned under pies, gravy, and a mountain of {ad_food}. Santa had three helpings, and {grownup_name} asked for "just a small piece" six times. Everyone did {ad_dance} with their mouths full.
+Granny Frost's table groaned under pies, gravy, and a mountain of {ad3("food")}. Santa had three helpings, and {grownup_name} asked for "just a small piece" six times. Everyone did {ad3("dance")} with their mouths full.
 -> verdict
 
 === santa_retires
@@ -119,15 +119,15 @@ Granny Frost's table groaned under pies, gravy, and a mountain of {ad_food}. San
 Everyone froze. Figgins dropped his clipboard, and a reindeer snorted candy cane crumbs.
 "Retire? Just kidding! Mostly. But hold the reins for a minute, {hero_name}." # voice:santa
 {hero_name} held them, and every reindeer perked up.
-"{ad_exclamation} Hold on to your hat!" # voice:reindeer
+"{ad3("exclamation")} Hold on to your hat!" # voice:reindeer
 -> verdict
 
 === golden_sock
 {~Something began to glow, like a night-light made of sunshine.|The sock glowed brighter, and brighter, until the whole roof was covered in warm golden light.} # page # img:ending-golden-sock # ending:golden-sock
 {~"The Golden Sock. Legend says it appears only once in a thousand years, to the nicest person on the sleigh." # voice:santa|"I have been told about this sock for centuries. I never believed it. And here it is, right in front of {hero_name}." # voice:santa}
 Figgins sparkled with happy tears, and the reindeer bowed.
-"{ad_exclamation} It is real!" # voice:elf
-Santa keeps it forever in a velvet box, next to his best slippers and a plate of {ad_food}.
+"{ad3("exclamation")} It is real!" # voice:elf
+Santa keeps it forever in a velvet box, next to his best slippers and a plate of {ad3("food")}.
 -> verdict
 
 === verdict
@@ -149,4 +149,13 @@ Santa keeps it forever in a velvet box, next to his best slippers and a plate of
     {~"Somebody call the newspapers. No, don't. They won't believe us." # voice:santa|"Your name goes in letters of gold at the top of the Nice List." # voice:santa}
 }
 {~Everybody, give Santa the biggest HO HO HO you can, and wave goodbye! # act|Everyone, shout HO HO HO so Santa can hear you at the North Pole! # act}
--> santa_letter
+~ leave_food = ad3("food")
+"Before I go, one last thing!" # voice:santa
+What will you leave out for Santa next year? # ask
+* [A plate of {leave_food}]
+    ~ leave = "food"
+* [Carrots for the reindeer]
+    ~ leave = "carrots"
+* [A really terrible joke]
+    ~ leave = "joke"
+- -> santa_letter

@@ -34,11 +34,11 @@ test('planPage order, sfx after line, act pause', () => {
     ],
   }))
   expect(steps).toEqual([
-    { kind: 'speak', text: 'Hi', voice: 'narrator' },
+    { kind: 'speak', text: 'Hi', voice: 'narrator', seg: 0, at: 0 },
     { kind: 'sfx', cue: 'bell' },
-    { kind: 'speak', text: 'Ho', voice: 'santa' },
-    { kind: 'pause', ms: 3000 },
-    { kind: 'speak', text: 'Yo', voice: 'narrator' },
+    { kind: 'speak', text: 'Ho', voice: 'santa', seg: 1, at: 0 },
+    { kind: 'pause', ms: 3000, seg: 1 },
+    { kind: 'speak', text: 'Yo', voice: 'narrator', seg: 2, at: 0 },
   ])
   expect(VOICE_STYLE.santa).toEqual({ pitch: 0.6, rate: 0.8 })
 })
@@ -71,4 +71,24 @@ test('chunkText splits long text at sentence ends', () => {
   const steps = planPage(page({ segments: [{ text: long, voice: 'santa', sfx: ['bell'], act: false }] }))
   expect(steps.filter((s) => s.kind === 'speak').length).toBe(chunks.length)
   expect(steps.at(-1)).toEqual({ kind: 'sfx', cue: 'bell' })
+  // chunk offsets point back into the segment text, for word highlighting
+  for (const st of steps) if (st.kind === 'speak') expect(long.slice(st.at, st.at! + st.text.length)).toBe(st.text)
+})
+
+test('word-tracking offsets hold on the real story', async () => {
+  const { walk } = await import('./walk')
+  const { randomSetup } = await import('../src/cast/pools')
+  for (let seed = 1; seed <= 40; seed++) {
+    for (const p of walk(randomSetup(), seed).pages) {
+      for (const st of planPage(p)) {
+        if (st.kind !== 'speak' || st.seg === undefined) continue
+        expect(p.segments[st.seg].text.slice(st.at, st.at! + st.text.length)).toBe(st.text)
+      }
+    }
+  }
+})
+
+test('chunks cover every character, even punctuation after a closing quote', () => {
+  const t = 'A squeaky "Mercy me!". The geese giggled.'
+  expect(chunkText(t).join(' ')).toBe(t)
 })

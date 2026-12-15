@@ -62,7 +62,7 @@ Everybody, flap your arms and shout "{ad_sound}!" # act
     }
     {age_of(role) == "pet": {who(role)} gave a joyful "{ad_sound}!" The geese did not like the competition, and honked back until nobody could hear anything. -> geese_after}
     {age_of(role) == "teen": {who(role)} said, "I am not doing a song," and sang one anyway, with {their(role)} eyes shut. The geese rated it three out of five. -> geese_after}
-    {~{who(role)} started a song, but the wind blew {their(role)} voice away, and what came out was a squeaky "{ad_exclamation}". The geese giggled behind their wings.|{who(role)} did a big happy dance, tripped on a sack, and slid under Santa's seat. The geese applauded, as if that was the best part.|{who(role)} began to sing, and a goose joined in from the wrong key. {who(role)} tried to match it, then the other way, and the whole song wobbled to a stop.} # sfx:raspberry
+    {~{who(role)} started a song, but the wind blew {their(role)} voice away, and what came out was a squeaky "{ad_exclamation}" instead. The geese giggled behind their wings.|{who(role)} did a big happy dance, tripped on a sack, and slid under Santa's seat. The geese applauded, as if that was the best part.|{who(role)} began to sing, and a goose joined in from the wrong key. {who(role)} tried to match it, then the other way, and the whole song wobbled to a stop.} # sfx:raspberry
     -> geese_after
 }
 {passed:

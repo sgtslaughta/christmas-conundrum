@@ -14,10 +14,10 @@ const ADLIB_LABELS: Record<AdlibKey, [string, string]> = {
   food: ['A food', 'any kind!'],
   animal: ['An animal', 'any animal at all'],
   sound: ['A sound', 'like honk or splat'],
-  place: ['A place', 'like "the attic"'],
+  place: ['A place', 'like “the attic”'],
   adjective: ['A describing word', 'like squishy or sparkly'],
   number: ['A number', 'any number, even a silly one'],
-  exclamation: ['Something to shout', 'like "Holy hot cocoa!"'],
+  exclamation: ['Something to shout', 'like “Holy hot cocoa!”'],
   smell: ['A smell', 'pleasant or yucky'],
   dance: ['A dance', 'e.g. the chicken dance'],
 }
@@ -148,7 +148,7 @@ export default function CastForm({ initial, onSubmit }: { initial: Setup | null;
               <div role="group" aria-label="Sidekick kind" className="flex gap-2">
                 {(['person', 'pet'] as const).map((k) => (
                   <button key={k} type="button" aria-pressed={sidekick.kind === k} onClick={() => setCast('sidekick', { kind: k })}
-                    className={`flex-1 rounded-full border-2 px-3 py-1 font-display text-sm ${sidekick.kind === k ? 'border-gilt bg-berry text-parchment' : 'border-ink/20 bg-white/30'}`}>
+                    className={`flex-1 min-h-11 rounded-full border-2 px-3 py-1 font-display text-sm ${sidekick.kind === k ? 'border-gilt bg-berry text-parchment' : 'border-ink/20 bg-white/30'}`}>
                     {k === 'person' ? '🧑 Person' : '🐾 Pet'}
                   </button>
                 ))}
@@ -188,7 +188,7 @@ export default function CastForm({ initial, onSubmit }: { initial: Setup | null;
 
           {err && <p role="alert" className="text-center text-lg font-bold text-berry">{err}</p>}
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <button type="button" className="underline" onClick={clear}>Clear</button>
+            <button type="button" className="min-h-11 px-2 underline" onClick={clear}>Clear</button>
             <button type="submit" className="btn-gilt text-lg">Start the Story</button>
           </div>
         </div>

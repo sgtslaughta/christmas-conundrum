@@ -42,6 +42,9 @@ export default function App() {
   const [screen, setScreen] = useState<Screen>(() =>
     setup ? 'book' : location.search.includes('form') || saved() ? 'form' : 'cover',
   )
+  useEffect(() => {
+    scrollTo(0, 0)
+  }, [screen]) // each screen opens at its top (End used to open mid-page)
   const spread = useMedia('(min-width: 900px)')
   const reduced = !!useReducedMotion()
   const narrator = useMemo(() => createNarrator(), [])
@@ -80,7 +83,7 @@ export default function App() {
       <CastForm
         initial={setup ?? saved()}
         onSubmit={(s) => {
-          history.replaceState(null, '', '#' + encodeSetup(s))
+          history.replaceState(null, '', location.pathname + '#' + encodeSetup(s))
           setSetup(s)
           story.start(s)
           setScreen('book')
@@ -96,7 +99,7 @@ export default function App() {
           snap={snap}
           onAgain={() => {
             const s = { ...setup, seed: newSeed() }
-            history.replaceState(null, '', '#' + encodeSetup(s))
+            history.replaceState(null, '', location.pathname + '#' + encodeSetup(s))
             setSetup(s)
             story.start(s)
             setScreen('book')
@@ -130,15 +133,15 @@ export default function App() {
       {current === 0 && dedicationLine(setup.dedication) && (
         <p className="mb-2 text-center font-display text-lg text-berry italic">{dedicationLine(setup.dedication)}</p>
       )}
-      <Book pages={pages} current={current} spread={spread} reduced={reduced} onChoose={story.choose} onFlip={flip} />
-      {story.done && current === pages.length - 1 && (
-        <div className="mt-6 text-center">
-          <button type="button" className="btn-gilt text-lg" onClick={() => {
-              narr.stop()
-              setScreen('end')
-            }}>The End</button>
-        </div>
-      )}
+      <Book
+        pages={pages}
+        current={current}
+        spread={spread}
+        reduced={reduced}
+        onChoose={story.choose}
+        onFlip={flip}
+        onEnd={story.done ? () => { narr.stop(); setScreen('end') } : undefined}
+      />
       <Satchel snap={snap} setup={setup} />
     </main>
     {print}

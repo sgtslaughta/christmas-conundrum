@@ -12,10 +12,11 @@ export default function StoryMap({ visited }: { visited: string[] }) {
       viewBox="-4 6 108 90"
       role="img"
       aria-label={`Story map: you visited ${names.join(', ') || 'nothing yet'}`}
-      className="mx-auto h-auto w-full max-w-3xl"
+      className="mx-auto h-auto w-full max-w-xl"
     >
       <defs>
-        <filter id="fog"><feGaussianBlur stdDeviation="1.2" /></filter>
+        {/* generous filter region: the default 10% margin clips the blur into a square */}
+        <filter id="fog" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="1.2" /></filter>
       </defs>
       {map.edges.map(([a, b]) => {
         const lit = seen.has(a) && seen.has(b)

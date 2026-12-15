@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import StoryMap from './StoryMap'
+import Snow from './Snow'
 import endings from '../data/endings.json'
 import { playSfx } from '../audio/sfx'
 import { foundEndings, recordEnding } from '../endings/collection'
@@ -12,16 +13,20 @@ interface Props {
 }
 
 export default function EndSpread({ snap, onAgain, onNewCast }: Props) {
-  const [found, setFound] = useState<string[]>([])
+  const [before] = useState(foundEndings) // read at render, before the effect records this ending
+  const [found, setFound] = useState(before)
+  const fresh = !!snap.ending && !before.includes(snap.ending) // unlocked an ending never seen before
   const [copied, setCopied] = useState(false)
   const url = useRef<HTMLInputElement>(null)
   const [noClip, setNoClip] = useState(false)
   const title = endings.find((e) => e.id === snap.ending)?.title
 
   useEffect(() => {
-    setFound(snap.ending ? recordEnding(snap.ending) : foundEndings())
-    void playSfx('book-close')
-  }, [snap.ending])
+    if (snap.ending) setFound(recordEnding(snap.ending))
+    void playSfx('book-close').then(() => {
+      if (fresh) void playSfx('golden-chime')
+    })
+  }, [snap.ending, fresh])
 
   const share = async () => {
     try {
@@ -36,10 +41,23 @@ export default function EndSpread({ snap, onAgain, onNewCast }: Props) {
 
   return (
     <main className="relative mx-auto max-w-3xl px-4 py-10 text-center text-parchment">
+      <Snow />
       <h1 className="font-display text-4xl font-bold text-gilt drop-shadow sm:text-5xl">The End</h1>
       {title && <h2 className="mt-3 font-display text-2xl">{title}</h2>}
-      <p className="mt-2 text-xl" aria-live="polite">
-        You found ending {found.length} of {endings.length}!
+      {snap.ending && (
+        <img
+          src={`${import.meta.env.BASE_URL}art/ending-${snap.ending}.webp`}
+          alt=""
+          className="cover-art gilt-border mx-auto mt-4 block aspect-[3/4] max-h-[40dvh] w-auto rounded-sm object-cover"
+          onError={(e) => (e.currentTarget.hidden = true)}
+        />
+      )}
+      <p className="mt-2 text-xl text-balance" aria-live="polite">
+        {found.length === endings.length
+          ? `Every ending found, all ${endings.length}! Santa is very impressed.`
+          : fresh
+            ? `A brand-new ending! That makes ${found.length} of ${endings.length}.`
+            : `You've found ${found.length} of ${endings.length} endings. Read again to find another!`}
       </p>
       <ul className="mx-auto mt-4 flex max-w-xl flex-wrap justify-center gap-2 text-sm">
         {endings.map((e) => {
@@ -47,6 +65,7 @@ export default function EndSpread({ snap, onAgain, onNewCast }: Props) {
           return (
             <li key={e.id} className={`rounded-full border px-3 py-1 ${on ? 'border-gilt bg-gilt/20 text-gilt' : 'border-parchment/30 opacity-60'}`}>
               {on ? e.title : '???'}
+              {on && fresh && e.id === snap.ending && <span className="pop ml-1.5 rounded-full bg-berry px-1.5 font-display text-[0.7em] text-parchment">New!</span>}
             </li>
           )
         })}

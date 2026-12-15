@@ -12,21 +12,21 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
           <h1 className="font-display text-3xl leading-tight font-bold text-berry sm:text-5xl">
             The Christmas Conundrum
           </h1>
-          <div className="gilt-border w-full max-w-sm overflow-hidden bg-holly/10">
-            {broken ? (
-              <div className="flex h-[45dvh] flex-col items-center justify-center gap-3 bg-holly/15 p-6">
-                <span className="text-7xl" aria-hidden="true">❄️</span>
-                <span className="font-display text-xl text-holly">The Christmas Conundrum</span>
-              </div>
-            ) : (
-              <img
-                src={import.meta.env.BASE_URL + 'art/cover.webp'}
-                alt="Storybook cover: a snowy Christmas scene"
-                className="mx-auto block max-h-[45dvh] w-auto object-contain"
-                onError={() => setBroken(true)}
-              />
-            )}
-          </div>
+          {broken ? (
+            <div className="gilt-border flex h-[45dvh] w-full max-w-sm flex-col items-center justify-center gap-3 bg-holly/15 p-6">
+              <span className="text-7xl" aria-hidden="true">❄️</span>
+              <span className="font-display text-xl text-holly">The Christmas Conundrum</span>
+            </div>
+          ) : (
+            // The cover art paints its own gilded frame, so no extra border here.
+            <img
+              src={import.meta.env.BASE_URL + 'art/cover.webp'}
+              fetchPriority="high"
+              alt="Storybook cover: a family in winter coats watches a sleigh crash onto their snowy roof"
+              className="cover-art mx-auto block aspect-[3/4] max-h-[48dvh] w-auto max-w-full rounded-sm object-contain"
+              onError={() => setBroken(true)}
+            />
+          )}
           <p className="text-xl text-ink italic sm:text-2xl">A Choose-Your-Own Christmas Story</p>
           <button type="button" className="btn-gilt text-lg" onClick={onBegin}>
             Begin

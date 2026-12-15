@@ -9,10 +9,10 @@
   .print-sheet:last-child { break-after: auto; }
   .print-cover, .print-dedication { text-align: center; }
   .print-cover h1 { font-family: var(--font-display); font-size: 32pt; margin: 0 0 12mm; }
-  .print-cover img { max-height: 200mm; max-width: 100%; }
+  .print-cover img { max-height: 200mm; max-width: 100%; margin: 0 auto; }
   .print-dedication p { font-size: 20pt; padding-top: 80mm; }
   .print-art { height: 90mm; margin-bottom: 6mm; }
-  .print-art img, .print-art figure { max-height: 90mm; width: 100%; height: 100%; object-fit: contain; box-shadow: none; }
+  .print-art img, .print-art figure { max-height: 90mm; width: 100%; height: 100%; object-fit: contain; box-shadow: none; border: 0; outline: 0; background: none; }
   .print-sheet h2 { font-family: var(--font-display); font-size: 16pt; margin: 0 0 3mm; }
   .print-sheet p { margin: 0 0 3mm; }
 }

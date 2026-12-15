@@ -1,0 +1,117 @@
+/* Setup form: fields, selects, dice caps, toggles, portrait picker, opened dropdown list */
+/* Form controls */
+/* Form fields: warm pressed paper with a gilt rule; focus wraps a candy-cane stripe down the left edge */
+.field {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  color: var(--color-ink);
+  background:
+    linear-gradient(var(--color-berry), var(--color-berry)) left / 0 100% no-repeat,
+    linear-gradient(180deg, #fffaf0, #fbf1dc);
+  border: 1.5px solid rgb(201 162 39 / 0.75);
+  border-radius: 10px;
+  padding: 0.4em 0.7em;
+  min-height: 2.75rem; /* 44px touch target */
+  box-shadow: inset 0 2px 3px rgb(80 50 10 / 0.12), 0 1px 0 rgb(255 255 255 / 0.7);
+  transition: border-color 0.15s, box-shadow 0.15s, background-size 0.2s, padding 0.2s;
+}
+.field::placeholder { color: rgb(59 42 26 / 0.4); font-style: italic; }
+.field:hover { border-color: var(--color-gilt); }
+.field:focus-visible {
+  outline: none;
+  border-color: var(--color-berry);
+  padding-left: 1em;
+  background:
+    repeating-linear-gradient(135deg, var(--color-berry) 0 5px, #fffaf0 5px 10px) left / 6px 100% no-repeat,
+    linear-gradient(180deg, #fffaf0, #fbf1dc);
+  box-shadow: inset 0 2px 3px rgb(80 50 10 / 0.12), 0 0 0 3px rgb(201 162 39 / 0.45);
+}
+.field[aria-invalid] { border-color: var(--color-berry); box-shadow: 0 0 0 3px rgb(155 29 32 / 0.25); }
+/* Selects: no native chrome; a gilt chevron with a tiny star */
+.field.select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 2.2em;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8851c' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 0.6em center / 1em no-repeat,
+    linear-gradient(180deg, #fffaf0, #fbf1dc);
+}
+.field.select:focus-visible { padding-left: 0.7em; }
+/* Field + dice joined into one widget: the dice is a gilt end cap */
+.field-group { display: flex; min-width: 0; }
+.field-group .field { border-top-right-radius: 0; border-bottom-right-radius: 0; border-right: 0; }
+.field-group .dice { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.dice {
+  flex: none;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 0.6em;
+  color: var(--color-parchment);
+  background: linear-gradient(180deg, #d9b443, #a8851c);
+  border: 1.5px solid #a8851c;
+  border-radius: 10px;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
+}
+.dice:hover { background: linear-gradient(180deg, #e4c257, #b8921f); }
+.dice:focus-visible { outline: 3px solid var(--color-gilt); outline-offset: 2px; }
+/* Two-way pill toggle (sidekick Person / Pet) */
+.toggle { display: flex; padding: 0.25rem; border-radius: 999px; background: rgb(59 42 26 / 0.08); border: 1.5px solid rgb(201 162 39 / 0.6); }
+.toggle button {
+  min-height: 2.25rem; /* 36px button in a 44px pill; clears the 24px WCAG minimum */
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.toggle button[aria-pressed='true'] { color: var(--color-parchment); background: var(--color-berry); box-shadow: 0 2px 6px -2px rgb(100 10 10 / 0.6); }
+.toggle button:focus-visible { outline: 3px solid var(--color-gilt); outline-offset: 1px; }
+
+
+/* Dice buttons tumble when pressed */
+.dice { display: grid; place-items: center; transition: background-color 0.15s; }
+.dice .die { transition: rotate 0.35s cubic-bezier(.3,1.6,.5,1); }
+.dice:hover .die { rotate: 20deg; }
+.dice:active .die, .fill-all:active .die { rotate: 200deg; }
+.fill-all .die { transition: rotate 0.35s cubic-bezier(.3,1.6,.5,1); }
+.fill-all:hover .die { rotate: -20deg; }
+@media (prefers-reduced-motion: reduce) { .dice .die, .fill-all .die { transition: none; } }
+
+/* Portrait picker: tap a face; the chosen one lifts and gets a gilt halo */
+.look { border-radius: 999px; cursor: pointer; opacity: 0.6; filter: saturate(0.6); transition: opacity 0.2s, filter 0.2s, transform 0.25s cubic-bezier(.3,1.6,.5,1); }
+.look:hover { opacity: 0.9; filter: none; transform: translateY(-2px); }
+.look.on { opacity: 1; filter: none; transform: scale(1.12); box-shadow: 0 0 0 3px var(--color-gilt), 0 0 14px 2px rgb(201 162 39 / 0.6); }
+.look:focus-visible { outline: 3px solid var(--color-berry); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .look { transition: none; } }
+
+/* Opened dropdown list, themed where the browser supports customizable selects (Chrome 135+); native list elsewhere */
+@supports (appearance: base-select) {
+  .field.select, .tool-select, .field.select::picker(select), .tool-select::picker(select) { appearance: base-select; }
+  .field.select, .tool-select { display: flex; align-items: center; }
+  .field.select::picker-icon { display: none; } /* the gilt chevron is drawn in the background */
+  .field.select::picker(select), .tool-select::picker(select) {
+    margin-block: 0.3rem;
+    padding: 0.3rem;
+    border: 1.5px solid var(--color-gilt);
+    border-radius: 12px;
+    background: linear-gradient(180deg, #fffaf0, #f6e8c6);
+    box-shadow: 0 12px 28px -8px rgb(40 20 0 / 0.5);
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    transition: opacity 0.15s, translate 0.15s, overlay 0.15s allow-discrete, display 0.15s allow-discrete;
+  }
+  .field.select:open::picker(select), .tool-select:open::picker(select) { opacity: 1; translate: 0 0; }
+  @starting-style {
+    .field.select:open::picker(select), .tool-select:open::picker(select) { opacity: 0; translate: 0 -4px; }
+  }
+  .field.select option, .tool-select option { padding: 0.5rem 0.75rem; border-radius: 8px; min-height: 2.5rem; cursor: pointer; }
+  .field.select option:hover, .tool-select option:hover,
+  .field.select option:focus-visible, .tool-select option:focus-visible { background: rgb(201 162 39 / 0.25); outline: none; }
+  .field.select option:checked, .tool-select option:checked { background: var(--color-berry); color: var(--color-parchment); font-weight: 700; }
+  .field.select option::checkmark, .tool-select option::checkmark { content: '✦'; color: var(--color-gilt); }
+}

@@ -1,4 +1,5 @@
 import ItemIcon from './ItemIcon'
+import Die from './Die'
 import { useState } from 'react'
 import items from '../data/items.json'
 import type { ItemDef, StatName } from '../types'
@@ -23,8 +24,8 @@ export default function ItemDraw({ label, value, onChange }: { label: string; va
   return (
     <fieldset className="flex flex-col gap-2">
       <legend className="flex w-full items-center justify-between font-display text-sm text-holly">
-        <span>{label}: pick a starting item</span>
-        <button type="button" className="dice" aria-label={`Draw new items for the ${label.toLowerCase()}`} onClick={() => setCards(draw(value))}>🎲</button>
+        <span>Pick a starting item<span className="sr-only"> for the {label.toLowerCase()}</span></span>
+        <button type="button" className="dice" aria-label={`Draw new items for the ${label.toLowerCase()}`} onClick={() => setCards(draw(value))}><Die /></button>
       </legend>
       {cards.map((v) => {
         const it = ITEMS.find((i) => i.value === v)!
@@ -35,8 +36,9 @@ export default function ItemDraw({ label, value, onChange }: { label: string; va
             type="button"
             aria-pressed={on}
             onClick={() => onChange(v)}
-            className={`flex items-start gap-3 rounded-md border-2 p-2 text-left transition-colors focus-visible:outline-3 focus-visible:outline-gilt ${on ? 'border-gilt bg-gilt/25 shadow-[0_0_10px_rgb(201_162_39/0.7)]' : 'border-ink/20 bg-white/30 hover:border-gilt/70'}`}
+            className={`relative flex items-start gap-3 rounded-md border-2 p-2 text-left transition-colors focus-visible:outline-3 focus-visible:outline-gilt ${on ? 'border-gilt bg-gilt/25 shadow-[0_0_10px_rgb(201_162_39/0.7)]' : 'border-ink/20 bg-white/30 hover:border-gilt/70'}`}
           >
+            {on && <span className="pop absolute -top-2 -right-2 grid h-6 w-6 place-items-center rounded-full bg-holly text-parchment shadow" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>}
             <ItemIcon id={it.id} emoji={it.emoji} className="h-14 w-14 shrink-0" />
             <span className="flex flex-col text-sm leading-snug">
               <strong className="text-base">{it.name}</strong>

@@ -48,6 +48,7 @@ test('decode rejects malformed shapes', () => {
   expect(bad((c) => (c.cast.grownup.age = 'ancient'))).toBeNull()
   expect(bad((c) => (c.adlibs.food = 5))).toBeNull()
   expect(bad((c) => (c.cast.sidekick.petType = 'dragon'))).toBeNull()
+  expect(bad((c) => (c.cast.sidekick.petType = 'goat'))?.cast.sidekick.petType).toBe('dog') // retired pet: old links still open
   expect(bad((c) => (c.cast.hero.startItem = 1.5))).toBeNull()
   expect(bad((c) => (c.cast.hero.startItem = 999))).toBeNull()
   expect(bad((c) => (c.seed = 0.5))).toBeNull()

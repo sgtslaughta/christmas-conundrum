@@ -3,4 +3,5 @@
 @import "@fontsource/im-fell-english/400.css";
 @import "@fontsource/im-fell-english/400-italic.css";
 @import "./theme.css";
+@import "./form.css";
 @import "./print.css";

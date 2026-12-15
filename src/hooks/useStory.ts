@@ -53,5 +53,6 @@ export function useStory() {
     }
   }, [pages, current])
 
-  return { pages, snap, done, current, setCurrent, start, choose }
+  const peek = useCallback((index: number) => eng.current?.peek(index) ?? [], [])
+  return { pages, snap, done, current, setCurrent, start, choose, peek }
 }

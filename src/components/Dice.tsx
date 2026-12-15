@@ -57,12 +57,25 @@ export default function Dice({ roll, active }: { roll: Roll; active: boolean }) 
         {/* Done always shows the real value: a stray shuffle tick can land after the roll ends. */}
         {phase === 'idle' ? '🎲' : <Face n={phase === 'done' ? roll.value : face} />}
       </motion.span>
-      <span className="text-sm">
-        <span aria-hidden="true">{STAT[roll.stat]}</span> {roll.stat}
+      <span className="text-sm leading-tight">
+        <span className="block capitalize">
+          <span aria-hidden="true">{STAT[roll.stat]}</span> {roll.stat} roll
+        </span>
         {phase === 'done' && (
-          <strong role="status" className={`ml-2 font-display ${roll.success ? 'text-holly' : 'text-berry'}`}>
-            {roll.success ? 'Success!' : 'Oops!'}
-          </strong>
+          <span className="flex flex-col">
+            {roll.bonus !== undefined && roll.target !== undefined && (
+              // The maths, so kids see their power counted: 🎲 3 + 🧠 4 = 7 (needed 7)
+              <span className="text-sm tabular-nums" aria-label={`Rolled ${roll.value} plus ${roll.stat} ${roll.bonus} makes ${roll.value + roll.bonus}. Needed ${roll.target}.`}>
+                <span aria-hidden="true">
+                  🎲 {roll.value} + {STAT[roll.stat]} {roll.bonus} = <strong>{roll.value + roll.bonus}</strong>
+                  <span className="text-ink/60"> (needed {roll.target})</span>
+                </span>
+              </span>
+            )}
+            <strong role="status" className={`pop self-start font-display text-base ${roll.success ? 'text-holly' : 'text-berry'}`}>
+              {roll.success ? 'It worked!' : 'Not quite, but what a try!'}
+            </strong>
+          </span>
         )}
       </span>
     </div>

@@ -12,7 +12,7 @@ export default function StoryMap({ visited }: { visited: string[] }) {
       viewBox="-4 6 108 90"
       role="img"
       aria-label={`Story map: you visited ${names.join(', ') || 'nothing yet'}`}
-      className="mx-auto h-auto w-full max-w-xl"
+      className="mx-auto h-auto max-h-[38dvh] w-full max-w-xl"
     >
       <defs>
         {/* generous filter region: the default 10% margin clips the blur into a square */}
@@ -33,11 +33,14 @@ export default function StoryMap({ visited }: { visited: string[] }) {
       })}
       {map.nodes.map((n) => {
         const on = seen.has(n.id)
+        // Main row alternates labels above/below; below-labels on the right half end at their dot so they never collide.
+        const above = n.y < 50 || (n.y === 50 && row.indexOf(n.id) % 2 === 1)
+        const right = !above && n.x > 65
         return (
           <g key={n.id} opacity={on ? 1 : 0.3} filter={on ? undefined : 'url(#fog)'}>
             <circle cx={n.x} cy={n.y} r={2.6} fill={on ? '#c9a227' : '#f4e9d0'} stroke="#3b2a1a" strokeWidth={0.4} />
             {on && (
-              <text x={n.x} y={n.y + (n.x > 90 ? 14 : n.y < 50 || (n.y === 50 && row.indexOf(n.id) % 2) ? -5 : 8)} textAnchor={n.x > 90 ? 'end' : 'middle'} fontSize={3.1} fill="#f4e9d0" fontFamily="var(--font-display)">
+              <text x={right ? n.x + 2.5 : n.x} y={n.y + (above ? -5 : 8)} textAnchor={right ? 'end' : 'middle'} fontSize={3.1} fill="#f4e9d0" fontFamily="var(--font-display)">
                 {n.label}
               </text>
             )}

@@ -14,8 +14,6 @@ interface Props {
   onChoose: (pageId: number, i: number) => void
   /** Reader flipped (drag/click/buttons): index of the story page now showing. */
   onFlip: (i: number) => void
-  /** Story finished: on the last page the Next button becomes "The End". */
-  onEnd?: () => void
 }
 
 /** Missing img (rare take-swap pages) falls back to the nearest earlier page's art. */
@@ -24,12 +22,12 @@ const imgFor = (pages: StoryPage[], i: number) => {
 }
 
 const NO_STYLE = {}
-// ~9.5rem = toolbar + page-turn row. Re-read on orientation change (book remounts via key).
+// ~7rem / 120px = bottom dock + padding. Re-read on orientation change (book remounts via key).
 const portraitHeight = () =>
-  typeof window === 'undefined' ? 620 : Math.round(400 * Math.min(2, Math.max(1.3, (innerHeight - 160) / Math.min(innerWidth - 16, 520))))
+  typeof window === 'undefined' ? 620 : Math.round(400 * Math.min(2, Math.max(1.3, (innerHeight - 120) / Math.min(innerWidth - 16, 520))))
 type FlipProps = React.ComponentProps<typeof HTMLFlipBook>
 
-export default function Book({ pages, current, spread, reduced, onChoose, onFlip, onEnd }: Props) {
+export default function Book({ pages, current, spread, reduced, onChoose, onFlip }: Props) {
   const book = useRef<{ pageFlip(): { getCurrentPageIndex(): number; flip(n: number): void } | undefined } | null>(null)
   const shown = useRef(current) // story page currently displayed; survives remounts
   const cur = useRef(current)
@@ -86,27 +84,6 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
     [pages, current, spread, onChoose],
   )
 
-  // Visible page-turn row: page corners and drag alone are undiscoverable for little readers.
-  const nav = (
-    <nav aria-label="Turn the page" className="mt-3 flex items-center justify-center gap-5">
-      <button type="button" className="btn-gilt !px-5 text-sm" disabled={current === 0} onClick={() => onFlip(current - 1)} aria-label="Previous page">
-        ‹ Back
-      </button>
-      <span className="min-w-16 text-center font-display text-sm text-gilt" aria-live="polite">
-        ~ {current + 1} ~
-      </span>
-      {onEnd && current === pages.length - 1 ? (
-        <button type="button" className="btn-gilt the-end pop !px-5 text-sm" onClick={onEnd}>
-          The End <span aria-hidden="true">✦</span>
-        </button>
-      ) : (
-        <button type="button" className="btn-gilt !px-5 text-sm" disabled={current >= pages.length - 1} onClick={() => onFlip(current + 1)} aria-label="Next page">
-          Next ›
-        </button>
-      )}
-    </nav>
-  )
-
   if (reduced) {
     const p = pages[current]
     return (
@@ -125,14 +102,13 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
             </motion.div>
           </AnimatePresence>
         </div>
-        {nav}
       </div>
     )
   }
 
   return (
     // Spread is 3:2; cap width by viewport height so the whole page (and its choices) fits on screen.
-    <div className={`mx-auto w-full ${spread ? 'max-w-[min(1240px,calc((100dvh-9.5rem)*1.5))]' : 'max-w-[1240px]'}`}>
+    <div className={`mx-auto w-full ${spread ? 'max-w-[min(1240px,calc((100dvh-7rem)*1.5))]' : 'max-w-[1240px]'}`}>
       <HTMLFlipBook
         {...(flipProps as FlipProps)}
         key={`${pages.length}${spread}${upright}`}
@@ -152,7 +128,6 @@ export default function Book({ pages, current, spread, reduced, onChoose, onFlip
       >
         {items}
       </HTMLFlipBook>
-      {nav}
     </div>
   )
 }

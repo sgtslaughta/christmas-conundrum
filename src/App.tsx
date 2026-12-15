@@ -12,8 +12,10 @@ import { decodeSetup, encodeSetup, isValidSetup } from './cast/hash'
 import { dedicationLine } from './cast/dedication'
 import { normalizeSetup } from './cast/pools'
 import { createNarrator } from './audio/narrator'
+import { onKokoro } from './audio/kokoro'
 import { loadJSON } from './hooks/useLocalStorage'
 import { useMedia } from './hooks/useMedia'
+import { CastContext } from './cast/CastContext'
 import { useNarration } from './hooks/useNarration'
 import { useStory } from './hooks/useStory'
 import type { Setup } from './types'
@@ -37,7 +39,7 @@ const fromHash = (): Setup | null => {
 
 export default function App() {
   const story = useStory()
-  const { pages, snap, current, setCurrent } = story
+  const { pages, snap, current, setCurrent, peek } = story
   const [setup, setSetup] = useState<Setup | null>(fromHash)
   const [screen, setScreen] = useState<Screen>(() =>
     setup ? 'book' : location.search.includes('form') || saved() ? 'form' : 'cover',
@@ -48,6 +50,9 @@ export default function App() {
   const spread = useMedia('(min-width: 900px)')
   const reduced = !!useReducedMotion()
   const narrator = useMemo(() => createNarrator(), [])
+  useEffect(() => {
+    if (setup) narrator.setCast(setup.cast)
+  }, [narrator, setup])
 
   useEffect(() => {
     if (setup && !pages.length) story.start(setup)
@@ -55,6 +60,18 @@ export default function App() {
 
   const auto = useCallback((i: number) => setCurrent(i), [setCurrent])
   const narr = useNarration(narrator, pages, current, auto)
+  // Neural voice: render the open page (and the next two) in the background so read-aloud starts at once.
+  useEffect(() => {
+    // Pages past the next choice don't exist yet, so this reaches at most to it.
+    const go = () => {
+      pages.slice(current, current + 3).forEach((p) => narrator.prefetch(p))
+      // Choices waiting: peek each branch and warm its opening lines, so the page after any pick speaks at once.
+      const last = pages[pages.length - 1]
+      if (last && last.chosen === undefined) for (const c of last.choices) peek(c.index).slice(0, 1).forEach((p) => narrator.prefetch(p, 2))
+    }
+    go()
+    return onKokoro(go)
+  }, [narrator, pages, current, peek])
   const flip = useCallback(
     (i: number) => {
       if (i < 0 || i >= pages.length) return
@@ -92,18 +109,22 @@ export default function App() {
     )
   }
   const print = <PrintView pages={pages} setup={setup} />
+  /** Same cast, fresh seed: a different opening, different jokes, different twists. */
+  function again() {
+    if (!setup) return
+    narr.stop()
+    const s = { ...setup, seed: newSeed() }
+    history.replaceState(null, '', location.pathname + '#' + encodeSetup(s))
+    setSetup(s)
+    story.start(s)
+    setScreen('book')
+  }
   if (screen === 'end') {
     return (
       <>
         <EndSpread
           snap={snap}
-          onAgain={() => {
-            const s = { ...setup, seed: newSeed() }
-            history.replaceState(null, '', location.pathname + '#' + encodeSetup(s))
-            setSetup(s)
-            story.start(s)
-            setScreen('book')
-          }}
+          onAgain={again}
           onNewCast={() => {
             history.replaceState(null, '', location.pathname)
             setScreen('form')
@@ -114,10 +135,15 @@ export default function App() {
     )
   }
 
+  const end = story.done ? () => { narr.stop(); setScreen('end') } : undefined
   return (
-    <>
-    <main className="relative min-h-screen px-2 pb-16 sm:px-6">
+    <CastContext.Provider value={setup}>
+    <main className="relative min-h-screen px-2 pt-2 pb-24 sm:px-6 sm:pt-4">
       <Snow />
+      {current === 0 && dedicationLine(setup.dedication) && (
+        <p className="mb-2 text-center font-display text-lg text-berry italic">{dedicationLine(setup.dedication)}</p>
+      )}
+      <Book pages={pages} current={current} spread={spread} reduced={reduced} onChoose={story.choose} onFlip={flip} />
       <Controls
         narrator={narrator}
         mode={narr.mode}
@@ -129,22 +155,16 @@ export default function App() {
           history.replaceState(null, '', location.pathname)
           setScreen('form')
         }}
-      />
-      {current === 0 && dedicationLine(setup.dedication) && (
-        <p className="mb-2 text-center font-display text-lg text-berry italic">{dedicationLine(setup.dedication)}</p>
-      )}
-      <Book
-        pages={pages}
-        current={current}
-        spread={spread}
-        reduced={reduced}
-        onChoose={story.choose}
+        // Mid-story, ask first: a stray tap shouldn't throw away an adventure.
+        onNewStory={() => (current === 0 || confirm('Start a brand-new story with the same cast? This one will end.')) && again()}
+        page={current}
+        pages={pages.length}
         onFlip={flip}
-        onEnd={story.done ? () => { narr.stop(); setScreen('end') } : undefined}
+        onEnd={end}
+        satchel={<Satchel snap={snap} setup={setup} />}
       />
-      <Satchel snap={snap} setup={setup} />
     </main>
     {print}
-    </>
+    </CastContext.Provider>
   )
 }

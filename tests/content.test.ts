@@ -13,7 +13,7 @@ const STORY_READY = endings.length > 0
 // Length guards for the short book (trim plan): read-aloud in ~10 minutes. Words use the first value of each adlib pool.
 const MAX_PAGES = 16
 const MAX_WORDS = 1500
-const MAX_CHOICES = 7
+const MAX_CHOICES = 8
 const MAX_ROLLS = 3
 const MAX_PAGE_WORDS = 150
 const STUB_WORDS = 25
@@ -108,8 +108,8 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
   })
   it('every scene image is displayed somewhere', () => {
     const shown = new Set(all().flatMap((r) => r.pages.map((p) => p.img)))
-    // cover is shown by the title screen, not a story page
-    const unseen = images.filter((i) => i.kind === 'scene' && i.id !== 'cover' && !shown.has(i.id)).map((i) => i.id)
+    // cover (print) and welcome-storybook (splash) live outside the story pages
+    const unseen = images.filter((i) => i.kind === 'scene' && !['cover', 'welcome-storybook'].includes(i.id) && !shown.has(i.id)).map((i) => i.id)
     expect(unseen, 'scene images never displayed').toEqual([])
   })
   it('voice lines hold only quoted speech', () => {
@@ -119,8 +119,8 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
       for (const line of readFileSync(f, 'utf8').split('\n')) {
         const m = line.match(/^(.*?)#\s*voice:/)
         if (!m) continue
-        // drop quoted speech and shuffle/logic syntax, then require no words left
-        const rest = m[1].replace(/"[^"]*"/g, '').replace(/[{}|~<>-]|[a-z_]+\s*:|\bnot\b|\bor\b|\band\b|[A-Za-z_.]+\s*[=!]=\s*\w+|\w+\([^)]*\)/g, '').replace(/[\s,.!?—…]/g, '')
+        // ad-lib calls ({ad("food")}) count as words inside the quote; drop quoted speech and shuffle/logic syntax, then require no words left
+        const rest = m[1].replace(/\{ad3?\("\w+"\)\}/g, 'X').replace(/"[^"]*"/g, '').replace(/[{}|~<>-]|[a-z_]+\s*:|\bnot\b|\bor\b|\band\b|[A-Za-z_.]+\s*[=!]=\s*\w+|\w+\([^)]*\)/g, '').replace(/[\s,.!?—…]/g, '')
         if (rest) bad.push(`${f}: ${line.trim()}`)
       }
     expect(bad).toEqual([])
@@ -158,7 +158,7 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     expect(med(words), 'median words').toBeLessThanOrEqual(1400)
     expect(Math.max(...choices), 'choice points/reading').toBeLessThanOrEqual(MAX_CHOICES)
     expect(med(choices), 'median choice points').toBeGreaterThanOrEqual(5)
-    expect(med(choices), 'median choice points').toBeLessThanOrEqual(6)
+    expect(med(choices), 'median choice points').toBeLessThanOrEqual(7) // 7th: what to leave out for Santa
   })
   it('endings, verdict and letter stay kind', () => {
     const files = ['endings.ink', 'letter.ink', 'ch06_delivery.ink', ...readdirSync('story').filter((f) => f.startsWith('ch05_'))]

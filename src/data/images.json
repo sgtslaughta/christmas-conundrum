@@ -7,6 +7,13 @@
     "alt": "A family in winter coats watches a sleigh crash onto their snowy roof in a burst of golden sparkles."
   },
   {
+    "id": "welcome-storybook",
+    "kind": "scene",
+    "core": true,
+    "prompt": "a cozy living room on Christmas Eve, a family of generic storybook figures (a grandparent, a parent, two small children and a dog) gathered on a rug by the fireplace around a huge open glowing storybook; out of its pages spill tiny swirling scenes: a sleigh with reindeer, a waving elf, a gingerbread house, a snowman, golden sparkles and floating question marks made of ribbon; Christmas tree with lights behind, snow falling outside the window",
+    "alt": "A family by the fire opens a glowing storybook; a sleigh, an elf and a snowman swirl out of its pages."
+  },
+  {
     "id": "item-fruitcake",
     "kind": "icon",
     "core": true,

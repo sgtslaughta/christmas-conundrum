@@ -89,4 +89,4 @@ In the end, the yeti was no monster, just a big, soft, shivering fellow with a s
 }
 "Come back soon! Or never! Whichever you like! I will sneeze you a tailwind." # voice:yeti
 {~{solved_by == "sock": The sleigh lifted off, and the yeti waved until the sleigh was a speck, with one fancy toe wiggling.|The sleigh lifted off, and the yeti waved until the sleigh was a speck.}|On sped the sleigh, with the snow behind it and the bells ringing in front of it.} # sfx:sleigh-bells
--> delivery
+-> stowaway

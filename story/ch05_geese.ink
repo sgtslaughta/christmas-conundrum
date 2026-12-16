@@ -86,4 +86,4 @@ Everybody, flap your arms and shout "{ad("sound")}!" # act
 }
 "HONK. Safe flying, sleigh. HONK. Tell Santa he is on the Nice List." # voice:goose
 {~Off flew the sleigh, with a little escort of geese honking carols behind it.|Behind the sleigh, a dozen geese honked "Jingle Bells" in a very wrong key until the last honk faded away.} # sfx:sleigh-bells
--> delivery
+-> stowaway

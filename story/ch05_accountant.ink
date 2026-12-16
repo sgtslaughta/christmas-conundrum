@@ -87,4 +87,4 @@ Everyone, gasp and shout "{ad("exclamation")}" # act
 }
 "I was only doing my job. But a Christmas party sounds lovely!" # voice:accountant
 {~Santa plopped a party hat on the snowman and tucked a candy cane in his pocket, and the accountant gave the happiest little wave anyone had ever seen.|Santa shook the snowman's mitten, and the accountant beamed from ear to ear.} # sfx:sleigh-bells
--> delivery
+-> stowaway

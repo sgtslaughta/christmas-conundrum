@@ -12,7 +12,7 @@ import { walk } from './walk'
 const STORY_READY = endings.length > 0
 // Length guards for the short book (trim plan): read-aloud in ~10 minutes. Words use the first value of each adlib pool.
 const MAX_PAGES = 16
-const MAX_WORDS = 1500
+const MAX_WORDS = 1600
 const MAX_CHOICES = 8
 const MAX_ROLLS = 3
 const MAX_PAGE_WORDS = 150
@@ -155,10 +155,10 @@ describe.skipIf(!STORY_READY)('content: aggregate', () => {
     expect(med(pages), 'median pages').toBeGreaterThanOrEqual(11)
     expect(med(pages), 'median pages').toBeLessThanOrEqual(14)
     expect(Math.max(...words), 'words/reading').toBeLessThanOrEqual(MAX_WORDS)
-    expect(med(words), 'median words').toBeLessThanOrEqual(1400)
+    expect(med(words), 'median words').toBeLessThanOrEqual(1500)
     expect(Math.max(...choices), 'choice points/reading').toBeLessThanOrEqual(MAX_CHOICES)
     expect(med(choices), 'median choice points').toBeGreaterThanOrEqual(5)
-    expect(med(choices), 'median choice points').toBeLessThanOrEqual(7) // 7th: what to leave out for Santa
+    expect(med(choices), 'median choice points').toBeLessThanOrEqual(8) // 7th: leave-out-for-Santa, 8th: stowaway twist
   })
   it('endings, verdict and letter stay kind', () => {
     const files = ['endings.ink', 'letter.ink', 'ch06_delivery.ink', ...readdirSync('story').filter((f) => f.startsWith('ch05_'))]

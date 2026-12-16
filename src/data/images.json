@@ -308,6 +308,13 @@
     "alt": "The geese part into two lines as the sleigh glides through."
   },
   {
+    "id": "twist-stowaway",
+    "kind": "scene",
+    "core": true,
+    "prompt": "night sky above snowy rooftops, a red sleigh with reindeer flying, Santa Claus turning around in surprise as his big red present sack wriggles and bulges, a pair of curious little eyes peeking out of the sack's opening, sparkles and a few loose presents tumbling, stars and moon",
+    "alt": "Santa's present sack wriggles in the flying sleigh as two little eyes peek out."
+  },
+  {
     "id": "delivery-home",
     "kind": "scene",
     "core": true,

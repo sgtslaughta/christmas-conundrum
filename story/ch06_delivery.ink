@@ -4,17 +4,9 @@ VAR secret_kept = false
 === delivery ===
 # chapter:delivery
 {late >= 2:The sun was peeking up! Santa pulled the EMERGENCY ZOOM lever, and everybody's cheeks flapped.|{late == 1:A pink glow crept along the sky. Santa cracked his knuckles and flew faster.|Still dark and starry. Thanks to the crew, Santa was right on time.}} # page # img:delivery-home
+-> stow_outcome ->
 {~The sleigh raced the sunrise, dropping presents everywhere, even in {ad("place")}. That made {ad("number")} chimneys!|Chimney after chimney whizzed by, and somebody even left a present in {ad("place")}. The count stood at {ad("number")}.}
 The elves checked the list so fast their pencils smoked. # sfx:sleigh-bells
-{obstacle == "yeti":
-    Far below, a furry figure waved one toe, which is yeti for "good luck."
-}
-{obstacle == "accountant":
-    A stamp flashed behind them, saying DELIVERED.
-}
-{obstacle == "geese":
-    Behind them, the geese sent a rude, friendly goodbye.
-}
 Everybody, shout HO HO HO! # act
 The sleigh dipped toward a crooked chimney. It was their very own house!
 {~"Last stop, your house. I am too round for that chimney. Somebody small and sneaky, please!" # voice:santa|"The last one is yours! I am far too round for that chimney. Somebody small and sneaky, please!" # voice:santa}

@@ -8,6 +8,6 @@ export const curly = (s: string): string =>
     .replace(/(^|[\s([{—-])'/g, '$1‘')
     .replace(/'/g, '’')
 
-const LABEL = new Map(map.nodes.map((n) => [n.id, n.label]))
+const LABEL = new Map(Object.entries(map.chapters))
 /** Ink chapter tag id → reader-facing title ("crash" → "The Crash"). */
 export const chapterTitle = (id: string): string => LABEL.get(id) ?? id

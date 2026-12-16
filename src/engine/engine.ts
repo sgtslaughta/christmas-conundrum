@@ -44,6 +44,14 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
     const v = story.variablesState[name]
     return typeof v === 'number' ? v : 0
   }
+  const str = (name: string): string => String(story.variablesState[name] ?? '')
+  /** Fork-map trail: one id per column of storyMap.json, '' where the reader hasn't got that far. */
+  const path = (): string[] => {
+    const obstacle = str('obstacle')
+    const sb = str('solved_by')
+    const solved = !obstacle ? '' : ['bravery', 'cheer', 'cleverness'].includes(sb) ? sb : sb ? 'satchel' : 'mischief'
+    return [str('opening'), str('job'), obstacle, solved, str('stow_pick'), ending ?? '']
+  }
   function advance(): void {
     while (story.canContinue) {
       const text = (story.Continue() ?? '').trim()
@@ -117,7 +125,7 @@ export function createEngine(storyJson: object | string, setup: Setup, items: It
         stats[r] = {} as Record<StatName, number>
         for (const s of STATS) stats[r][s] = num(`${r}_${s}`)
       }
-      return { satchel, stats, nice: num('nice'), chapters: [...chapters], ending }
+      return { satchel, stats, nice: num('nice'), chapters: [...chapters], ending, path: path() }
     },
     done: () => !story.canContinue && story.currentChoices.length === 0,
   }

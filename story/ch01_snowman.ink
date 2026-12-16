@@ -1,5 +1,6 @@
 === snowman ===
 # chapter:crash
+~ opening = "snowman"
 {~It was Christmas Eve, and the house smelled like {ad("smell")}.|On the snowiest Christmas Eve ever, the house hummed with {ad("smell")}.} # page # img:crash-snowman-sleigh
 {hero_name}, {sidekick_name}, and {grownup_name} were all supposed to be asleep. None of them were.
 -> gag("hero") ->

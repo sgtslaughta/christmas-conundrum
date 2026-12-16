@@ -1,5 +1,6 @@
 === meltdown ===
 # chapter:meltdown
+~ job = "meltdown"
 Figgins sat in the middle of the kitchen floor, wailing, surrounded by spilled cocoa, {ad("food")}, and {ad("number")} jars of sprinkles. # img:meltdown-hug
 "It is all ruined! The list! The map! The sleigh! Everything is {ad("adjective")}! The clipboard is too big!" # voice:elf
 -> gag("hero") ->

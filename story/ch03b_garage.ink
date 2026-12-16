@@ -1,5 +1,6 @@
 === garage ===
 # chapter:garage
+~ job = "garage"
 {~The garage was cold, dusty, and full of things nobody had touched since last summer.|The garage door rattled up, and there sat one bent sleigh among the bikes and a lonely lawn flamingo.} # img:garage-bench
 One runner was bent like a pretzel, and the magic dial said "Maybe." The sleigh went "{ad("sound")}" every time anybody leaned on it.
 Figgins scrambled out from under the sleigh.

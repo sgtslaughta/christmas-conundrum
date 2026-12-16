@@ -23,5 +23,5 @@ export interface StoryPage {
   /** For a "who will…" question: the power the job needs and each cast member's value of it right then. */
   power?: { stat: StatName; values: Record<Role, number> }
 }
-export interface Snapshot { satchel: string[]; stats: Record<Role, Record<StatName, number>>; nice: number; chapters: string[]; ending?: string }
+export interface Snapshot { satchel: string[]; stats: Record<Role, Record<StatName, number>>; nice: number; chapters: string[]; ending?: string; path: string[] }
 export interface ItemDef { id: string; value: number; name: string; desc: string; emoji: string; bonus?: { stat: StatName; amount: number } }

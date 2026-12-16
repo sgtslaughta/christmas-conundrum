@@ -1,5 +1,7 @@
+VAR opening = ""
 === crash ===
 # chapter:crash
+~ opening = "crash"
 {~It was Christmas Eve, and the whole house smelled like {ad("smell")} and cinnamon.|On the snowiest, sleepiest Christmas Eve ever, the house hummed with {ad("smell")} and cocoa.} # page # img:crash-roof-crash
 The fire crackled. {hero_name}, {sidekick_name}, and {grownup_name} were all supposed to be asleep. None of them were.
 A plate of {ad("food")} and {ad("number")} glasses of milk waited for Santa.

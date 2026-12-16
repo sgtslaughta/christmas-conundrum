@@ -1,100 +1,108 @@
 {
-  "nodes": [
+  "chapters": {
+    "crash": "The Crash",
+    "santa": "Santa Down",
+    "roundup": "Reindeer Roundup",
+    "garage": "The Garage",
+    "meltdown": "Meltdown",
+    "takeoff": "Takeoff",
+    "conundrum": "The Conundrum",
+    "delivery": "Delivery",
+    "letter": "The Letter"
+  },
+  "columns": [
     {
-      "id": "crash",
-      "label": "The Crash",
-      "x": 5,
-      "y": 50
+      "title": "Opening",
+      "options": [
+        [
+          "crash",
+          "Sleigh Crash"
+        ],
+        [
+          "chimney",
+          "Chimney Thump"
+        ],
+        [
+          "snowman",
+          "Odd Snowman"
+        ]
+      ]
     },
     {
-      "id": "santa",
-      "label": "Santa Down",
-      "x": 17,
-      "y": 50
+      "title": "The Job",
+      "options": [
+        [
+          "roundup",
+          "Reindeer Roundup"
+        ],
+        [
+          "garage",
+          "The Garage"
+        ],
+        [
+          "meltdown",
+          "Elf Meltdown"
+        ]
+      ]
     },
     {
-      "id": "roundup",
-      "label": "Reindeer Roundup",
-      "x": 38,
-      "y": 20
+      "title": "Trouble",
+      "options": [
+        [
+          "geese",
+          "Goose Gang"
+        ],
+        [
+          "yeti",
+          "The Yeti"
+        ],
+        [
+          "accountant",
+          "Snow Accountant"
+        ]
+      ]
     },
     {
-      "id": "garage",
-      "label": "The Garage",
-      "x": 38,
-      "y": 50
+      "title": "Solved By",
+      "options": [
+        [
+          "bravery",
+          "Bravery"
+        ],
+        [
+          "cheer",
+          "Cheer"
+        ],
+        [
+          "cleverness",
+          "Cleverness"
+        ],
+        [
+          "satchel",
+          "The Satchel"
+        ],
+        [
+          "mischief",
+          "Mischief"
+        ]
+      ]
     },
     {
-      "id": "meltdown",
-      "label": "Meltdown",
-      "x": 38,
-      "y": 80
-    },
-    {
-      "id": "takeoff",
-      "label": "Takeoff",
-      "x": 58,
-      "y": 50
-    },
-    {
-      "id": "conundrum",
-      "label": "The Conundrum",
-      "x": 72,
-      "y": 50
-    },
-    {
-      "id": "delivery",
-      "label": "Delivery",
-      "x": 85,
-      "y": 50
-    },
-    {
-      "id": "letter",
-      "label": "The Letter",
-      "x": 96,
-      "y": 50
+      "title": "Stowaway",
+      "options": [
+        [
+          "home",
+          "Flown Home"
+        ],
+        [
+          "help",
+          "Helper"
+        ],
+        [
+          "elf",
+          "New Elf"
+        ]
+      ]
     }
-  ],
-  "edges": [
-    [
-      "crash",
-      "santa"
-    ],
-    [
-      "santa",
-      "roundup"
-    ],
-    [
-      "santa",
-      "garage"
-    ],
-    [
-      "santa",
-      "meltdown"
-    ],
-    [
-      "roundup",
-      "takeoff"
-    ],
-    [
-      "garage",
-      "takeoff"
-    ],
-    [
-      "meltdown",
-      "takeoff"
-    ],
-    [
-      "takeoff",
-      "conundrum"
-    ],
-    [
-      "conundrum",
-      "delivery"
-    ],
-    [
-      "delivery",
-      "letter"
-    ]
   ]
 }

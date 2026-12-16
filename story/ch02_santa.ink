@@ -1,3 +1,4 @@
+VAR job = ""
 === santa ===
 # chapter:santa
 Santa Claus sat up in the snow, blinking, with a pine needle stuck to his nose. # img:santa-dazed # sfx:sparkle

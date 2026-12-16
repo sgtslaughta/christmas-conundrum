@@ -1,5 +1,6 @@
 === roundup ===
 # chapter:roundup
+~ job = "roundup"
 {hero_name}, {sidekick_name}, and {grownup_name} tiptoed down the snowy street, following hoofprints that went off in {ad("number")} directions, and one trail of glitter. # img:roundup-park
 In the blue, silent park, a very large reindeer sat wedged in a very small swing. It was Vixen, and she looked {ad("adjective")} and sorry for herself. # sfx:reindeer-snort
 {~"{ad("exclamation")} I flew into a mailbox. I am going to become a statue. A sad, sad statue."|"{ad("exclamation")} I will not go. I am too embarrassed. I am having a very big feeling."} # voice:reindeer

@@ -74,7 +74,8 @@ export default function EndSpread({ snap, onAgain, onNewCast }: Props) {
           })}
         </ul>
         <section className="w-full max-w-lg" aria-label="Story map">
-          <StoryMap visited={snap.chapters} />
+          <StoryMap path={snap.path} />
+          <p className="mt-1 text-center text-sm text-parchment/75">One trail out of thousands. Read again to light a new one.</p>
         </section>
         <div className="flex flex-wrap justify-center gap-2">
           <button type="button" className="btn-gilt" onClick={onAgain}>Read again</button>
